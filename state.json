@@ -49,7 +49,7 @@
    "MK1E4LL/A": "unavailable"
   }
  },
- "checks": 6,
+ "checks": 27,
  "errors": 0,
  "events": 6,
  "last_heartbeat": "2026-11-28",
@@ -171,176 +171,8 @@
    ]
   }
  },
- "last_check": "2026-11-28T15:43:16.377421-06:00",
+ "last_check": "2026-11-28T15:49:56.379549-06:00",
  "history": [
-  {
-   "t": "2026-11-26T07:14:49-06:00",
-   "ok": true,
-   "ms": 671,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:15:49-06:00",
-   "ok": true,
-   "ms": 262,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:16:49-06:00",
-   "ok": true,
-   "ms": 297,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:17:20-06:00",
-   "ok": true,
-   "ms": 309,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:18:20-06:00",
-   "ok": true,
-   "ms": 545,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:19:20-06:00",
-   "ok": true,
-   "ms": 227,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:20:20-06:00",
-   "ok": true,
-   "ms": 363,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:21:20-06:00",
-   "ok": true,
-   "ms": 235,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:22:20-06:00",
-   "ok": true,
-   "ms": 328,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:23:20-06:00",
-   "ok": true,
-   "ms": 346,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:24:20-06:00",
-   "ok": true,
-   "ms": 255,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:25:20-06:00",
-   "ok": true,
-   "ms": 316,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:25:41-06:00",
-   "ok": true,
-   "ms": 553,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:26:41-06:00",
-   "ok": true,
-   "ms": 485,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:27:41-06:00",
-   "ok": true,
-   "ms": 571,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:28:41-06:00",
-   "ok": true,
-   "ms": 345,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:29:41-06:00",
-   "ok": true,
-   "ms": 484,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:30:41-06:00",
-   "ok": true,
-   "ms": 340,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:31:41-06:00",
-   "ok": true,
-   "ms": 329,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:32:41-06:00",
-   "ok": true,
-   "ms": 978,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T07:33:41-06:00",
-   "ok": true,
-   "ms": 360,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
   {
    "t": "2026-11-26T09:06:07-06:00",
    "ok": true,
@@ -1003,6 +835,237 @@
    "t": "2026-11-28T15:42:55-06:00",
    "ok": true,
    "ms": 420,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:43:15-06:00",
+   "ok": true,
+   "ms": 416,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:43:35-06:00",
+   "ok": true,
+   "ms": 435,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:43:55-06:00",
+   "ok": true,
+   "ms": 418,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:44:15-06:00",
+   "ok": true,
+   "ms": 466,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:44:35-06:00",
+   "ok": true,
+   "ms": 355,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:44:55-06:00",
+   "ok": true,
+   "ms": 504,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:45:15-06:00",
+   "ok": true,
+   "ms": 390,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:45:35-06:00",
+   "ok": true,
+   "ms": 423,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:45:55-06:00",
+   "ok": true,
+   "ms": 379,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:46:15-06:00",
+   "ok": true,
+   "ms": 391,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:46:35-06:00",
+   "ok": true,
+   "ms": 566,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:46:55-06:00",
+   "ok": true,
+   "ms": 464,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:47:15-06:00",
+   "ok": true,
+   "ms": 346,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:47:35-06:00",
+   "ok": true,
+   "ms": 433,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:47:55-06:00",
+   "ok": true,
+   "ms": 393,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:48:15-06:00",
+   "ok": true,
+   "ms": 575,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:48:35-06:00",
+   "ok": true,
+   "ms": 357,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:48:55-06:00",
+   "ok": true,
+   "ms": 470,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:49:15-06:00",
+   "ok": true,
+   "ms": 351,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:49:35-06:00",
+   "ok": true,
+   "ms": 552,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-11-28T15:49:55-06:00",
+   "ok": true,
+   "ms": 416,
    "code": 200,
    "green": [
     "Jordan Creek",
