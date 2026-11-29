@@ -2060,17 +2060,14 @@
    "metro": "Las Vegas",
    "tier": 2,
    "miles": 3.6,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Mountain",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-11-28 14:18"
-   },
-   "since": "2026-11-28 14:18"
+   "since_by_part": {}
   },
   "R161": {
    "name": "The Forum Shops",
@@ -2153,17 +2150,14 @@
    "metro": "Boston",
    "tier": 1,
    "miles": 0.4,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "New England",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-11-27 15:38"
-   },
-   "since": "2026-11-27 15:38"
+   "since_by_part": {}
   },
   "R021": {
    "name": "CambridgeSide",
@@ -2282,14 +2276,17 @@
    "metro": "Boston",
    "tier": 1,
    "miles": 14.7,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "New England",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-11-28 19:29"
+   },
+   "since": "2026-11-28 19:29"
   },
   "R232": {
    "name": "Natick",
@@ -2372,18 +2369,14 @@
    "metro": "San Francisco",
    "tier": 1,
    "miles": 0.2,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-11-28 14:18",
-    "MK1E4LL/A": "2026-11-28 14:18"
-   },
-   "since": "2026-11-28 14:18"
+   "since_by_part": {}
   },
   "R217": {
    "name": "Chestnut Street",
@@ -2541,18 +2534,14 @@
    "metro": "San Francisco",
    "tier": 1,
    "miles": 27.0,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-11-28 14:18",
-    "MK1E4LL/A": "2026-11-28 14:18"
-   },
-   "since": "2026-11-28 14:18"
+   "since_by_part": {}
   },
   "R099": {
    "name": "Stanford Shopping Center",
@@ -2841,13 +2830,12 @@
    "miles": 10.7,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
-    "MK1F4LL/A": "2026-11-28 14:18",
     "MK1E4LL/A": "2026-11-28 14:18"
    },
    "since": "2026-11-28 14:18"
@@ -3184,17 +3172,14 @@
    "metro": "San Diego",
    "tier": 2,
    "miles": 21.8,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-11-28 14:18"
-   },
-   "since": "2026-11-28 14:18"
+   "since_by_part": {}
   },
   "R345": {
    "name": "Promenade Temecula",
@@ -3917,17 +3902,14 @@
    "metro": "Sacramento",
    "tier": 2,
    "miles": 1.2,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-11-28 14:18"
-   },
-   "since": "2026-11-28 14:18"
+   "since_by_part": {}
   },
   "R322": {
    "name": "Vintage Faire",
@@ -4066,13 +4048,12 @@
    "miles": 192.6,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
-    "MK1F4LL/A": "2026-11-28 14:18",
     "MK1E4LL/A": "2026-11-28 14:18"
    },
    "since": "2026-11-28 14:18"
@@ -4340,8 +4321,8 @@
    "since_by_part": {}
   }
  },
- "last_sweep": "2026-11-28T19:29:47.787310-06:00",
- "metros_ok": 36,
+ "last_sweep": "2026-11-28T19:30:12.854124-06:00",
+ "metros_ok": 42,
  "metros": [
   {
    "metro": "New York",
@@ -4677,12 +4658,12 @@
   "Atlanta": "2026-11-28T19:28:18.407972-06:00",
   "Miami": "2026-11-28T19:28:23.938885-06:00",
   "Phoenix": "2026-11-28T19:27:20.013727-06:00",
-  "Boston": "2026-11-28T14:21:23.198861-06:00",
+  "Boston": "2026-11-28T19:29:57.284330-06:00",
   "San Francisco": "2026-11-28T14:22:05.183247-06:00",
   "Detroit": "2026-11-28T19:27:49.312164-06:00",
   "Seattle": "2026-11-28T14:22:18.395900-06:00",
   "Minneapolis": "2026-11-28T19:27:35.849012-06:00",
-  "San Diego": "2026-11-28T14:21:48.595202-06:00",
+  "San Diego": "2026-11-28T19:30:05.063316-06:00",
   "Tampa": "2026-11-28T19:28:27.845948-06:00",
   "Denver": "2026-11-28T19:27:23.914249-06:00",
   "Baltimore": "2026-11-28T19:28:31.766952-06:00",
@@ -4690,17 +4671,17 @@
   "Orlando": "2026-11-28T19:28:35.613407-06:00",
   "Charlotte": "2026-11-28T19:28:39.494402-06:00",
   "San Antonio": "2026-11-28T19:29:18.750899-06:00",
-  "Portland": "2026-11-28T14:21:51.956639-06:00",
-  "Sacramento": "2026-11-28T14:21:55.228536-06:00",
+  "Portland": "2026-11-28T19:30:09.005860-06:00",
+  "Sacramento": "2026-11-28T19:30:12.853805-06:00",
   "Pittsburgh": "2026-11-28T19:29:39.984823-06:00",
   "Austin": "2026-11-28T19:29:22.906558-06:00",
-  "Las Vegas": "2026-11-28T14:21:45.260112-06:00",
+  "Las Vegas": "2026-11-28T19:30:01.208075-06:00",
   "Cincinnati": "2026-11-28T19:27:53.152290-06:00",
   "Kansas City": "2026-11-28T19:27:45.388926-06:00",
   "Columbus": "2026-11-28T19:27:57.059959-06:00",
   "Indianapolis": "2026-11-28T19:28:02.639655-06:00",
   "Cleveland": "2026-11-28T19:28:06.754123-06:00",
-  "Nashville": "2026-11-28T14:21:23.182246-06:00",
+  "Nashville": "2026-11-28T19:29:53.433006-06:00",
   "Raleigh": "2026-11-28T19:28:45.115962-06:00",
   "Oklahoma City": "2026-11-28T19:28:56.921930-06:00",
   "Tulsa": "2026-11-28T19:29:00.912035-06:00",
@@ -4729,12 +4710,12 @@
   "Atlanta": "2026-11-28T19:28:18.407997-06:00",
   "Miami": "2026-11-28T19:28:23.938908-06:00",
   "Phoenix": "2026-11-28T19:27:20.013752-06:00",
-  "Boston": "2026-11-27T21:37:54.968962-06:00",
+  "Boston": "2026-11-28T19:29:57.284354-06:00",
   "San Francisco": "2026-11-28T14:22:05.183268-06:00",
   "Detroit": "2026-11-28T19:27:49.312186-06:00",
   "Seattle": "2026-11-28T14:19:02.412193-06:00",
   "Minneapolis": "2026-11-28T19:27:35.849037-06:00",
-  "San Diego": "2026-11-28T14:21:48.595221-06:00",
+  "San Diego": "2026-11-28T19:30:05.063340-06:00",
   "Tampa": "2026-11-28T19:28:27.845972-06:00",
   "Denver": "2026-11-28T19:27:23.914274-06:00",
   "Baltimore": "2026-11-28T19:28:31.766977-06:00",
@@ -4742,17 +4723,17 @@
   "Orlando": "2026-11-28T19:28:35.613432-06:00",
   "Charlotte": "2026-11-28T19:28:39.494425-06:00",
   "San Antonio": "2026-11-28T19:29:18.750923-06:00",
-  "Portland": "2026-11-28T14:21:51.956660-06:00",
-  "Sacramento": "2026-11-28T14:21:55.228556-06:00",
+  "Portland": "2026-11-28T19:30:09.005885-06:00",
+  "Sacramento": "2026-11-28T19:30:12.853828-06:00",
   "Pittsburgh": "2026-11-28T19:29:39.984848-06:00",
   "Austin": "2026-11-28T19:29:22.906586-06:00",
-  "Las Vegas": "2026-11-28T14:21:45.260131-06:00",
+  "Las Vegas": "2026-11-28T19:30:01.208100-06:00",
   "Cincinnati": "2026-11-28T19:27:53.152314-06:00",
   "Kansas City": "2026-11-28T19:27:45.388950-06:00",
   "Columbus": "2026-11-28T19:27:57.059982-06:00",
   "Indianapolis": "2026-11-28T19:28:02.639677-06:00",
   "Cleveland": "2026-11-28T19:28:06.754149-06:00",
-  "Nashville": "2026-11-27T21:37:49.640337-06:00",
+  "Nashville": "2026-11-28T19:29:53.433032-06:00",
   "Raleigh": "2026-11-28T19:28:45.115986-06:00",
   "Oklahoma City": "2026-11-28T19:28:56.921956-06:00",
   "Tulsa": "2026-11-28T19:29:00.912059-06:00",
@@ -4772,7 +4753,7 @@
  },
  "hot": [
   "Middle Atlantic",
-  "East North Central"
+  "New England"
  ],
  "cycle_seconds": 150,
  "pace": 3.5,
