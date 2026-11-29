@@ -49,10 +49,10 @@
    "MK1E4LL/A": "unavailable"
   }
  },
- "checks": 38,
+ "checks": 0,
  "errors": 0,
- "events": 12,
- "last_heartbeat": "2026-11-28",
+ "events": 0,
+ "last_heartbeat": "2026-11-29",
  "nearby": {
   "Village Pointe": {
    "miles": 171.88,
@@ -171,64 +171,8 @@
    ]
   }
  },
- "last_check": "2026-11-29T13:10:59.525504-06:00",
+ "last_check": "2026-11-29T13:16:59.515794-06:00",
  "history": [
-  {
-   "t": "2026-11-26T17:50:32-06:00",
-   "ok": true,
-   "ms": 697,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T17:51:32-06:00",
-   "ok": true,
-   "ms": 385,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T17:52:32-06:00",
-   "ok": true,
-   "ms": 695,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T17:53:32-06:00",
-   "ok": true,
-   "ms": 461,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T17:54:32-06:00",
-   "ok": true,
-   "ms": 535,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T17:55:32-06:00",
-   "ok": true,
-   "ms": 570,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T17:56:32-06:00",
-   "ok": true,
-   "ms": 420,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
   {
    "t": "2026-11-27T09:29:18-06:00",
    "ok": true,
@@ -1098,6 +1042,76 @@
    "t": "2026-11-29T13:09:59-06:00",
    "ok": true,
    "ms": 361,
+   "code": 200,
+   "green": [
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-11-29T13:10:59-06:00",
+   "ok": true,
+   "ms": 342,
+   "code": 200,
+   "green": [
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-11-29T13:11:59-06:00",
+   "ok": true,
+   "ms": 571,
+   "code": 200,
+   "green": [
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-11-29T13:12:59-06:00",
+   "ok": true,
+   "ms": 391,
+   "code": 200,
+   "green": [
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-11-29T13:13:59-06:00",
+   "ok": true,
+   "ms": 360,
+   "code": 200,
+   "green": [
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-11-29T13:14:59-06:00",
+   "ok": true,
+   "ms": 453,
+   "code": 200,
+   "green": [
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-11-29T13:15:59-06:00",
+   "ok": true,
+   "ms": 404,
+   "code": 200,
+   "green": [
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-11-29T13:16:59-06:00",
+   "ok": true,
+   "ms": 332,
    "code": 200,
    "green": [
     "Village Pointe"
