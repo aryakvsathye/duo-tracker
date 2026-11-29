@@ -6889,3 +6889,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-11-28 19:27,Woodland Hills,R233,Tulsa,OK,Tulsa,3,1.6,unavailable,MK1F4LL/A
 2026-11-28 19:27,Main Place,R348,Naperville,IL,Chicago,1,28.5,unavailable,MK1E4LL/A
 2026-11-28 19:27,Bayshore,R257,Glendale,WI,,0,78.2,available,MK1E4LL/A
+2026-11-28 19:27,Orland Square Mall,R237,Orland Park,IL,Chicago,1,22.4,unavailable,MK1F4LL/A
+2026-11-28 19:27,Orland Square Mall,R237,Orland Park,IL,Chicago,1,22.4,unavailable,MK1E4LL/A
+2026-11-28 19:27,Downtown Nashville,R133,Nashville,TN,Nashville,2,6.0,unavailable,MK1E4LL/A
+2026-11-28 19:27,Twelve Oaks,R041,Novi,MI,Detroit,2,15.6,unavailable,MK1E4LL/A
+2026-11-28 19:27,Downtown Detroit,R763,Detroit,MI,Detroit,2,16.7,unavailable,MK1E4LL/A
