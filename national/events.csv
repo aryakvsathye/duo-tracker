@@ -6995,3 +6995,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-11-29 12:04,Brickell City Centre,R623,Miami,FL,Miami,1,0.2,available,MK1F4LL/A
 2026-11-29 12:04,Dadeland,R312,Miami,FL,Miami,1,9.3,unavailable,MK1E4LL/A
 2026-11-29 12:04,Franklin Park Mall,R299,Toledo,OH,,0,64.2,available,MK1F4LL/A
+2026-11-29 12:04,Downtown Brooklyn,R715,Brooklyn,NY,New York,1,5.7,unavailable,MK1F4LL/A
+2026-11-29 12:04,Downtown Brooklyn,R715,Brooklyn,NY,New York,1,5.7,unavailable,MK1E4LL/A
