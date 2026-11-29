@@ -6947,3 +6947,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-11-28 19:30,Third Street Promenade,R051,Santa Monica,CA,Los Angeles,1,5.5,unavailable,MK1F4LL/A
 2026-11-28 19:30,Sherman Oaks,R148,Sherman Oaks,CA,Los Angeles,1,7.0,unavailable,MK1F4LL/A
 2026-11-28 19:30,Hillsdale,R231,San Mateo,CA,San Francisco,1,18.4,unavailable,MK1F4LL/A
+2026-11-29 03:21,Brandon,R289,Brandon,FL,Tampa,2,13.0,available,MK1F4LL/A
+2026-11-29 03:21,Montgomery Mall,R084,Bethesda,MD,Washington,1,10.5,unavailable,MK1E4LL/A
+2026-11-29 03:21,Bethesda Row,R112,Bethesda,MD,Washington,1,6.5,unavailable,MK1E4LL/A
+2026-11-29 03:21,SouthPark,R083,Charlotte,NC,Charlotte,2,2.5,unavailable,MK1E4LL/A
