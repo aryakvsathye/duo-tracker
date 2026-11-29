@@ -1005,17 +1005,14 @@
    "metro": "Washington",
    "tier": 1,
    "miles": 0.5,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-11-28 14:20"
-   },
-   "since": "2026-11-28 14:20"
+   "since_by_part": {}
   },
   "R287": {
    "name": "Georgetown",
@@ -1044,17 +1041,14 @@
    "metro": "Washington",
    "tier": 1,
    "miles": 3.9,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-11-28 14:20"
-   },
-   "since": "2026-11-28 14:20"
+   "since_by_part": {}
   },
   "R036": {
    "name": "Clarendon",
@@ -1497,14 +1491,18 @@
    "metro": "Atlanta",
    "tier": 1,
    "miles": 16.1,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-11-29 12:02",
+    "MK1E4LL/A": "2026-11-29 12:02"
+   },
+   "since": "2026-11-29 12:02"
   },
   "R259": {
    "name": "Mall of Georgia",
@@ -1806,17 +1804,14 @@
    "metro": "Miami",
    "tier": 1,
    "miles": 41.6,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-11-28 14:20"
-   },
-   "since": "2026-11-28 14:20"
+   "since_by_part": {}
   },
   "R024": {
    "name": "Wellington Green",
@@ -1881,14 +1876,17 @@
    "metro": "",
    "tier": 0,
    "miles": 109.5,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-11-29 12:02"
+   },
+   "since": "2026-11-29 12:02"
   },
   "R031": {
    "name": "Scottsdale Fashion Square",
@@ -3280,17 +3278,14 @@
    "metro": "Tampa",
    "tier": 2,
    "miles": 13.0,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-11-29 03:21"
-   },
-   "since": "2026-11-29 03:21"
+   "since_by_part": {}
   },
   "R615": {
    "name": "University Town Center",
@@ -3301,14 +3296,17 @@
    "metro": "Tampa",
    "tier": 2,
    "miles": 40.9,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-11-29 12:02"
+   },
+   "since": "2026-11-29 12:02"
   },
   "R053": {
    "name": "Millenia",
@@ -3743,14 +3741,17 @@
    "metro": "Charlotte",
    "tier": 2,
    "miles": 2.5,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-11-29 12:02"
+   },
+   "since": "2026-11-29 12:02"
   },
   "R796": {
    "name": "Birkdale Village",
@@ -3761,14 +3762,18 @@
    "metro": "Charlotte",
    "tier": 2,
    "miles": 19.5,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-11-29 12:02",
+    "MK1E4LL/A": "2026-11-29 12:02"
+   },
+   "since": "2026-11-29 12:02"
   },
   "R293": {
    "name": "Friendly Center",
@@ -4263,8 +4268,8 @@
    "since_by_part": {}
   }
  },
- "last_sweep": "2026-11-29T03:23:54.171308-06:00",
- "metros_ok": 46,
+ "last_sweep": "2026-11-29T12:02:29.643694-06:00",
+ "metros_ok": 5,
  "metros": [
   {
    "metro": "New York",
@@ -4601,12 +4606,12 @@
   "Seattle": "2026-11-29T03:22:42.354128-06:00",
   "Minneapolis": "2026-11-29T03:23:14.234344-06:00",
   "San Diego": "2026-11-29T03:22:20.506897-06:00",
-  "Tampa": "2026-11-29T03:21:12.454191-06:00",
+  "Tampa": "2026-11-29T12:02:11.593740-06:00",
   "Denver": "2026-11-29T03:23:02.601756-06:00",
-  "Baltimore": "2026-11-29T03:21:15.903130-06:00",
+  "Baltimore": "2026-11-29T12:02:15.217267-06:00",
   "St. Louis": "2026-11-29T03:23:17.750862-06:00",
-  "Orlando": "2026-11-29T03:21:19.267685-06:00",
-  "Charlotte": "2026-11-29T03:21:22.988916-06:00",
+  "Orlando": "2026-11-29T12:02:21.365808-06:00",
+  "Charlotte": "2026-11-29T12:02:26.036997-06:00",
   "San Antonio": "2026-11-29T03:21:55.476766-06:00",
   "Portland": "2026-11-29T03:22:23.849915-06:00",
   "Sacramento": "2026-11-29T03:22:27.254348-06:00",
@@ -4619,7 +4624,7 @@
   "Indianapolis": "2026-11-29T03:23:40.180880-06:00",
   "Cleveland": "2026-11-29T03:23:47.266745-06:00",
   "Nashville": "2026-11-29T03:22:10.299008-06:00",
-  "Raleigh": "2026-11-29T03:21:26.448276-06:00",
+  "Raleigh": "2026-11-29T12:02:29.643554-06:00",
   "Oklahoma City": "2026-11-29T03:21:38.623003-06:00",
   "Tulsa": "2026-11-29T03:21:41.997947-06:00",
   "Omaha": "2026-11-29T03:23:07.499465-06:00",
@@ -4653,12 +4658,12 @@
   "Seattle": "2026-11-29T03:22:42.354140-06:00",
   "Minneapolis": "2026-11-29T03:23:14.234358-06:00",
   "San Diego": "2026-11-29T03:22:20.506916-06:00",
-  "Tampa": "2026-11-29T03:21:12.454210-06:00",
+  "Tampa": "2026-11-29T12:02:11.593764-06:00",
   "Denver": "2026-11-29T03:23:02.601790-06:00",
-  "Baltimore": "2026-11-29T03:21:15.903145-06:00",
+  "Baltimore": "2026-11-29T12:02:15.217292-06:00",
   "St. Louis": "2026-11-29T03:23:17.750882-06:00",
-  "Orlando": "2026-11-29T03:21:19.267704-06:00",
-  "Charlotte": "2026-11-29T03:21:22.988933-06:00",
+  "Orlando": "2026-11-29T12:02:21.365832-06:00",
+  "Charlotte": "2026-11-29T12:02:26.037021-06:00",
   "San Antonio": "2026-11-29T03:21:55.476808-06:00",
   "Portland": "2026-11-29T03:22:23.849933-06:00",
   "Sacramento": "2026-11-29T03:22:27.254367-06:00",
@@ -4671,7 +4676,7 @@
   "Indianapolis": "2026-11-29T03:23:40.180887-06:00",
   "Cleveland": "2026-11-29T03:23:47.266754-06:00",
   "Nashville": "2026-11-29T03:22:10.299026-06:00",
-  "Raleigh": "2026-11-29T03:21:26.448290-06:00",
+  "Raleigh": "2026-11-29T12:02:29.643576-06:00",
   "Oklahoma City": "2026-11-29T03:21:38.623012-06:00",
   "Tulsa": "2026-11-29T03:21:41.997958-06:00",
   "Omaha": "2026-11-29T03:23:07.499483-06:00",
@@ -4688,7 +4693,9 @@
   "Tucson": "2026-11-29T03:22:55.798346-06:00",
   "Buffalo": "2026-11-28T19:31:35.633106-06:00"
  },
- "hot": [],
+ "hot": [
+  "South Atlantic"
+ ],
  "cycle_seconds": 150,
  "pace": 3.0,
  "pace_since": "2026-11-29T03:21:11.943187-06:00",
