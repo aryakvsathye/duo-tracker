@@ -6962,3 +6962,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-11-29 03:22,Arden Fair,R070,Sacramento,CA,Sacramento,2,1.2,available,MK1E4LL/A
 2026-11-29 03:22,Park Meadows,R228,Lone Tree,CO,Denver,2,12.2,available,MK1F4LL/A
 2026-11-29 03:22,Bayshore,R257,Glendale,WI,,0,78.2,unavailable,MK1E4LL/A
+2026-11-29 03:23,Mall of America,R007,Bloomington,MN,Minneapolis,2,1.2,unavailable,MK1F4LL/A
+2026-11-29 03:23,Twelve Oaks,R041,Novi,MI,Detroit,2,15.6,unavailable,MK1F4LL/A
