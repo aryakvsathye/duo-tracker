@@ -9,7 +9,7 @@
    "MK1E4LL/A": "unavailable"
   },
   "Village Pointe": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Jordan Creek": {
@@ -49,23 +49,23 @@
    "MK1E4LL/A": "unavailable"
   }
  },
- "checks": 36,
+ "checks": 38,
  "errors": 0,
- "events": 11,
+ "events": 12,
  "last_heartbeat": "2026-11-28",
  "nearby": {
   "Village Pointe": {
    "miles": 171.88,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Village Pointe",
+    "MK1F4LL/A": "Currently unavailable at Apple Village Pointe",
     "MK1E4LL/A": "Today at Apple Village Pointe"
    },
-   "quote": "Today at Apple Village Pointe",
+   "quote": "Currently unavailable at Apple Village Pointe",
    "phone": "402-970 4477",
    "lat": 41.261188,
    "lon": -96.183078,
@@ -171,24 +171,8 @@
    ]
   }
  },
- "last_check": "2026-11-29T13:08:59.770223-06:00",
+ "last_check": "2026-11-29T13:10:59.525504-06:00",
  "history": [
-  {
-   "t": "2026-11-26T17:48:32-06:00",
-   "ok": true,
-   "ms": 451,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-26T17:49:32-06:00",
-   "ok": true,
-   "ms": 492,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
   {
    "t": "2026-11-26T17:50:32-06:00",
    "ok": true,
@@ -1099,6 +1083,26 @@
     "Village Pointe"
    ],
    "burst": false
+  },
+  {
+   "t": "2026-11-29T13:08:59-06:00",
+   "ok": true,
+   "ms": 581,
+   "code": 200,
+   "green": [
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-11-29T13:09:59-06:00",
+   "ok": true,
+   "ms": 361,
+   "code": 200,
+   "green": [
+    "Village Pointe"
+   ],
+   "burst": false
   }
  ],
  "field": {
@@ -1106,7 +1110,7 @@
    "miles": 171.88,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Omaha",
