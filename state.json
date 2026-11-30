@@ -49,10 +49,10 @@
    "MK1E4LL/A": "unavailable"
   }
  },
- "checks": 10,
+ "checks": 0,
  "errors": 0,
- "events": 1,
- "last_heartbeat": "2026-11-29",
+ "events": 0,
+ "last_heartbeat": "2026-11-30",
  "nearby": {
   "Country Club Plaza": {
    "miles": 10.11,
@@ -171,107 +171,8 @@
    ]
   }
  },
- "last_check": "2026-11-30T04:02:14.938235-06:00",
+ "last_check": "2026-11-30T17:27:59.708045-06:00",
  "history": [
-  {
-   "t": "2026-11-27T17:41:11-06:00",
-   "ok": true,
-   "ms": 251,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-11-27T17:41:31-06:00",
-   "ok": true,
-   "ms": 561,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-11-27T17:41:51-06:00",
-   "ok": true,
-   "ms": 392,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-11-27T17:42:11-06:00",
-   "ok": true,
-   "ms": 439,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-11-27T17:42:31-06:00",
-   "ok": true,
-   "ms": 434,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-11-27T17:42:51-06:00",
-   "ok": true,
-   "ms": 434,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-11-27T17:43:11-06:00",
-   "ok": true,
-   "ms": 475,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-11-27T17:43:31-06:00",
-   "ok": true,
-   "ms": 499,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-11-27T17:43:51-06:00",
-   "ok": true,
-   "ms": 325,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek"
-   ],
-   "burst": true
-  },
   {
    "t": "2026-11-27T17:44:11-06:00",
    "ok": true,
@@ -1111,6 +1012,78 @@
    "t": "2026-11-30T04:02:14-06:00",
    "ok": true,
    "ms": 583,
+   "code": 200,
+   "green": [],
+   "burst": false
+  },
+  {
+   "t": "2026-11-30T17:19:59-06:00",
+   "ok": true,
+   "ms": 483,
+   "code": 200,
+   "green": [],
+   "burst": false
+  },
+  {
+   "t": "2026-11-30T17:20:59-06:00",
+   "ok": true,
+   "ms": 532,
+   "code": 200,
+   "green": [],
+   "burst": false
+  },
+  {
+   "t": "2026-11-30T17:21:59-06:00",
+   "ok": true,
+   "ms": 446,
+   "code": 200,
+   "green": [],
+   "burst": false
+  },
+  {
+   "t": "2026-11-30T17:22:59-06:00",
+   "ok": true,
+   "ms": 555,
+   "code": 200,
+   "green": [],
+   "burst": false
+  },
+  {
+   "t": "2026-11-30T17:23:59-06:00",
+   "ok": true,
+   "ms": 449,
+   "code": 200,
+   "green": [],
+   "burst": false
+  },
+  {
+   "t": "2026-11-30T17:24:59-06:00",
+   "ok": true,
+   "ms": 645,
+   "code": 200,
+   "green": [],
+   "burst": false
+  },
+  {
+   "t": "2026-11-30T17:25:59-06:00",
+   "ok": true,
+   "ms": 479,
+   "code": 200,
+   "green": [],
+   "burst": false
+  },
+  {
+   "t": "2026-11-30T17:26:59-06:00",
+   "ok": true,
+   "ms": 585,
+   "code": 200,
+   "green": [],
+   "burst": false
+  },
+  {
+   "t": "2026-11-30T17:27:59-06:00",
+   "ok": true,
+   "ms": 387,
    "code": 200,
    "green": [],
    "burst": false
