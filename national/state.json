@@ -1635,18 +1635,14 @@
    "metro": "Miami",
    "tier": 1,
    "miles": 0.2,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-11-29 12:04",
-    "MK1E4LL/A": "2026-11-27 15:37"
-   },
-   "since": "2026-11-27 15:37"
+   "since_by_part": {}
   },
   "R752": {
    "name": "Miami Worldcenter",
@@ -1657,17 +1653,14 @@
    "metro": "Miami",
    "tier": 1,
    "miles": 1.1,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-11-27 15:37"
-   },
-   "since": "2026-11-27 15:37"
+   "since_by_part": {}
   },
   "R115": {
    "name": "Lincoln Road",
@@ -1700,17 +1693,14 @@
    "metro": "Miami",
    "tier": 1,
    "miles": 9.3,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-11-27 15:37"
-   },
-   "since": "2026-11-27 15:37"
+   "since_by_part": {}
   },
   "R012": {
    "name": "The Falls",
@@ -1739,18 +1729,14 @@
    "metro": "Miami",
    "tier": 1,
    "miles": 13.6,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-11-25 08:58",
-    "MK1E4LL/A": "2026-11-27 06:36"
-   },
-   "since": "2026-11-25 08:58"
+   "since_by_part": {}
   },
   "R214": {
    "name": "The Galleria",
@@ -3690,17 +3676,14 @@
    "metro": "Charlotte",
    "tier": 2,
    "miles": 2.5,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-11-29 12:02"
-   },
-   "since": "2026-11-29 12:02"
+   "since_by_part": {}
   },
   "R796": {
    "name": "Birkdale Village",
@@ -3711,18 +3694,14 @@
    "metro": "Charlotte",
    "tier": 2,
    "miles": 19.5,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-11-29 12:02",
-    "MK1E4LL/A": "2026-11-29 12:02"
-   },
-   "since": "2026-11-29 12:02"
+   "since_by_part": {}
   },
   "R293": {
    "name": "Friendly Center",
@@ -4219,8 +4198,8 @@
    "since_by_part": {}
   }
  },
- "last_sweep": "2026-11-29T18:01:57.616091-06:00",
- "metros_ok": 39,
+ "last_sweep": "2026-11-29T18:02:19.383816-06:00",
+ "metros_ok": 45,
  "metros": [
   {
    "metro": "New York",
@@ -4548,10 +4527,10 @@
   "Chicago": "2026-11-29T12:05:33.018937-06:00",
   "Dallas": "2026-11-29T18:01:01.804176-06:00",
   "Houston": "2026-11-29T18:01:09.879103-06:00",
-  "Washington": "2026-11-29T12:05:29.377901-06:00",
+  "Washington": "2026-11-29T18:02:12.736522-06:00",
   "Philadelphia": "2026-11-29T18:01:43.992700-06:00",
-  "Atlanta": "2026-11-29T12:05:39.856289-06:00",
-  "Miami": "2026-11-29T12:05:50.224815-06:00",
+  "Atlanta": "2026-11-29T18:02:16.088423-06:00",
+  "Miami": "2026-11-29T18:02:19.383522-06:00",
   "Phoenix": "2026-11-29T18:00:41.929216-06:00",
   "Boston": "2026-11-29T17:59:56.323519-06:00",
   "San Francisco": "2026-11-29T18:00:20.605687-06:00",
@@ -4564,7 +4543,7 @@
   "Baltimore": "2026-11-29T18:01:54.373028-06:00",
   "St. Louis": "2026-11-29T18:01:13.155559-06:00",
   "Orlando": "2026-11-29T18:01:57.615965-06:00",
-  "Charlotte": "2026-11-29T12:05:18.834717-06:00",
+  "Charlotte": "2026-11-29T18:02:02.903890-06:00",
   "San Antonio": "2026-11-29T18:01:22.766254-06:00",
   "Portland": "2026-11-29T18:00:07.692872-06:00",
   "Sacramento": "2026-11-29T18:00:10.958080-06:00",
@@ -4577,7 +4556,7 @@
   "Indianapolis": "2026-11-29T18:01:30.886107-06:00",
   "Cleveland": "2026-11-29T18:01:34.153317-06:00",
   "Nashville": "2026-11-29T17:59:49.581578-06:00",
-  "Raleigh": "2026-11-29T12:05:22.460705-06:00",
+  "Raleigh": "2026-11-29T18:02:06.162246-06:00",
   "Oklahoma City": "2026-11-29T18:00:38.664357-06:00",
   "Tulsa": "2026-11-29T18:00:48.569804-06:00",
   "Omaha": "2026-11-29T18:00:51.850222-06:00",
@@ -4589,7 +4568,7 @@
   "Salt Lake City": "2026-11-29T18:00:30.623110-06:00",
   "Louisville": "2026-11-29T12:06:39.016594-06:00",
   "Birmingham": "2026-11-29T17:59:46.218953-06:00",
-  "Richmond": "2026-11-29T12:05:25.863864-06:00",
+  "Richmond": "2026-11-29T18:02:09.418217-06:00",
   "Honolulu": "2026-11-29T18:00:14.072191-06:00",
   "Tucson": "2026-11-29T18:00:33.937927-06:00",
   "Buffalo": "2026-11-29T12:05:06.017519-06:00"
@@ -4600,10 +4579,10 @@
   "Chicago": "2026-11-29T12:05:33.018961-06:00",
   "Dallas": "2026-11-29T18:01:01.804198-06:00",
   "Houston": "2026-11-29T18:01:09.879124-06:00",
-  "Washington": "2026-11-29T12:05:29.377925-06:00",
+  "Washington": "2026-11-29T18:02:12.736544-06:00",
   "Philadelphia": "2026-11-29T18:01:43.992719-06:00",
-  "Atlanta": "2026-11-29T12:05:39.856311-06:00",
-  "Miami": "2026-11-29T12:05:50.224840-06:00",
+  "Atlanta": "2026-11-29T18:02:16.088442-06:00",
+  "Miami": "2026-11-29T18:02:19.383541-06:00",
   "Phoenix": "2026-11-29T18:00:41.929238-06:00",
   "Boston": "2026-11-29T17:59:56.323542-06:00",
   "San Francisco": "2026-11-29T18:00:20.605709-06:00",
@@ -4616,7 +4595,7 @@
   "Baltimore": "2026-11-29T18:01:54.373049-06:00",
   "St. Louis": "2026-11-29T18:01:13.155577-06:00",
   "Orlando": "2026-11-29T18:01:57.615984-06:00",
-  "Charlotte": "2026-11-29T12:05:18.834742-06:00",
+  "Charlotte": "2026-11-29T18:02:02.903914-06:00",
   "San Antonio": "2026-11-29T12:02:58.619388-06:00",
   "Portland": "2026-11-29T18:00:07.692895-06:00",
   "Sacramento": "2026-11-29T18:00:10.958102-06:00",
@@ -4629,7 +4608,7 @@
   "Indianapolis": "2026-11-29T18:01:30.886124-06:00",
   "Cleveland": "2026-11-29T18:01:34.153333-06:00",
   "Nashville": "2026-11-29T17:59:49.581602-06:00",
-  "Raleigh": "2026-11-29T12:05:22.460728-06:00",
+  "Raleigh": "2026-11-29T18:02:06.162267-06:00",
   "Oklahoma City": "2026-11-29T18:00:38.664381-06:00",
   "Tulsa": "2026-11-29T18:00:48.569827-06:00",
   "Omaha": "2026-11-29T18:00:51.850243-06:00",
@@ -4641,7 +4620,7 @@
   "Salt Lake City": "2026-11-29T18:00:30.623133-06:00",
   "Louisville": "2026-11-29T12:03:06.995396-06:00",
   "Birmingham": "2026-11-29T17:59:46.218974-06:00",
-  "Richmond": "2026-11-29T12:05:25.863887-06:00",
+  "Richmond": "2026-11-29T18:02:09.418238-06:00",
   "Honolulu": "2026-11-29T18:00:14.072210-06:00",
   "Tucson": "2026-11-29T18:00:33.937949-06:00",
   "Buffalo": "2026-11-28T19:31:35.633106-06:00"
