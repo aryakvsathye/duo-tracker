@@ -7283,3 +7283,18 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-03 03:41,Chandler Fashion Center,R026,Chandler,AZ,Phoenix,1,16.1,available,MK1E4LL/A
 2026-12-03 03:41,Arrowhead,R247,Glendale,AZ,Phoenix,1,14.6,available,MK1F4LL/A
 2026-12-03 03:41,Arrowhead,R247,Glendale,AZ,Phoenix,1,14.6,available,MK1E4LL/A
+2026-12-03 03:41,City Creek Center,R125,Salt Lake City,UT,Salt Lake City,3,0.9,available,MK1E4LL/A
+2026-12-03 03:41,Fashion Place,R461,Murray,UT,Salt Lake City,3,8.3,available,MK1E4LL/A
+2026-12-03 03:41,Station Park,R599,Farmington,UT,Salt Lake City,3,15.7,available,MK1F4LL/A
+2026-12-03 03:41,Station Park,R599,Farmington,UT,Salt Lake City,3,15.7,available,MK1E4LL/A
+2026-12-03 03:41,Village Pointe,R190,Omaha,NE,Omaha,3,0.3,available,MK1F4LL/A
+2026-12-03 03:41,Village Pointe,R190,Omaha,NE,Omaha,3,0.3,available,MK1E4LL/A
+2026-12-03 03:41,Jordan Creek,R109,West Des Moines,IA,Des Moines,3,0.6,available,MK1E4LL/A
+2026-12-03 03:41,Southdale,R054,Edina,MN,Minneapolis,2,5.2,available,MK1F4LL/A
+2026-12-03 03:41,Southdale,R054,Edina,MN,Minneapolis,2,5.2,available,MK1E4LL/A
+2026-12-03 03:41,Mall of America,R007,Bloomington,MN,Minneapolis,2,1.2,available,MK1F4LL/A
+2026-12-03 03:41,Mall of America,R007,Bloomington,MN,Minneapolis,2,1.2,available,MK1E4LL/A
+2026-12-03 03:41,Ridgedale,R183,Minnetonka,MN,Minneapolis,2,13.3,available,MK1F4LL/A
+2026-12-03 03:41,Ridgedale,R183,Minnetonka,MN,Minneapolis,2,13.3,available,MK1E4LL/A
+2026-12-03 03:41,Rosedale Center,R022,Roseville,MN,Minneapolis,2,12.6,available,MK1F4LL/A
+2026-12-03 03:41,Rosedale Center,R022,Roseville,MN,Minneapolis,2,12.6,available,MK1E4LL/A
