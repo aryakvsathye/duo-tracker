@@ -2874,17 +2874,14 @@
    "metro": "Detroit",
    "tier": 2,
    "miles": 15.6,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "East North Central",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-03 03:41"
-   },
-   "since": "2026-12-03 03:41"
+   "since_by_part": {}
   },
   "R763": {
    "name": "Downtown Detroit",
@@ -2949,18 +2946,14 @@
    "metro": "",
    "tier": 0,
    "miles": 69.5,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "East North Central",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-12-03 03:41",
-    "MK1E4LL/A": "2026-12-03 03:41"
-   },
-   "since": "2026-12-03 03:41"
+   "since_by_part": {}
   },
   "R192": {
    "name": "Crocker Park",
@@ -4791,8 +4784,8 @@
    "since": "2026-12-03 03:39"
   }
  },
- "last_sweep": "2026-12-04T01:04:28.350893-06:00",
- "metros_ok": 44,
+ "last_sweep": "2026-12-04T01:04:33.704435-06:00",
+ "metros_ok": 45,
  "metros": [
   {
    "metro": "New York",
@@ -5095,7 +5088,7 @@
    "state": "NY"
   }
  ],
- "retries": 5,
+ "retries": 0,
  "products": {
   "MK1F4LL/A": "iPhone Duo 256GB Night Sky",
   "MK1E4LL/A": "iPhone Duo 256GB Star White"
@@ -5104,14 +5097,14 @@
   "MK1F4LL/A": "Night Sky",
   "MK1E4LL/A": "Star White"
  },
- "metro_skip": {
-  "Cincinnati": 1,
-  "Columbus": 1,
-  "Indianapolis": 1,
-  "Cleveland": 1,
-  "Madison": 1
- },
- "skipped": [],
+ "metro_skip": {},
+ "skipped": [
+  "Cincinnati",
+  "Cleveland",
+  "Columbus",
+  "Indianapolis",
+  "Madison"
+ ],
  "checked_at": {
   "New York": "2026-12-04T01:01:30.932093-06:00",
   "Los Angeles": "2026-12-04T01:03:26.933556-06:00",
@@ -5125,7 +5118,7 @@
   "Phoenix": "2026-12-04T01:04:03.573977-06:00",
   "Boston": "2026-12-04T01:02:58.256598-06:00",
   "San Francisco": "2026-12-04T01:03:30.923131-06:00",
-  "Detroit": "2026-12-03T03:41:59.589553-06:00",
+  "Detroit": "2026-12-04T01:04:33.704192-06:00",
   "Seattle": "2026-12-04T01:03:40.206681-06:00",
   "Minneapolis": "2026-12-04T01:04:20.559215-06:00",
   "San Diego": "2026-12-04T01:03:06.126525-06:00",
@@ -5141,11 +5134,11 @@
   "Pittsburgh": "2026-12-04T01:01:38.806297-06:00",
   "Austin": "2026-12-04T01:03:10.058713-06:00",
   "Las Vegas": "2026-12-04T01:03:02.170410-06:00",
-  "Cincinnati": "2026-12-03T03:42:12.922099-06:00",
+  "Cincinnati": "2026-12-04T01:04:37.204734-06:00",
   "Kansas City": "2026-12-04T01:04:28.350768-06:00",
-  "Columbus": "2026-12-03T03:42:26.196879-06:00",
-  "Indianapolis": "2026-12-03T03:42:39.676442-06:00",
-  "Cleveland": "2026-12-03T03:42:53.067930-06:00",
+  "Columbus": "2026-12-04T01:04:37.204838-06:00",
+  "Indianapolis": "2026-12-04T01:04:37.204928-06:00",
+  "Cleveland": "2026-12-04T01:04:37.205013-06:00",
   "Nashville": "2026-12-04T01:02:45.049230-06:00",
   "Raleigh": "2026-12-04T01:01:46.494046-06:00",
   "Oklahoma City": "2026-12-04T01:02:20.331315-06:00",
@@ -5154,7 +5147,7 @@
   "Des Moines": "2026-12-04T01:04:16.697644-06:00",
   "Little Rock": "2026-12-04T01:02:28.065941-06:00",
   "Memphis": "2026-12-04T01:02:54.373195-06:00",
-  "Madison": "2026-12-03T03:43:06.385113-06:00",
+  "Madison": "2026-12-04T01:04:37.205149-06:00",
   "Albuquerque": "2026-12-04T01:03:47.949246-06:00",
   "Salt Lake City": "2026-12-04T01:03:55.785861-06:00",
   "Louisville": "2026-12-04T01:02:16.437932-06:00",
@@ -5177,7 +5170,7 @@
   "Phoenix": "2026-12-04T01:04:03.573996-06:00",
   "Boston": "2026-12-04T01:02:58.256616-06:00",
   "San Francisco": "2026-12-04T01:03:30.923150-06:00",
-  "Detroit": "2026-12-03T03:41:59.589576-06:00",
+  "Detroit": "2026-12-04T01:04:33.704208-06:00",
   "Seattle": "2026-12-04T01:03:40.206700-06:00",
   "Minneapolis": "2026-12-04T01:04:20.559233-06:00",
   "San Diego": "2026-12-04T01:03:06.126541-06:00",
@@ -5243,6 +5236,5 @@
   "2026-11-28T14:23-06:00",
   "2026-12-03T03:43-06:00"
  ],
- "last_weekly": "2026-W48",
- "last_error": "2026-12-03T03:43-06:00: Cincinnati: HTTP 541; Columbus: HTTP 541; Indianapolis: HTTP 541; Cleveland: HTTP 541; Madison: HTTP 541"
+ "last_weekly": "2026-W48"
 }
