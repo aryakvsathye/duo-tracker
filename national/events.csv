@@ -7542,3 +7542,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-04 09:51,Orland Square Mall,R237,Orland Park,IL,Chicago,1,22.4,available,MK1F4LL/A
 2026-12-04 09:51,Woodfield,R018,Schaumburg,IL,Chicago,1,23.8,unavailable,MK1F4LL/A
 2026-12-04 09:52,Park City,R304,Lancaster,PA,Baltimore,2,48.5,unavailable,MK1F4LL/A
+2026-12-04 09:52,Kenwood Towne Centre,R028,Cincinnati,OH,Cincinnati,2,0.8,available,MK1F4LL/A
+2026-12-04 09:52,Galleria Dallas,R746,Dallas,TX,Dallas,1,4.8,unavailable,MK1E4LL/A
+2026-12-04 09:52,Barton Creek,R085,Austin,TX,Austin,2,2.7,unavailable,MK1E4LL/A
+2026-12-04 09:52,Highland Village,R437,Houston,TX,Houston,1,1.4,unavailable,MK1F4LL/A
