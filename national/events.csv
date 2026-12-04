@@ -7546,3 +7546,16 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-04 09:52,Galleria Dallas,R746,Dallas,TX,Dallas,1,4.8,unavailable,MK1E4LL/A
 2026-12-04 09:52,Barton Creek,R085,Austin,TX,Austin,2,2.7,unavailable,MK1E4LL/A
 2026-12-04 09:52,Highland Village,R437,Houston,TX,Houston,1,1.4,unavailable,MK1F4LL/A
+2026-12-04 09:52,Boylston Street,R149,Boston,MA,Boston,1,0.4,available,MK1F4LL/A
+2026-12-04 09:52,Rockingham Park,R027,Salem,NH,Boston,1,29.9,unavailable,MK1F4LL/A
+2026-12-04 09:52,Rockingham Park,R027,Salem,NH,Boston,1,29.9,unavailable,MK1E4LL/A
+2026-12-04 09:52,Pheasant Lane,R354,Nashua,NH,Boston,1,30.5,unavailable,MK1F4LL/A
+2026-12-04 09:52,Town Square,R219,Las Vegas,NV,Las Vegas,2,3.6,unavailable,MK1E4LL/A
+2026-12-04 09:52,Promenade Temecula,R345,Temecula,CA,,0,51.9,unavailable,MK1E4LL/A
+2026-12-04 09:52,Briarwood,R230,Ann Arbor,MI,Detroit,2,36.3,available,MK1E4LL/A
+2026-12-04 09:52,Franklin Park Mall,R299,Toledo,OH,,0,64.2,available,MK1E4LL/A
+2026-12-04 09:52,Eastwood Towne Center,R616,Lansing,MI,,0,69.5,available,MK1E4LL/A
+2026-12-04 09:52,Woodland,R132,Grand Rapids,MI,,0,124.9,unavailable,MK1F4LL/A
+2026-12-04 09:52,UTC,R082,San Diego,CA,San Diego,2,7.9,unavailable,MK1E4LL/A
+2026-12-04 09:52,South Coast Plaza,R004,Costa Mesa,CA,,0,76.9,unavailable,MK1F4LL/A
+2026-12-04 09:52,Los Cerritos,R300,Cerritos,CA,,0,93.1,unavailable,MK1F4LL/A
