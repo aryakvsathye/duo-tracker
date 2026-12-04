@@ -7452,3 +7452,34 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-04 01:03,University Village,R072,Seattle,WA,Seattle,2,3.9,unavailable,MK1F4LL/A
 2026-12-04 01:03,River Park Square,R420,Spokane,WA,,0,225.2,available,MK1F4LL/A
 2026-12-04 01:03,Roseville,R298,Roseville,CA,Sacramento,2,14.6,available,MK1F4LL/A
+2026-12-04 01:03,Broadway Plaza,R014,Walnut Creek,CA,San Francisco,1,20.4,available,MK1F4LL/A
+2026-12-04 01:03,Broadway Plaza,R014,Walnut Creek,CA,San Francisco,1,20.4,unavailable,MK1E4LL/A
+2026-12-04 01:03,Vintage Faire,R322,Modesto,CA,,0,67.2,available,MK1E4LL/A
+2026-12-04 01:03,Montgomery Village,R044,Santa Rosa,CA,,0,68.2,available,MK1F4LL/A
+2026-12-04 01:03,4th Street,R414,Berkeley,CA,San Francisco,1,8.0,unavailable,MK1F4LL/A
+2026-12-04 01:03,4th Street,R414,Berkeley,CA,San Francisco,1,8.0,available,MK1E4LL/A
+2026-12-04 01:03,Bay Street,R057,Emeryville,CA,San Francisco,1,7.0,available,MK1E4LL/A
+2026-12-04 01:03,Corte Madera,R071,Corte Madera,CA,San Francisco,1,11.1,unavailable,MK1F4LL/A
+2026-12-04 01:03,Union Square,R075,San Francisco,CA,San Francisco,1,0.2,available,MK1E4LL/A
+2026-12-04 01:03,Chestnut Street,R217,San Francisco,CA,San Francisco,1,1.8,available,MK1E4LL/A
+2026-12-04 01:03,Ala Moana,R073,Honolulu,HI,Honolulu,3,0.4,available,MK1F4LL/A
+2026-12-04 01:03,Ala Moana,R073,Honolulu,HI,Honolulu,3,0.4,available,MK1E4LL/A
+2026-12-04 01:03,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,available,MK1F4LL/A
+2026-12-04 01:03,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,available,MK1E4LL/A
+2026-12-04 01:03,Century City,R108,Los Angeles,CA,Los Angeles,1,0.2,available,MK1E4LL/A
+2026-12-04 01:03,Beverly Center,R124,Los Angeles,CA,Los Angeles,1,2.5,available,MK1E4LL/A
+2026-12-04 01:03,Tower Theatre,R720,Los Angeles,CA,Los Angeles,1,9.2,available,MK1F4LL/A
+2026-12-04 01:03,Tower Theatre,R720,Los Angeles,CA,Los Angeles,1,9.2,available,MK1E4LL/A
+2026-12-04 01:03,Manhattan Village,R122,Manhattan Beach,CA,Los Angeles,1,11.0,available,MK1F4LL/A
+2026-12-04 01:03,Topanga,R189,Canoga Park,CA,Los Angeles,1,14.1,available,MK1E4LL/A
+2026-12-04 01:03,Del Amo,R777,Torrance,CA,Los Angeles,1,15.9,available,MK1F4LL/A
+2026-12-04 01:03,Hillsdale,R231,San Mateo,CA,San Francisco,1,18.4,available,MK1E4LL/A
+2026-12-04 01:03,Palo Alto,R002,Palo Alto,CA,San Francisco,1,27.4,available,MK1F4LL/A
+2026-12-04 01:03,Palo Alto,R002,Palo Alto,CA,San Francisco,1,27.4,available,MK1E4LL/A
+2026-12-04 01:03,International Plaza,R019,Tampa,FL,Tampa,2,1.1,unavailable,MK1F4LL/A
+2026-12-04 01:03,Brandon,R289,Brandon,FL,Tampa,2,13.0,available,MK1F4LL/A
+2026-12-04 01:03,Millenia,R053,Orlando,FL,Orlando,2,3.5,available,MK1F4LL/A
+2026-12-04 01:03,Florida Mall,R143,Orlando,FL,Orlando,2,4.9,available,MK1F4LL/A
+2026-12-04 01:03,Altamonte,R291,Altamonte Springs,FL,Orlando,2,16.0,available,MK1F4LL/A
+2026-12-04 01:03,Altamonte,R291,Altamonte Springs,FL,Orlando,2,16.0,unavailable,MK1E4LL/A
+2026-12-04 01:03,University Town Center,R615,Sarasota,FL,Tampa,2,40.9,unavailable,MK1E4LL/A
