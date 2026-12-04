@@ -7303,3 +7303,51 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-03 03:41,Eastwood Towne Center,R616,Lansing,MI,,0,69.5,available,MK1E4LL/A
 2026-12-03 03:41,Woodland,R132,Grand Rapids,MI,,0,124.9,available,MK1F4LL/A
 2026-12-03 03:41,Woodland,R132,Grand Rapids,MI,,0,124.9,available,MK1E4LL/A
+2026-12-04 01:01,Upper West Side,R251,New York,NY,New York,1,0.5,available,MK1F4LL/A
+2026-12-04 01:01,Upper West Side,R251,New York,NY,New York,1,0.5,available,MK1E4LL/A
+2026-12-04 01:01,Grand Central,R415,New York,NY,New York,1,1.1,available,MK1F4LL/A
+2026-12-04 01:01,West 14th Street,R250,New York,NY,New York,1,2.1,available,MK1E4LL/A
+2026-12-04 01:01,SoHo,R032,New York,NY,New York,1,3.0,available,MK1E4LL/A
+2026-12-04 01:01,Williamsburg,R594,Brooklyn,NY,New York,1,3.9,available,MK1E4LL/A
+2026-12-04 01:01,World Trade Center,R654,New York,NY,New York,1,4.1,available,MK1F4LL/A
+2026-12-04 01:01,World Trade Center,R654,New York,NY,New York,1,4.1,available,MK1E4LL/A
+2026-12-04 01:01,Downtown Brooklyn,R715,Brooklyn,NY,New York,1,5.7,available,MK1F4LL/A
+2026-12-04 01:01,Downtown Brooklyn,R715,Brooklyn,NY,New York,1,5.7,available,MK1E4LL/A
+2026-12-04 01:01,Queens Center,R612,Elmhurst,NY,New York,1,6.5,available,MK1F4LL/A
+2026-12-04 01:01,Queens Center,R612,Elmhurst,NY,New York,1,6.5,available,MK1E4LL/A
+2026-12-04 01:01,The Mall at Bay Plaza,R753,Bronx,NY,New York,1,10.6,available,MK1F4LL/A
+2026-12-04 01:01,Cherry Hill,R206,Cherry Hill,NJ,Philadelphia,1,8.0,unavailable,MK1F4LL/A
+2026-12-04 01:01,Willow Grove Park,R234,Willow Grove,PA,Philadelphia,1,13.1,available,MK1F4LL/A
+2026-12-04 01:01,Sagemore,R088,Marlton,NJ,Philadelphia,1,14.5,available,MK1F4LL/A
+2026-12-04 01:01,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,available,MK1E4LL/A
+2026-12-04 01:01,Lehigh Valley,R281,Whitehall,PA,Philadelphia,1,49.3,available,MK1F4LL/A
+2026-12-04 01:01,Lehigh Valley,R281,Whitehall,PA,Philadelphia,1,49.3,available,MK1E4LL/A
+2026-12-04 01:01,Bridgewater,R104,Bridgewater,NJ,,0,52.5,available,MK1F4LL/A
+2026-12-04 01:01,Menlo Park,R067,Edison,NJ,,0,60.3,unavailable,MK1E4LL/A
+2026-12-04 01:01,Walnut Street,R162,Philadelphia,PA,Philadelphia,1,0.5,unavailable,MK1E4LL/A
+2026-12-04 01:01,Quaker Bridge,R549,Lawrence Township,NJ,Philadelphia,1,34.9,unavailable,MK1E4LL/A
+2026-12-04 01:01,Ross Park,R413,Pittsburgh,PA,Pittsburgh,2,2.2,unavailable,MK1F4LL/A
+2026-12-04 01:01,Summit Mall,R353,Akron,OH,Cleveland,2,24.0,unavailable,MK1F4LL/A
+2026-12-04 01:01,Eton,R081,Woodmere,OH,Cleveland,2,2.4,unavailable,MK1F4LL/A
+2026-12-04 01:01,Easton Town Center,R009,Columbus,OH,Columbus,2,2.7,unavailable,MK1F4LL/A
+2026-12-04 01:01,Polaris Fashion Place,R417,Columbus,OH,Columbus,2,9.5,unavailable,MK1F4LL/A
+2026-12-04 01:01,Polaris Fashion Place,R417,Columbus,OH,Columbus,2,9.5,available,MK1E4LL/A
+2026-12-04 01:01,Walden Galleria,R016,Buffalo,NY,Buffalo,3,0.6,unavailable,MK1F4LL/A
+2026-12-04 01:01,Reston,R271,Reston,VA,Washington,1,18.6,available,MK1F4LL/A
+2026-12-04 01:01,Shadyside,R096,Pittsburgh,PA,Pittsburgh,2,9.0,unavailable,MK1E4LL/A
+2026-12-04 01:01,SouthPark,R083,Charlotte,NC,Charlotte,2,2.5,unavailable,MK1F4LL/A
+2026-12-04 01:01,SouthPark,R083,Charlotte,NC,Charlotte,2,2.5,available,MK1E4LL/A
+2026-12-04 01:01,Birkdale Village,R796,Huntersville,NC,Charlotte,2,19.5,unavailable,MK1F4LL/A
+2026-12-04 01:01,Southpoint,R049,Durham,NC,Raleigh,2,14.0,unavailable,MK1F4LL/A
+2026-12-04 01:01,Charleston,R318,Charleston,SC,,0,172.2,unavailable,MK1F4LL/A
+2026-12-04 01:01,West Town Mall,R203,Knoxville,TN,,0,144.5,available,MK1F4LL/A
+2026-12-04 01:01,Friendly Center,R293,Greensboro,NC,,0,65.4,unavailable,MK1F4LL/A
+2026-12-04 01:01,Friendly Center,R293,Greensboro,NC,,0,65.4,unavailable,MK1E4LL/A
+2026-12-04 01:01,Haywood Mall,R355,Greenville,SC,,0,89.9,unavailable,MK1F4LL/A
+2026-12-04 01:01,Haywood Mall,R355,Greenville,SC,,0,89.9,unavailable,MK1E4LL/A
+2026-12-04 01:01,Avalon,R080,Alpharetta,GA,Atlanta,1,16.1,unavailable,MK1E4LL/A
+2026-12-04 01:01,Perimeter,R184,Atlanta,GA,Atlanta,1,5.3,unavailable,MK1F4LL/A
+2026-12-04 01:01,Perimeter,R184,Atlanta,GA,Atlanta,1,5.3,unavailable,MK1E4LL/A
+2026-12-04 01:01,Short Pump Town Center,R078,Richmond,VA,Richmond,3,1.1,unavailable,MK1E4LL/A
+2026-12-04 01:01,Pentagon City,R129,Arlington,VA,Washington,1,3.9,available,MK1E4LL/A
+2026-12-04 01:01,Lynnhaven Mall,R614,Virginia Beach,VA,,0,103.6,unavailable,MK1E4LL/A
