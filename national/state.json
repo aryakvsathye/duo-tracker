@@ -751,14 +751,17 @@
    "metro": "Dallas",
    "tier": 1,
    "miles": 1.0,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-04 16:54"
+   },
+   "since": "2026-12-04 16:54"
   },
   "R042": {
    "name": "Knox Street",
@@ -790,14 +793,18 @@
    "metro": "Dallas",
    "tier": 1,
    "miles": 4.8,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 16:54",
+    "MK1E4LL/A": "2026-12-04 16:54"
+   },
+   "since": "2026-12-04 16:54"
   },
   "R151": {
    "name": "Southlake Town Square",
@@ -808,14 +815,18 @@
    "metro": "Dallas",
    "tier": 1,
    "miles": 20.4,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 16:54",
+    "MK1E4LL/A": "2026-12-04 16:54"
+   },
+   "since": "2026-12-04 16:54"
   },
   "R316": {
    "name": "University Park Village",
@@ -826,14 +837,17 @@
    "metro": "Dallas",
    "tier": 1,
    "miles": 34.5,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-04 16:54"
+   },
+   "since": "2026-12-04 16:54"
   },
   "R216": {
    "name": "Domain NORTHSIDE",
@@ -844,14 +858,18 @@
    "metro": "Austin",
    "tier": 2,
    "miles": 9.3,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 16:54",
+    "MK1E4LL/A": "2026-12-04 16:54"
+   },
+   "since": "2026-12-04 16:54"
   },
   "R130": {
    "name": "Penn Square",
@@ -864,15 +882,15 @@
    "miles": 1.2,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-03 03:40"
+    "MK1E4LL/A": "2026-12-04 16:54"
    },
-   "since": "2026-12-03 03:40"
+   "since": "2026-12-04 16:54"
   },
   "R085": {
    "name": "Barton Creek",
@@ -883,14 +901,18 @@
    "metro": "Austin",
    "tier": 2,
    "miles": 2.7,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 16:54",
+    "MK1E4LL/A": "2026-12-04 16:54"
+   },
+   "since": "2026-12-04 16:54"
   },
   "R126": {
    "name": "The Woodlands",
@@ -1535,13 +1557,12 @@
    "miles": 49.3,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-04 01:01",
     "MK1E4LL/A": "2026-12-04 01:01"
    },
    "since": "2026-12-04 01:01"
@@ -2846,13 +2867,12 @@
    "miles": 0.6,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "East North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-04 09:51",
     "MK1E4LL/A": "2026-12-04 09:51"
    },
    "since": "2026-12-04 09:51"
@@ -2967,13 +2987,12 @@
    "miles": 22.4,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "East North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-03 03:39",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -4042,12 +4061,13 @@
    "miles": 1.2,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 16:54",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -4063,12 +4083,13 @@
    "miles": 6.8,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 16:54",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -4084,12 +4105,13 @@
    "miles": 10.1,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 16:54",
     "MK1E4LL/A": "2026-12-04 01:02"
    },
    "since": "2026-12-04 01:02"
@@ -4103,14 +4125,18 @@
    "metro": "Kansas City",
    "tier": 2,
    "miles": 10.5,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 16:54",
+    "MK1E4LL/A": "2026-12-04 16:54"
+   },
+   "since": "2026-12-04 16:54"
   },
   "R066": {
    "name": "The Fashion Mall at Keystone",
@@ -4143,14 +4169,17 @@
    "metro": "Memphis",
    "tier": 3,
    "miles": 0.6,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "East South Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-04 16:54"
+   },
+   "since": "2026-12-04 16:54"
   },
   "R264": {
    "name": "Oxmoor",
@@ -4413,14 +4442,17 @@
    "metro": "Pittsburgh",
    "tier": 2,
    "miles": 9.0,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-04 16:54"
+   },
+   "since": "2026-12-04 16:54"
   },
   "R147": {
    "name": "South Hills Village",
@@ -4470,17 +4502,14 @@
    "metro": "Buffalo",
    "tier": 3,
    "miles": 0.6,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-03 03:39"
-   },
-   "since": "2026-12-03 03:39"
+   "since_by_part": {}
   },
   "R094": {
    "name": "Victoria Gardens",
@@ -4611,13 +4640,12 @@
    "miles": 3.3,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-04 01:02",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -4781,8 +4809,8 @@
    "since_by_part": {}
   }
  },
- "last_sweep": "2026-12-04T16:54:35.916874-06:00",
- "metros_ok": 6,
+ "last_sweep": "2026-12-04T16:54:59.291742-06:00",
+ "metros_ok": 12,
  "metros": [
   {
    "metro": "New York",
@@ -5135,23 +5163,23 @@
   "Columbus": "2026-12-04T09:55:17.450154-06:00",
   "Indianapolis": "2026-12-04T09:55:44.442322-06:00",
   "Cleveland": "2026-12-04T09:53:10.729495-06:00",
-  "Nashville": "2026-12-04T09:52:33.892019-06:00",
+  "Nashville": "2026-12-04T16:54:45.466008-06:00",
   "Raleigh": "2026-12-04T09:55:03.986713-06:00",
-  "Oklahoma City": "2026-12-04T09:52:10.983746-06:00",
-  "Tulsa": "2026-12-04T09:52:14.471821-06:00",
+  "Oklahoma City": "2026-12-04T16:54:55.876461-06:00",
+  "Tulsa": "2026-12-04T16:54:59.291609-06:00",
   "Omaha": "2026-12-04T09:54:06.756221-06:00",
   "Des Moines": "2026-12-04T09:54:12.217526-06:00",
   "Little Rock": "2026-12-04T09:52:17.992898-06:00",
-  "Memphis": "2026-12-04T09:52:40.859665-06:00",
+  "Memphis": "2026-12-04T16:54:48.882779-06:00",
   "Madison": "2026-12-04T09:53:14.134667-06:00",
   "Albuquerque": "2026-12-04T09:53:41.944498-06:00",
   "Salt Lake City": "2026-12-04T09:53:49.448445-06:00",
   "Louisville": "2026-12-04T16:54:35.916591-06:00",
-  "Birmingham": "2026-12-04T09:52:30.451817-06:00",
+  "Birmingham": "2026-12-04T16:54:41.957219-06:00",
   "Richmond": "2026-12-04T09:55:30.965312-06:00",
   "Honolulu": "2026-12-04T09:53:27.917920-06:00",
   "Tucson": "2026-12-04T09:53:52.894969-06:00",
-  "Buffalo": "2026-12-04T09:51:50.824702-06:00"
+  "Buffalo": "2026-12-04T16:54:52.460799-06:00"
  },
  "ok_at": {
   "New York": "2026-12-04T09:54:29.555609-06:00",
@@ -5187,23 +5215,23 @@
   "Columbus": "2026-12-04T09:53:01.808998-06:00",
   "Indianapolis": "2026-12-04T09:53:07.344992-06:00",
   "Cleveland": "2026-12-04T09:53:10.729516-06:00",
-  "Nashville": "2026-12-04T09:52:33.892040-06:00",
+  "Nashville": "2026-12-04T16:54:45.466031-06:00",
   "Raleigh": "2026-12-04T09:51:30.694442-06:00",
-  "Oklahoma City": "2026-12-04T09:52:10.983768-06:00",
-  "Tulsa": "2026-12-04T09:52:14.471843-06:00",
+  "Oklahoma City": "2026-12-04T16:54:55.876485-06:00",
+  "Tulsa": "2026-12-04T16:54:59.291631-06:00",
   "Omaha": "2026-12-04T09:54:06.756241-06:00",
   "Des Moines": "2026-12-04T09:54:12.217548-06:00",
   "Little Rock": "2026-12-04T09:52:17.992919-06:00",
-  "Memphis": "2026-12-04T09:52:40.859687-06:00",
+  "Memphis": "2026-12-04T16:54:48.882801-06:00",
   "Madison": "2026-12-04T09:53:14.134688-06:00",
   "Albuquerque": "2026-12-04T09:53:41.944519-06:00",
   "Salt Lake City": "2026-12-04T09:53:49.448468-06:00",
   "Louisville": "2026-12-04T16:54:35.916612-06:00",
-  "Birmingham": "2026-12-04T09:52:30.451839-06:00",
+  "Birmingham": "2026-12-04T16:54:41.957240-06:00",
   "Richmond": "2026-12-04T09:51:34.149961-06:00",
   "Honolulu": "2026-12-04T09:53:27.917933-06:00",
   "Tucson": "2026-12-04T09:53:52.894989-06:00",
-  "Buffalo": "2026-12-04T09:51:50.824722-06:00"
+  "Buffalo": "2026-12-04T16:54:52.460823-06:00"
  },
  "hot": [
   "South Atlantic",
