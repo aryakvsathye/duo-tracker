@@ -7706,3 +7706,12 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-04 16:57,Pasadena,R034,Pasadena,CA,,0,216.7,available,MK1F4LL/A
 2026-12-04 16:57,SouthPark,R083,Charlotte,NC,Charlotte,2,2.5,available,MK1F4LL/A
 2026-12-04 16:57,Southpoint,R049,Durham,NC,Raleigh,2,14.0,available,MK1F4LL/A
+2026-12-04 22:02,Fritz Farm,R288,Lexington,KY,,0,62.5,unavailable,MK1F4LL/A
+2026-12-04 22:02,University Park Mall,R360,Mishawaka,IN,,0,74.7,unavailable,MK1E4LL/A
+2026-12-04 22:02,Cumberland Mall,R591,Atlanta,GA,Atlanta,1,6.5,available,MK1E4LL/A
+2026-12-04 22:02,Bridge Street,R266,Huntsville,AL,,0,87.9,unavailable,MK1E4LL/A
+2026-12-04 22:02,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,unavailable,MK1E4LL/A
+2026-12-04 22:02,Mall of Georgia,R259,Buford,GA,Atlanta,1,26.3,unavailable,MK1E4LL/A
+2026-12-04 22:02,Walden Galleria,R016,Buffalo,NY,Buffalo,3,0.6,available,MK1F4LL/A
+2026-12-04 22:02,Walden Galleria,R016,Buffalo,NY,Buffalo,3,0.6,available,MK1E4LL/A
+2026-12-04 22:02,South Hills Village,R147,Pittsburgh,PA,Pittsburgh,2,14.1,unavailable,MK1E4LL/A
