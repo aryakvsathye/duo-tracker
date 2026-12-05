@@ -7861,3 +7861,11 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-05 15:20,Michigan Avenue,R035,Chicago,IL,Chicago,1,0.5,available,MK1F4LL/A
 2026-12-05 15:20,Orland Square Mall,R237,Orland Park,IL,Chicago,1,22.4,available,MK1F4LL/A
 2026-12-05 15:20,University Park Mall,R360,Mishawaka,IN,,0,74.7,available,MK1E4LL/A
+2026-12-05 15:20,Kenwood Towne Centre,R028,Cincinnati,OH,Cincinnati,2,0.8,available,MK1F4LL/A
+2026-12-05 15:20,Haywood Mall,R355,Greenville,SC,,0,89.9,available,MK1E4LL/A
+2026-12-05 15:20,Augusta,R364,Augusta,GA,,0,133.9,unavailable,MK1E4LL/A
+2026-12-05 15:20,Miami Worldcenter,R752,Miami,FL,Miami,1,1.1,available,MK1F4LL/A
+2026-12-05 15:20,Dadeland,R312,Miami,FL,Miami,1,9.3,available,MK1F4LL/A
+2026-12-05 15:20,The Falls,R012,Miami,FL,Miami,1,12.5,available,MK1F4LL/A
+2026-12-05 15:20,Aventura,R087,Aventura,FL,Miami,1,13.6,unavailable,MK1F4LL/A
+2026-12-05 15:20,Boca Raton,R074,Boca Raton,FL,Miami,1,41.6,available,MK1F4LL/A
