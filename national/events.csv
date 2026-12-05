@@ -7733,3 +7733,12 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-04 22:03,Oakbrook,R056,Oak Brook,IL,Chicago,1,17.4,unavailable,MK1F4LL/A
 2026-12-04 22:03,Orland Square Mall,R237,Orland Park,IL,Chicago,1,22.4,unavailable,MK1F4LL/A
 2026-12-04 22:03,Deer Park,R258,Deer Park,IL,Chicago,1,28.8,unavailable,MK1E4LL/A
+2026-12-04 22:03,Ala Moana,R073,Honolulu,HI,Honolulu,3,0.4,unavailable,MK1F4LL/A
+2026-12-04 22:03,Ala Moana,R073,Honolulu,HI,Honolulu,3,0.4,unavailable,MK1E4LL/A
+2026-12-04 22:03,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,unavailable,MK1F4LL/A
+2026-12-04 22:03,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,unavailable,MK1E4LL/A
+2026-12-04 22:03,The Americana at Brand,R451,Glendale,CA,Los Angeles,1,10.8,unavailable,MK1F4LL/A
+2026-12-04 22:03,Stonestown,R033,San Francisco,CA,San Francisco,1,5.8,available,MK1E4LL/A
+2026-12-04 22:04,Bellevue Square,R003,Bellevue,WA,Seattle,2,2.5,unavailable,MK1F4LL/A
+2026-12-04 22:04,Cielo Vista Mall,R492,El Paso,TX,,0,230.6,unavailable,MK1F4LL/A
+2026-12-04 22:04,Cherry Creek,R047,Denver,CO,Denver,2,0.8,unavailable,MK1F4LL/A
