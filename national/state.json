@@ -772,12 +772,13 @@
    "miles": 1.0,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 22:02",
     "MK1E4LL/A": "2026-12-04 16:54"
    },
    "since": "2026-12-04 16:54"
@@ -793,12 +794,13 @@
    "miles": 3.0,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 22:02",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -814,13 +816,12 @@
    "miles": 4.8,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-04 16:54",
     "MK1E4LL/A": "2026-12-04 16:54"
    },
    "since": "2026-12-04 16:54"
@@ -858,12 +859,13 @@
    "miles": 34.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 22:02",
     "MK1E4LL/A": "2026-12-04 16:54"
    },
    "since": "2026-12-04 16:54"
@@ -944,13 +946,12 @@
    "miles": 28.7,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-03 03:40",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -966,12 +967,13 @@
    "miles": 15.2,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-04 22:03",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -1136,13 +1138,12 @@
    "miles": 8.4,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-04 16:55",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -4108,13 +4109,12 @@
    "miles": 10.1,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-04 16:54",
     "MK1E4LL/A": "2026-12-04 01:02"
    },
    "since": "2026-12-04 01:02"
@@ -4819,8 +4819,8 @@
    "since_by_part": {}
   }
  },
- "last_sweep": "2026-12-04T22:02:49.739830-06:00",
- "metros_ok": 5,
+ "last_sweep": "2026-12-04T22:03:11.867220-06:00",
+ "metros_ok": 10,
  "metros": [
   {
    "metro": "New York",
@@ -5149,8 +5149,8 @@
   "New York": "2026-12-04T16:56:50.045310-06:00",
   "Los Angeles": "2026-12-04T16:56:02.410361-06:00",
   "Chicago": "2026-12-04T16:55:40.286044-06:00",
-  "Dallas": "2026-12-04T16:55:07.693477-06:00",
-  "Houston": "2026-12-04T16:55:11.246262-06:00",
+  "Dallas": "2026-12-04T22:03:07.908916-06:00",
+  "Houston": "2026-12-04T22:03:11.866980-06:00",
   "Washington": "2026-12-04T16:57:07.901691-06:00",
   "Philadelphia": "2026-12-04T16:56:53.668802-06:00",
   "Atlanta": "2026-12-04T16:57:12.747175-06:00",
@@ -5181,11 +5181,11 @@
   "Cleveland": "2026-12-04T16:55:33.526486-06:00",
   "Nashville": "2026-12-04T22:02:41.745565-06:00",
   "Raleigh": "2026-12-04T16:57:07.072498-06:00",
-  "Oklahoma City": "2026-12-04T16:54:55.876461-06:00",
-  "Tulsa": "2026-12-04T16:54:59.291609-06:00",
+  "Oklahoma City": "2026-12-04T22:02:55.809970-06:00",
+  "Tulsa": "2026-12-04T22:02:59.895002-06:00",
   "Omaha": "2026-12-04T16:56:31.338243-06:00",
   "Des Moines": "2026-12-04T16:56:36.096033-06:00",
-  "Little Rock": "2026-12-04T16:55:04.236839-06:00",
+  "Little Rock": "2026-12-04T22:03:03.935527-06:00",
   "Memphis": "2026-12-04T22:02:45.700047-06:00",
   "Madison": "2026-12-04T16:55:36.919118-06:00",
   "Albuquerque": "2026-12-04T16:56:14.109264-06:00",
@@ -5201,8 +5201,8 @@
   "New York": "2026-12-04T16:56:50.045323-06:00",
   "Los Angeles": "2026-12-04T16:56:02.410385-06:00",
   "Chicago": "2026-12-04T16:55:40.286067-06:00",
-  "Dallas": "2026-12-04T16:55:07.693500-06:00",
-  "Houston": "2026-12-04T16:55:11.246285-06:00",
+  "Dallas": "2026-12-04T22:03:07.908936-06:00",
+  "Houston": "2026-12-04T22:03:11.867000-06:00",
   "Washington": "2026-12-04T16:57:07.901705-06:00",
   "Philadelphia": "2026-12-04T16:56:53.668825-06:00",
   "Atlanta": "2026-12-04T16:57:12.747199-06:00",
@@ -5233,11 +5233,11 @@
   "Cleveland": "2026-12-04T16:55:33.526509-06:00",
   "Nashville": "2026-12-04T22:02:41.745586-06:00",
   "Raleigh": "2026-12-04T09:51:30.694442-06:00",
-  "Oklahoma City": "2026-12-04T16:54:55.876485-06:00",
-  "Tulsa": "2026-12-04T16:54:59.291631-06:00",
+  "Oklahoma City": "2026-12-04T22:02:55.809991-06:00",
+  "Tulsa": "2026-12-04T22:02:59.895022-06:00",
   "Omaha": "2026-12-04T16:56:31.338260-06:00",
   "Des Moines": "2026-12-04T16:56:36.096054-06:00",
-  "Little Rock": "2026-12-04T16:55:04.236853-06:00",
+  "Little Rock": "2026-12-04T22:03:03.935547-06:00",
   "Memphis": "2026-12-04T22:02:45.700065-06:00",
   "Madison": "2026-12-04T16:55:36.919141-06:00",
   "Albuquerque": "2026-12-04T16:56:14.109292-06:00",
