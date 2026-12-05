@@ -1,11 +1,11 @@
 {
  "stock": {
   "Country Club Plaza": {
-   "MK1F4LL/A": "unavailable",
+   "MK1F4LL/A": "available",
    "MK1E4LL/A": "available"
   },
   "Leawood": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Village Pointe": {
@@ -21,7 +21,7 @@
    "MK1E4LL/A": "available"
   },
   "West County": {
-   "MK1F4LL/A": "unavailable",
+   "MK1F4LL/A": "available",
    "MK1E4LL/A": "available"
   },
   "Saint Louis Galleria": {
@@ -34,7 +34,7 @@
   },
   "The Promenade at Chenal": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Saddle Creek": {
    "MK1F4LL/A": "unavailable",
@@ -51,21 +51,21 @@
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 4,
  "last_heartbeat": "2026-12-05",
  "nearby": {
   "Country Club Plaza": {
    "miles": 10.11,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
+    "MK1F4LL/A": "Today at Apple Country Club Plaza",
     "MK1E4LL/A": "Today at Apple Country Club Plaza"
    },
-   "quote": "Currently unavailable at Apple Country Club Plaza",
+   "quote": "Today at Apple Country Club Plaza",
    "phone": "816-448 9200",
    "lat": 39.0413,
    "lon": -94.590172,
@@ -86,14 +86,14 @@
    "miles": 10.47,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Leawood",
+    "MK1F4LL/A": "Currently unavailable at Apple Leawood",
     "MK1E4LL/A": "Today at Apple Leawood"
    },
-   "quote": "Today at Apple Leawood",
+   "quote": "Currently unavailable at Apple Leawood",
    "phone": "913-234 9800",
    "lat": 38.91131,
    "lon": -94.6378,
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-05T09:06:52.376429-06:00",
+ "last_check": "2026-12-05T16:15:16.390451-06:00",
  "history": [
   {
    "t": "2026-11-29T13:09:59-06:00",
@@ -1203,7 +1203,7 @@
    "miles": 10.11,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "city": "Kansas City",
@@ -1213,7 +1213,7 @@
    "miles": 10.47,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Leawood",
@@ -1253,7 +1253,7 @@
    "miles": 234.82,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "city": "Saint Louis",
@@ -1278,16 +1278,6 @@
    },
    "city": "Oklahoma City",
    "state": "OK"
-  },
-  "The Promenade at Chenal": {
-   "miles": 320.42,
-   "status": "available",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
-   },
-   "city": "Little Rock",
-   "state": "AR"
   },
   "Saddle Creek": {
    "miles": 385.15,
@@ -1318,6 +1308,16 @@
    },
    "city": "Naperville",
    "state": "IL"
+  },
+  "The Promenade at Chenal": {
+   "miles": 320.42,
+   "status": "unavailable",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
+   },
+   "city": "Little Rock",
+   "state": "AR"
   }
  },
  "token_expires": "2026-11-26",
@@ -1330,16 +1330,12 @@
   "MK1E4LL/A": "Star White"
  },
  "wave": {
-  "since": "2026-12-04T17:53:00.524615-06:00",
+  "since": "2026-12-05T16:15:16.390462-06:00",
   "stores": [
-   "Leawood",
-   "Jordan Creek",
-   "Woodland Hills",
-   "West County",
-   "Penn Square",
-   "Main Place"
+   "Country Club Plaza",
+   "West County"
   ],
-  "until": "2026-12-04T18:23:00-06:00"
+  "until": "2026-12-05T16:45:00-06:00"
  },
  "wave_alerted_at": "2026-11-25T12:16:25.491283-06:00"
 }
