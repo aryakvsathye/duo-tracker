@@ -49,7 +49,7 @@
    "MK1E4LL/A": "available"
   }
  },
- "checks": 0,
+ "checks": 27,
  "errors": 0,
  "events": 4,
  "last_heartbeat": "2026-12-05",
@@ -171,240 +171,8 @@
    ]
   }
  },
- "last_check": "2026-12-05T16:15:16.390451-06:00",
+ "last_check": "2026-12-05T16:23:56.000858-06:00",
  "history": [
-  {
-   "t": "2026-11-29T13:09:59-06:00",
-   "ok": true,
-   "ms": 361,
-   "code": 200,
-   "green": [
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T13:10:59-06:00",
-   "ok": true,
-   "ms": 342,
-   "code": 200,
-   "green": [
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T13:11:59-06:00",
-   "ok": true,
-   "ms": 571,
-   "code": 200,
-   "green": [
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T13:12:59-06:00",
-   "ok": true,
-   "ms": 391,
-   "code": 200,
-   "green": [
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T13:13:59-06:00",
-   "ok": true,
-   "ms": 360,
-   "code": 200,
-   "green": [
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T13:14:59-06:00",
-   "ok": true,
-   "ms": 453,
-   "code": 200,
-   "green": [
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T13:15:59-06:00",
-   "ok": true,
-   "ms": 404,
-   "code": 200,
-   "green": [
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T13:16:59-06:00",
-   "ok": true,
-   "ms": 332,
-   "code": 200,
-   "green": [
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T19:20:15-06:00",
-   "ok": true,
-   "ms": 422,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T19:21:15-06:00",
-   "ok": true,
-   "ms": 397,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T19:22:15-06:00",
-   "ok": true,
-   "ms": 355,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T19:23:15-06:00",
-   "ok": true,
-   "ms": 372,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T19:24:15-06:00",
-   "ok": true,
-   "ms": 488,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T19:25:15-06:00",
-   "ok": true,
-   "ms": 361,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T19:26:15-06:00",
-   "ok": true,
-   "ms": 349,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T19:27:15-06:00",
-   "ok": true,
-   "ms": 465,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-29T19:28:15-06:00",
-   "ok": true,
-   "ms": 579,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T04:02:14-06:00",
-   "ok": true,
-   "ms": 583,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T17:19:59-06:00",
-   "ok": true,
-   "ms": 483,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T17:20:59-06:00",
-   "ok": true,
-   "ms": 532,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T17:21:59-06:00",
-   "ok": true,
-   "ms": 446,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T17:22:59-06:00",
-   "ok": true,
-   "ms": 555,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T17:23:59-06:00",
-   "ok": true,
-   "ms": 449,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T17:24:59-06:00",
-   "ok": true,
-   "ms": 645,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T17:25:59-06:00",
-   "ok": true,
-   "ms": 479,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T17:26:59-06:00",
-   "ok": true,
-   "ms": 585,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
-  {
-   "t": "2026-11-30T17:27:59-06:00",
-   "ok": true,
-   "ms": 387,
-   "code": 200,
-   "green": [],
-   "burst": false
-  },
   {
    "t": "2026-12-04T11:07:11-06:00",
    "ok": true,
@@ -1196,6 +964,357 @@
     "Village Pointe"
    ],
    "burst": false
+  },
+  {
+   "t": "2026-12-05T16:15:15-06:00",
+   "ok": true,
+   "ms": 640,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:15:35-06:00",
+   "ok": true,
+   "ms": 536,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:15:55-06:00",
+   "ok": true,
+   "ms": 426,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:16:15-06:00",
+   "ok": true,
+   "ms": 404,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:16:35-06:00",
+   "ok": true,
+   "ms": 510,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:16:55-06:00",
+   "ok": true,
+   "ms": 390,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:17:15-06:00",
+   "ok": true,
+   "ms": 447,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:17:35-06:00",
+   "ok": true,
+   "ms": 343,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:17:55-06:00",
+   "ok": true,
+   "ms": 399,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:18:15-06:00",
+   "ok": true,
+   "ms": 532,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:18:35-06:00",
+   "ok": true,
+   "ms": 777,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:18:55-06:00",
+   "ok": true,
+   "ms": 523,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:19:15-06:00",
+   "ok": true,
+   "ms": 467,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:19:35-06:00",
+   "ok": true,
+   "ms": 583,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:19:55-06:00",
+   "ok": true,
+   "ms": 383,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:20:15-06:00",
+   "ok": true,
+   "ms": 427,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:20:35-06:00",
+   "ok": true,
+   "ms": 381,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:20:55-06:00",
+   "ok": true,
+   "ms": 370,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:21:15-06:00",
+   "ok": true,
+   "ms": 390,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:21:35-06:00",
+   "ok": true,
+   "ms": 303,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:21:55-06:00",
+   "ok": true,
+   "ms": 564,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:22:15-06:00",
+   "ok": true,
+   "ms": 376,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:22:35-06:00",
+   "ok": true,
+   "ms": 435,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:22:55-06:00",
+   "ok": true,
+   "ms": 371,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:23:15-06:00",
+   "ok": true,
+   "ms": 530,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:23:35-06:00",
+   "ok": true,
+   "ms": 609,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
+  },
+  {
+   "t": "2026-12-05T16:23:55-06:00",
+   "ok": true,
+   "ms": 270,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": true
   }
  ],
  "field": {
