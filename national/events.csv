@@ -7759,3 +7759,6 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-04 22:05,Valley Plaza,R550,Bakersfield,CA,,0,223.3,unavailable,MK1F4LL/A
 2026-12-04 22:05,Pasadena,R034,Pasadena,CA,,0,216.7,unavailable,MK1F4LL/A
 2026-12-04 22:05,SouthPark,R083,Charlotte,NC,Charlotte,2,2.5,unavailable,MK1F4LL/A
+2026-12-04 22:05,Lynnhaven Mall,R614,Virginia Beach,VA,,0,103.6,available,MK1F4LL/A
+2026-12-04 22:05,Lynnhaven Mall,R614,Virginia Beach,VA,,0,103.6,available,MK1E4LL/A
+2026-12-04 22:05,Columbia,R168,Columbia,MD,Baltimore,2,17.7,unavailable,MK1F4LL/A
