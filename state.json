@@ -38,20 +38,20 @@
   },
   "Saddle Creek": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Hilldale": {
    "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Main Place": {
-   "MK1F4LL/A": "unavailable",
+   "MK1F4LL/A": "available",
    "MK1E4LL/A": "available"
   }
  },
  "checks": 27,
  "errors": 0,
- "events": 4,
+ "events": 6,
  "last_heartbeat": "2026-12-05",
  "nearby": {
   "Country Club Plaza": {
@@ -62,10 +62,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Country Club Plaza",
-    "MK1E4LL/A": "Today at Apple Country Club Plaza"
+    "MK1F4LL/A": "Tomorrow at Apple Country Club Plaza",
+    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
    },
-   "quote": "Today at Apple Country Club Plaza",
+   "quote": "Tomorrow at Apple Country Club Plaza",
    "phone": "816-448 9200",
    "lat": 39.0413,
    "lon": -94.590172,
@@ -91,7 +91,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Leawood",
-    "MK1E4LL/A": "Today at Apple Leawood"
+    "MK1E4LL/A": "Tomorrow at Apple Leawood"
    },
    "quote": "Currently unavailable at Apple Leawood",
    "phone": "913-234 9800",
@@ -118,10 +118,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Village Pointe",
-    "MK1E4LL/A": "Today at Apple Village Pointe"
+    "MK1F4LL/A": "Tomorrow at Apple Village Pointe",
+    "MK1E4LL/A": "Tomorrow at Apple Village Pointe"
    },
-   "quote": "Today at Apple Village Pointe",
+   "quote": "Tomorrow at Apple Village Pointe",
    "phone": "402-970 4477",
    "lat": 41.261188,
    "lon": -96.183078,
@@ -146,10 +146,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Jordan Creek",
-    "MK1E4LL/A": "Today at Apple Jordan Creek"
+    "MK1F4LL/A": "Tomorrow at Apple Jordan Creek",
+    "MK1E4LL/A": "Tomorrow at Apple Jordan Creek"
    },
-   "quote": "Today at Apple Jordan Creek",
+   "quote": "Tomorrow at Apple Jordan Creek",
    "phone": "515-440 9900",
    "lat": 41.570044,
    "lon": -93.803773,
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-05T16:23:56.000858-06:00",
+ "last_check": "2026-12-05T21:19:14.199305-06:00",
  "history": [
   {
    "t": "2026-12-04T11:07:11-06:00",
@@ -1398,16 +1398,6 @@
    "city": "Oklahoma City",
    "state": "OK"
   },
-  "Saddle Creek": {
-   "miles": 385.15,
-   "status": "available",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
-   },
-   "city": "Germantown",
-   "state": "TN"
-  },
   "Hilldale": {
    "miles": 394.05,
    "status": "available",
@@ -1422,7 +1412,7 @@
    "miles": 397.06,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "city": "Naperville",
@@ -1437,6 +1427,16 @@
    },
    "city": "Little Rock",
    "state": "AR"
+  },
+  "Saddle Creek": {
+   "miles": 385.15,
+   "status": "unavailable",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
+   },
+   "city": "Germantown",
+   "state": "TN"
   }
  },
  "token_expires": "2026-11-26",
