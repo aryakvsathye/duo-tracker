@@ -680,17 +680,14 @@
    "metro": "Chicago",
    "tier": 1,
    "miles": 28.8,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Chicago",
    "region": "East North Central",
-   "since_by_part": {
-    "MK1F4LL/A": "2026-12-06 04:48"
-   },
-   "since": "2026-12-06 04:48"
+   "since_by_part": {}
   },
   "R360": {
    "name": "University Park Mall",
@@ -724,13 +721,12 @@
    "miles": 71.6,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "East North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-05 15:20",
     "MK1E4LL/A": "2026-12-05 15:20"
    },
    "since": "2026-12-05 15:20"
@@ -3076,13 +3072,12 @@
    "miles": 22.4,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "East North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-05 15:19",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -3139,17 +3134,14 @@
    "metro": "Cleveland",
    "tier": 2,
    "miles": 24.0,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "East North Central",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-03 03:39"
-   },
-   "since": "2026-12-03 03:39"
+   "since_by_part": {}
   },
   "R417": {
    "name": "Polaris Fashion Place",
@@ -3503,13 +3495,12 @@
    "miles": 13.3,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-04 22:04",
     "MK1E4LL/A": "2026-12-03 03:41"
    },
    "since": "2026-12-03 03:41"
@@ -4285,13 +4276,12 @@
    "miles": 1.8,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "East South Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-05 15:18",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -4513,17 +4503,14 @@
    "metro": "Pittsburgh",
    "tier": 2,
    "miles": 2.2,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-05 20:29"
-   },
-   "since": "2026-12-05 20:29"
+   "since_by_part": {}
   },
   "R096": {
    "name": "Shadyside",
@@ -4552,14 +4539,17 @@
    "metro": "Pittsburgh",
    "tier": 2,
    "miles": 14.1,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-06 12:58"
+   },
+   "since": "2026-12-06 12:58"
   },
   "R009": {
    "name": "Easton Town Center",
@@ -4702,14 +4692,17 @@
    "metro": "Cincinnati",
    "tier": 2,
    "miles": 36.9,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "East North Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-06 12:58"
+   },
+   "since": "2026-12-06 12:58"
   },
   "R288": {
    "name": "Fritz Farm",
@@ -4916,8 +4909,8 @@
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-06T04:51:50.952841-06:00",
- "metros_ok": 45,
+ "last_sweep": "2026-12-06T12:58:37.619214-06:00",
+ "metros_ok": 6,
  "metros": [
   {
    "metro": "New York",
@@ -5240,7 +5233,7 @@
  "checked_at": {
   "New York": "2026-12-06T04:51:00.661957-06:00",
   "Los Angeles": "2026-12-06T04:51:54.453837-06:00",
-  "Chicago": "2026-12-06T04:48:50.012267-06:00",
+  "Chicago": "2026-12-06T12:58:19.730322-06:00",
   "Dallas": "2026-12-06T04:51:12.639623-06:00",
   "Houston": "2026-12-06T04:51:16.493438-06:00",
   "Washington": "2026-12-06T04:49:47.707928-06:00",
@@ -5250,9 +5243,9 @@
   "Phoenix": "2026-12-06T04:50:20.407898-06:00",
   "Boston": "2026-12-06T04:51:46.837900-06:00",
   "San Francisco": "2026-12-06T04:50:03.199732-06:00",
-  "Detroit": "2026-12-06T04:48:53.843263-06:00",
+  "Detroit": "2026-12-06T12:58:23.411447-06:00",
   "Seattle": "2026-12-06T04:51:26.023354-06:00",
-  "Minneapolis": "2026-12-06T04:49:11.237881-06:00",
+  "Minneapolis": "2026-12-06T12:58:37.618889-06:00",
   "San Diego": "2026-12-06T04:51:33.754031-06:00",
   "Tampa": "2026-12-06T04:49:22.693279-06:00",
   "Denver": "2026-12-06T04:50:24.319345-06:00",
@@ -5266,10 +5259,10 @@
   "Pittsburgh": "2026-12-06T04:51:08.663422-06:00",
   "Austin": "2026-12-06T04:51:29.939715-06:00",
   "Las Vegas": "2026-12-06T04:50:28.136961-06:00",
-  "Cincinnati": "2026-12-06T04:48:57.644197-06:00",
+  "Cincinnati": "2026-12-06T12:58:27.231075-06:00",
   "Kansas City": "2026-12-06T04:50:35.817013-06:00",
-  "Columbus": "2026-12-06T04:49:01.483231-06:00",
-  "Indianapolis": "2026-12-06T04:49:05.274609-06:00",
+  "Columbus": "2026-12-06T12:58:30.608868-06:00",
+  "Indianapolis": "2026-12-06T12:58:34.148767-06:00",
   "Cleveland": "2026-12-06T04:51:54.453661-06:00",
   "Nashville": "2026-12-06T04:50:49.201588-06:00",
   "Raleigh": "2026-12-06T04:49:40.048380-06:00",
@@ -5292,7 +5285,7 @@
  "ok_at": {
   "New York": "2026-12-06T04:51:00.661973-06:00",
   "Los Angeles": "2026-12-05T20:31:24.940863-06:00",
-  "Chicago": "2026-12-06T04:48:50.012282-06:00",
+  "Chicago": "2026-12-06T12:58:19.730344-06:00",
   "Dallas": "2026-12-06T04:51:12.639639-06:00",
   "Houston": "2026-12-06T04:51:16.493456-06:00",
   "Washington": "2026-12-06T04:49:47.707945-06:00",
@@ -5302,9 +5295,9 @@
   "Phoenix": "2026-12-06T04:50:20.407916-06:00",
   "Boston": "2026-12-06T04:51:46.837919-06:00",
   "San Francisco": "2026-12-06T04:50:03.199751-06:00",
-  "Detroit": "2026-12-06T04:48:53.843279-06:00",
+  "Detroit": "2026-12-06T12:58:23.411470-06:00",
   "Seattle": "2026-12-06T04:51:26.023374-06:00",
-  "Minneapolis": "2026-12-06T04:49:11.237900-06:00",
+  "Minneapolis": "2026-12-06T12:58:37.618915-06:00",
   "San Diego": "2026-12-06T04:51:33.754049-06:00",
   "Tampa": "2026-12-06T04:49:22.693296-06:00",
   "Denver": "2026-12-06T04:50:24.319363-06:00",
@@ -5318,10 +5311,10 @@
   "Pittsburgh": "2026-12-06T04:51:08.663439-06:00",
   "Austin": "2026-12-06T04:51:29.939732-06:00",
   "Las Vegas": "2026-12-06T04:50:28.136979-06:00",
-  "Cincinnati": "2026-12-06T04:48:57.644214-06:00",
+  "Cincinnati": "2026-12-06T12:58:27.231095-06:00",
   "Kansas City": "2026-12-06T04:50:35.817031-06:00",
-  "Columbus": "2026-12-06T04:49:01.483244-06:00",
-  "Indianapolis": "2026-12-06T04:49:05.274625-06:00",
+  "Columbus": "2026-12-06T12:58:30.608888-06:00",
+  "Indianapolis": "2026-12-06T12:58:34.148788-06:00",
   "Cleveland": "2026-12-05T20:29:53.203268-06:00",
   "Nashville": "2026-12-06T04:50:49.201606-06:00",
   "Raleigh": "2026-12-06T04:49:40.048397-06:00",
@@ -5341,10 +5334,13 @@
   "Tucson": "2026-12-06T04:50:16.624992-06:00",
   "Buffalo": "2026-12-06T04:50:56.867544-06:00"
  },
- "hot": [],
+ "hot": [
+  "East North Central",
+  "Middle Atlantic"
+ ],
  "cycle_seconds": 150,
- "pace": 3.5,
- "pace_since": "2026-12-06T04:48:49.652107-06:00",
+ "pace": 3.0,
+ "pace_since": "2026-12-06T12:58:19.229210-06:00",
  "slow_until": "2026-12-05T20:54:06.081025-06:00",
  "blocks": [
   "2026-11-23T07:29-06:00",

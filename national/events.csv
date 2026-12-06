@@ -8002,3 +8002,12 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-06 04:51,Washington Square,R090,Tigard,OR,Portland,2,3.4,available,MK1E4LL/A
 2026-12-06 04:51,Boylston Street,R149,Boston,MA,Boston,1,0.4,unavailable,MK1F4LL/A
 2026-12-06 04:51,Montgomery Village,R044,Santa Rosa,CA,,0,68.2,unavailable,MK1F4LL/A
+2026-12-06 12:58,Mayfair,R059,Wauwatosa,WI,,0,71.6,unavailable,MK1F4LL/A
+2026-12-06 12:58,Deer Park,R258,Deer Park,IL,Chicago,1,28.8,unavailable,MK1F4LL/A
+2026-12-06 12:58,Crocker Park,R192,Westlake,OH,Cleveland,2,22.4,unavailable,MK1F4LL/A
+2026-12-06 12:58,Summit Mall,R353,Akron,OH,Cleveland,2,24.0,unavailable,MK1E4LL/A
+2026-12-06 12:58,The Greene,R518,Beavercreek,OH,Cincinnati,2,36.9,available,MK1E4LL/A
+2026-12-06 12:58,Oxmoor,R264,Louisville,KY,Louisville,3,1.8,unavailable,MK1F4LL/A
+2026-12-06 12:58,South Hills Village,R147,Pittsburgh,PA,Pittsburgh,2,14.1,available,MK1E4LL/A
+2026-12-06 12:58,Ross Park,R413,Pittsburgh,PA,Pittsburgh,2,2.2,unavailable,MK1E4LL/A
+2026-12-06 12:58,Ridgedale,R183,Minnetonka,MN,Minneapolis,2,13.3,unavailable,MK1F4LL/A
