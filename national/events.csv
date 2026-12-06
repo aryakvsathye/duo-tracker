@@ -7923,3 +7923,11 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-05 15:21,Summerlin,R650,Las Vegas,NV,Las Vegas,2,9.4,available,MK1F4LL/A
 2026-12-05 15:21,Pasadena,R034,Pasadena,CA,,0,216.7,available,MK1F4LL/A
 2026-12-05 15:21,Pasadena,R034,Pasadena,CA,,0,216.7,available,MK1E4LL/A
+2026-12-05 20:29,Domain NORTHSIDE,R216,Austin,TX,Austin,2,9.3,available,MK1F4LL/A
+2026-12-05 20:29,First Colony Mall,R205,Sugar Land,TX,Houston,1,14.5,available,MK1F4LL/A
+2026-12-05 20:29,The Woodlands,R126,The Woodlands,TX,Houston,1,28.7,unavailable,MK1F4LL/A
+2026-12-05 20:29,MarketStreet,R011,Lynnfield,MA,Boston,1,11.6,unavailable,MK1F4LL/A
+2026-12-05 20:29,Main Place,R348,Naperville,IL,Chicago,1,28.5,available,MK1F4LL/A
+2026-12-05 20:29,Ross Park,R413,Pittsburgh,PA,Pittsburgh,2,2.2,available,MK1E4LL/A
+2026-12-05 20:29,Somerset,R055,Troy,MI,Detroit,2,0.6,unavailable,MK1F4LL/A
+2026-12-05 20:29,Twelve Oaks,R041,Novi,MI,Detroit,2,15.6,unavailable,MK1F4LL/A
