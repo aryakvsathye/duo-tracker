@@ -49,10 +49,10 @@
    "MK1E4LL/A": "available"
   }
  },
- "checks": 39,
+ "checks": 0,
  "errors": 0,
- "events": 9,
- "last_heartbeat": "2026-12-05",
+ "events": 0,
+ "last_heartbeat": "2026-12-06",
  "nearby": {
   "Country Club Plaza": {
    "miles": 10.11,
@@ -118,10 +118,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Village Pointe",
-    "MK1E4LL/A": "Today at Apple Village Pointe"
+    "MK1F4LL/A": "Tomorrow at Apple Village Pointe",
+    "MK1E4LL/A": "Tomorrow at Apple Village Pointe"
    },
-   "quote": "Today at Apple Village Pointe",
+   "quote": "Tomorrow at Apple Village Pointe",
    "phone": "402-970 4477",
    "lat": 41.261188,
    "lon": -96.183078,
@@ -171,92 +171,8 @@
    ]
   }
  },
- "last_check": "2026-12-06T14:45:08.481028-06:00",
+ "last_check": "2026-12-06T14:51:08.438939-06:00",
  "history": [
-  {
-   "t": "2026-12-04T11:11:11-06:00",
-   "ok": true,
-   "ms": 290,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-04T11:11:31-06:00",
-   "ok": true,
-   "ms": 375,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-04T11:11:51-06:00",
-   "ok": true,
-   "ms": 312,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-04T11:12:11-06:00",
-   "ok": true,
-   "ms": 337,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-04T11:12:31-06:00",
-   "ok": true,
-   "ms": 357,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-04T11:12:51-06:00",
-   "ok": true,
-   "ms": 373,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-04T11:13:11-06:00",
-   "ok": true,
-   "ms": 351,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
   {
    "t": "2026-12-04T11:13:31-06:00",
    "ok": true,
@@ -1319,6 +1235,97 @@
    "t": "2026-12-06T14:44:08-06:00",
    "ok": true,
    "ms": 388,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-06T14:45:08-06:00",
+   "ok": true,
+   "ms": 374,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-06T14:46:08-06:00",
+   "ok": true,
+   "ms": 691,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-06T14:47:08-06:00",
+   "ok": true,
+   "ms": 326,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-06T14:48:08-06:00",
+   "ok": true,
+   "ms": 317,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-06T14:49:08-06:00",
+   "ok": true,
+   "ms": 261,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-06T14:50:08-06:00",
+   "ok": true,
+   "ms": 329,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-06T14:51:08-06:00",
+   "ok": true,
+   "ms": 331,
    "code": 200,
    "green": [
     "Country Club Plaza",
