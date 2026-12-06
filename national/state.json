@@ -1176,12 +1176,13 @@
    "miles": 0.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-06 12:58",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -1279,12 +1280,13 @@
    "miles": 10.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-06 12:58",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -1366,13 +1368,12 @@
    "miles": 17.7,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-05 15:18",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -1691,13 +1692,12 @@
    "miles": 0.1,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-05 20:30",
     "MK1E4LL/A": "2026-12-05 20:30"
    },
    "since": "2026-12-05 20:30"
@@ -1734,15 +1734,15 @@
    "miles": 6.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1E4LL/A": "2026-12-06 04:49"
+    "MK1F4LL/A": "2026-12-06 12:58"
    },
-   "since": "2026-12-06 04:49"
+   "since": "2026-12-06 12:58"
   },
   "R080": {
    "name": "Avalon",
@@ -1753,17 +1753,14 @@
    "metro": "Atlanta",
    "tier": 1,
    "miles": 16.1,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-04 16:54"
-   },
-   "since": "2026-12-04 16:54"
+   "since_by_part": {}
   },
   "R259": {
    "name": "Mall of Georgia",
@@ -1812,12 +1809,13 @@
    "miles": 89.9,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-06 12:58",
     "MK1E4LL/A": "2026-12-05 15:20"
    },
    "since": "2026-12-05 15:20"
@@ -1833,12 +1831,13 @@
    "miles": 0.6,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "East South Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-06 12:58",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -1854,12 +1853,13 @@
    "miles": 144.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "East South Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-06 12:58",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -1873,17 +1873,14 @@
    "metro": "",
    "tier": 0,
    "miles": 87.9,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Chicago",
    "region": "East South Central",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-05 15:18"
-   },
-   "since": "2026-12-05 15:18"
+   "since_by_part": {}
   },
   "R513": {
    "name": "CoolSprings Galleria",
@@ -1954,13 +1951,12 @@
    "miles": 1.1,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-05 15:20",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -2150,17 +2146,14 @@
    "metro": "",
    "tier": 0,
    "miles": 104.7,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-04 16:54"
-   },
-   "since": "2026-12-04 16:54"
+   "since_by_part": {}
   },
   "R185": {
    "name": "Coconut Point",
@@ -3768,13 +3761,12 @@
    "miles": 1.1,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-05 15:20",
     "MK1E4LL/A": "2026-12-03 03:41"
    },
    "since": "2026-12-03 03:41"
@@ -3898,13 +3890,12 @@
    "miles": 124.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-05 15:20",
     "MK1E4LL/A": "2026-12-03 03:41"
    },
    "since": "2026-12-03 03:41"
@@ -4584,13 +4575,12 @@
    "miles": 0.6,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-04 22:02",
     "MK1E4LL/A": "2026-12-04 22:02"
    },
    "since": "2026-12-04 22:02"
@@ -4877,12 +4867,13 @@
    "miles": 67.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-06 12:58",
     "MK1E4LL/A": "2026-12-04 09:51"
    },
    "since": "2026-12-04 09:51"
@@ -4909,8 +4900,8 @@
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-06T12:58:37.619214-06:00",
- "metros_ok": 6,
+ "last_sweep": "2026-12-06T12:59:00.771511-06:00",
+ "metros_ok": 12,
  "metros": [
   {
    "metro": "New York",
@@ -5238,8 +5229,8 @@
   "Houston": "2026-12-06T04:51:16.493438-06:00",
   "Washington": "2026-12-06T04:49:47.707928-06:00",
   "Philadelphia": "2026-12-06T04:51:04.716089-06:00",
-  "Atlanta": "2026-12-06T04:49:15.003196-06:00",
-  "Miami": "2026-12-06T04:49:18.890733-06:00",
+  "Atlanta": "2026-12-06T12:58:42.931895-06:00",
+  "Miami": "2026-12-06T12:58:46.364379-06:00",
   "Phoenix": "2026-12-06T04:50:20.407898-06:00",
   "Boston": "2026-12-06T04:51:46.837900-06:00",
   "San Francisco": "2026-12-06T04:50:03.199732-06:00",
@@ -5247,11 +5238,11 @@
   "Seattle": "2026-12-06T04:51:26.023354-06:00",
   "Minneapolis": "2026-12-06T12:58:37.618889-06:00",
   "San Diego": "2026-12-06T04:51:33.754031-06:00",
-  "Tampa": "2026-12-06T04:49:22.693279-06:00",
+  "Tampa": "2026-12-06T12:58:49.917911-06:00",
   "Denver": "2026-12-06T04:50:24.319345-06:00",
-  "Baltimore": "2026-12-06T04:49:26.616929-06:00",
+  "Baltimore": "2026-12-06T12:58:53.700070-06:00",
   "St. Louis": "2026-12-06T04:50:31.979523-06:00",
-  "Orlando": "2026-12-06T04:49:30.400407-06:00",
+  "Orlando": "2026-12-06T12:59:00.771359-06:00",
   "Charlotte": "2026-12-06T04:49:36.203381-06:00",
   "San Antonio": "2026-12-06T04:51:22.017737-06:00",
   "Portland": "2026-12-06T04:51:41.400127-06:00",
@@ -5280,7 +5271,7 @@
   "Richmond": "2026-12-06T04:49:43.879333-06:00",
   "Honolulu": "2026-12-06T04:51:54.453481-06:00",
   "Tucson": "2026-12-06T04:50:16.624974-06:00",
-  "Buffalo": "2026-12-06T04:50:56.867527-06:00"
+  "Buffalo": "2026-12-06T12:58:57.270223-06:00"
  },
  "ok_at": {
   "New York": "2026-12-06T04:51:00.661973-06:00",
@@ -5290,8 +5281,8 @@
   "Houston": "2026-12-06T04:51:16.493456-06:00",
   "Washington": "2026-12-06T04:49:47.707945-06:00",
   "Philadelphia": "2026-12-06T04:51:04.716106-06:00",
-  "Atlanta": "2026-12-06T04:49:15.003212-06:00",
-  "Miami": "2026-12-06T04:49:18.890750-06:00",
+  "Atlanta": "2026-12-06T12:58:42.931918-06:00",
+  "Miami": "2026-12-06T12:58:46.364403-06:00",
   "Phoenix": "2026-12-06T04:50:20.407916-06:00",
   "Boston": "2026-12-06T04:51:46.837919-06:00",
   "San Francisco": "2026-12-06T04:50:03.199751-06:00",
@@ -5299,11 +5290,11 @@
   "Seattle": "2026-12-06T04:51:26.023374-06:00",
   "Minneapolis": "2026-12-06T12:58:37.618915-06:00",
   "San Diego": "2026-12-06T04:51:33.754049-06:00",
-  "Tampa": "2026-12-06T04:49:22.693296-06:00",
+  "Tampa": "2026-12-06T12:58:49.917933-06:00",
   "Denver": "2026-12-06T04:50:24.319363-06:00",
-  "Baltimore": "2026-12-06T04:49:26.616957-06:00",
+  "Baltimore": "2026-12-06T12:58:53.700090-06:00",
   "St. Louis": "2026-12-06T04:50:31.979539-06:00",
-  "Orlando": "2026-12-06T04:49:30.400425-06:00",
+  "Orlando": "2026-12-06T12:59:00.771381-06:00",
   "Charlotte": "2026-12-06T04:49:36.203399-06:00",
   "San Antonio": "2026-12-06T04:51:22.017755-06:00",
   "Portland": "2026-12-06T04:51:41.400147-06:00",
@@ -5332,7 +5323,7 @@
   "Richmond": "2026-12-06T04:49:43.879349-06:00",
   "Honolulu": "2026-12-05T20:31:21.353002-06:00",
   "Tucson": "2026-12-06T04:50:16.624992-06:00",
-  "Buffalo": "2026-12-06T04:50:56.867544-06:00"
+  "Buffalo": "2026-12-06T12:58:57.270247-06:00"
  },
  "hot": [
   "East North Central",
