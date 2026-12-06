@@ -7933,3 +7933,13 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-05 20:29,Twelve Oaks,R041,Novi,MI,Detroit,2,15.6,unavailable,MK1F4LL/A
 2026-12-05 20:29,Deer Park,R258,Deer Park,IL,Chicago,1,28.8,unavailable,MK1F4LL/A
 2026-12-05 20:30,Briarwood,R230,Ann Arbor,MI,Detroit,2,36.3,unavailable,MK1E4LL/A
+2026-12-05 20:30,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,available,MK1F4LL/A
+2026-12-05 20:30,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,available,MK1E4LL/A
+2026-12-05 20:30,Avalon,R080,Alpharetta,GA,Atlanta,1,16.1,unavailable,MK1F4LL/A
+2026-12-05 20:30,Cumberland Mall,R591,Atlanta,GA,Atlanta,1,6.5,unavailable,MK1E4LL/A
+2026-12-05 20:30,CoolSprings Galleria,R513,Franklin,TN,Nashville,2,8.9,unavailable,MK1E4LL/A
+2026-12-05 20:30,Aventura,R087,Aventura,FL,Miami,1,13.6,available,MK1F4LL/A
+2026-12-05 20:30,Altamonte,R291,Altamonte Springs,FL,Orlando,2,16.0,available,MK1F4LL/A
+2026-12-05 20:30,Pentagon City,R129,Arlington,VA,Washington,1,3.9,available,MK1F4LL/A
+2026-12-05 20:30,Friendly Center,R293,Greensboro,NC,,0,65.4,unavailable,MK1F4LL/A
+2026-12-05 20:30,Birkdale Village,R796,Huntersville,NC,Charlotte,2,19.5,unavailable,MK1F4LL/A
