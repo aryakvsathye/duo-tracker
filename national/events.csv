@@ -8041,3 +8041,16 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-06 12:59,Friendly Center,R293,Greensboro,NC,,0,65.4,available,MK1F4LL/A
 2026-12-06 12:59,Charleston,R318,Charleston,SC,,0,172.2,unavailable,MK1F4LL/A
 2026-12-06 12:59,Lynnhaven Mall,R614,Virginia Beach,VA,,0,103.6,unavailable,MK1F4LL/A
+2026-12-06 12:59,NorthPark Center,R144,Dallas,TX,Dallas,1,1.0,unavailable,MK1F4LL/A
+2026-12-06 12:59,Domain NORTHSIDE,R216,Austin,TX,Austin,2,9.3,available,MK1F4LL/A
+2026-12-06 12:59,Saint Louis Galleria,R114,Saint Louis,MO,St. Louis,2,1.2,unavailable,MK1F4LL/A
+2026-12-06 12:59,Corte Madera,R071,Corte Madera,CA,San Francisco,1,11.1,unavailable,MK1F4LL/A
+2026-12-06 12:59,Stonestown,R033,San Francisco,CA,San Francisco,1,5.8,unavailable,MK1F4LL/A
+2026-12-06 12:59,Stonestown,R033,San Francisco,CA,San Francisco,1,5.8,unavailable,MK1E4LL/A
+2026-12-06 12:59,Palo Alto,R002,Palo Alto,CA,San Francisco,1,27.4,unavailable,MK1E4LL/A
+2026-12-06 12:59,SanTan Village,R267,Gilbert,AZ,Phoenix,1,21.6,available,MK1F4LL/A
+2026-12-06 12:59,Scottsdale Quarter,R292,Scottsdale,AZ,Phoenix,1,10.0,available,MK1F4LL/A
+2026-12-06 12:59,Scottsdale Quarter,R292,Scottsdale,AZ,Phoenix,1,10.0,available,MK1E4LL/A
+2026-12-06 12:59,Cherry Creek,R047,Denver,CO,Denver,2,0.8,unavailable,MK1F4LL/A
+2026-12-06 12:59,Fashion Place,R461,Murray,UT,Salt Lake City,3,8.3,unavailable,MK1F4LL/A
+2026-12-06 12:59,The Forum Shops,R161,Las Vegas,NV,Las Vegas,2,0.4,available,MK1F4LL/A
