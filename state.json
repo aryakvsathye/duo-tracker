@@ -1,7 +1,7 @@
 {
  "stock": {
   "Country Club Plaza": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Leawood": {
@@ -25,7 +25,7 @@
    "MK1E4LL/A": "available"
   },
   "Saint Louis Galleria": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Penn Square": {
@@ -51,21 +51,21 @@
  },
  "checks": 37,
  "errors": 0,
- "events": 6,
+ "events": 8,
  "last_heartbeat": "2026-12-05",
  "nearby": {
   "Country Club Plaza": {
    "miles": 10.11,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Country Club Plaza",
+    "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
     "MK1E4LL/A": "Today at Apple Country Club Plaza"
    },
-   "quote": "Today at Apple Country Club Plaza",
+   "quote": "Currently unavailable at Apple Country Club Plaza",
    "phone": "816-448 9200",
    "lat": 39.0413,
    "lon": -94.590172,
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-06T06:15:37.484345-06:00",
+ "last_check": "2026-12-06T14:43:08.565069-06:00",
  "history": [
   {
    "t": "2026-12-04T11:10:31-06:00",
@@ -1332,7 +1332,7 @@
    "miles": 10.11,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Kansas City",
@@ -1392,7 +1392,7 @@
    "miles": 239.77,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Saint Louis",
