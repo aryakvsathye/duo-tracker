@@ -8120,3 +8120,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-06 19:11,Legacy Place,R346,Dedham,MA,Boston,1,9.8,unavailable,MK1F4LL/A
 2026-12-06 19:11,Rockingham Park,R027,Salem,NH,Boston,1,29.9,unavailable,MK1F4LL/A
 2026-12-06 19:11,Pheasant Lane,R354,Nashua,NH,Boston,1,30.5,unavailable,MK1F4LL/A
+2026-12-06 19:11,Old Orchard,R089,Skokie,IL,Chicago,1,12.9,unavailable,MK1F4LL/A
+2026-12-06 19:11,Lehigh Valley,R281,Whitehall,PA,Philadelphia,1,49.3,available,MK1F4LL/A
