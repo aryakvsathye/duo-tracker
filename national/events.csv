@@ -8107,3 +8107,11 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-06 19:10,Glendale Galleria,R001,Glendale,CA,Los Angeles,1,10.8,unavailable,MK1F4LL/A
 2026-12-06 19:10,Willowbrook Mall,R321,Houston,TX,Houston,1,15.2,unavailable,MK1E4LL/A
 2026-12-06 19:10,Highland Village,R437,Houston,TX,Houston,1,1.4,unavailable,MK1F4LL/A
+2026-12-06 19:10,Bridgeport Village,R134,Tigard,OR,Portland,2,7.0,unavailable,MK1F4LL/A
+2026-12-06 19:10,River Park Square,R420,Spokane,WA,,0,225.2,available,MK1E4LL/A
+2026-12-06 19:10,Shayden Summit,R186,Reno,NV,,0,448.2,unavailable,MK1E4LL/A
+2026-12-06 19:10,UTC,R082,San Diego,CA,San Diego,2,7.9,unavailable,MK1F4LL/A
+2026-12-06 19:10,Irvine Spectrum Center,R146,Irvine,CA,,0,69.7,unavailable,MK1F4LL/A
+2026-12-06 19:10,Los Cerritos,R300,Cerritos,CA,,0,93.1,unavailable,MK1F4LL/A
+2026-12-06 19:10,Vintage Faire,R322,Modesto,CA,,0,67.2,unavailable,MK1F4LL/A
+2026-12-06 19:10,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,available,MK1E4LL/A
