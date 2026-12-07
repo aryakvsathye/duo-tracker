@@ -8115,3 +8115,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-06 19:10,Los Cerritos,R300,Cerritos,CA,,0,93.1,unavailable,MK1F4LL/A
 2026-12-06 19:10,Vintage Faire,R322,Modesto,CA,,0,67.2,unavailable,MK1F4LL/A
 2026-12-06 19:10,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,available,MK1E4LL/A
+2026-12-06 19:10,Third Street Promenade,R051,Santa Monica,CA,Los Angeles,1,5.5,unavailable,MK1F4LL/A
+2026-12-06 19:11,CambridgeSide,R021,Cambridge,MA,Boston,1,1.2,unavailable,MK1F4LL/A
+2026-12-06 19:11,Legacy Place,R346,Dedham,MA,Boston,1,9.8,unavailable,MK1F4LL/A
+2026-12-06 19:11,Rockingham Park,R027,Salem,NH,Boston,1,29.9,unavailable,MK1F4LL/A
+2026-12-06 19:11,Pheasant Lane,R354,Nashua,NH,Boston,1,30.5,unavailable,MK1F4LL/A
