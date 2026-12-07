@@ -8128,3 +8128,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-07 03:52,Station Park,R599,Farmington,UT,Salt Lake City,3,15.7,available,MK1E4LL/A
 2026-12-07 03:52,Town Square,R219,Las Vegas,NV,Las Vegas,2,3.6,available,MK1F4LL/A
 2026-12-07 03:52,The Americana at Brand,R451,Glendale,CA,Los Angeles,1,10.8,unavailable,MK1F4LL/A
+2026-12-07 03:53,Houston Galleria,R058,Houston,TX,Houston,1,0.7,available,MK1F4LL/A
+2026-12-07 03:53,UTC,R082,San Diego,CA,San Diego,2,7.9,unavailable,MK1E4LL/A
+2026-12-07 03:53,Alderwood,R100,Lynnwood,WA,Seattle,2,15.0,unavailable,MK1F4LL/A
+2026-12-07 03:53,Vintage Faire,R322,Modesto,CA,,0,67.2,available,MK1F4LL/A
+2026-12-07 03:53,Ala Moana,R073,Honolulu,HI,Honolulu,3,0.4,unavailable,MK1F4LL/A
