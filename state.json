@@ -6,7 +6,7 @@
   },
   "Leawood": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Village Pointe": {
    "MK1F4LL/A": "available",
@@ -17,11 +17,11 @@
    "MK1E4LL/A": "available"
   },
   "Woodland Hills": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "West County": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Saint Louis Galleria": {
@@ -51,7 +51,7 @@
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 3,
  "last_heartbeat": "2026-12-06",
  "nearby": {
   "Country Club Plaza": {
@@ -63,7 +63,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
-    "MK1E4LL/A": "Today at Apple Country Club Plaza"
+    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
    },
    "quote": "Currently unavailable at Apple Country Club Plaza",
    "phone": "816-448 9200",
@@ -79,34 +79,6 @@
     {
      "days": "Sun:",
      "time": "12:00 PM-6:00 PM"
-    }
-   ]
-  },
-  "Leawood": {
-   "miles": 10.47,
-   "status": "available",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
-   },
-   "quotes": {
-    "MK1F4LL/A": "Currently unavailable at Apple Leawood",
-    "MK1E4LL/A": "Today at Apple Leawood"
-   },
-   "quote": "Currently unavailable at Apple Leawood",
-   "phone": "913-234 9800",
-   "lat": 38.91131,
-   "lon": -94.6378,
-   "address": "4529 West 119th Street",
-   "city": "Leawood",
-   "hours": [
-    {
-     "days": "Mon-Sat:",
-     "time": "10:00 AM-8:00 PM"
-    },
-    {
-     "days": "Sun:",
-     "time": "11:00 AM-6:00 PM"
     }
    ]
   },
@@ -146,10 +118,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Jordan Creek",
-    "MK1E4LL/A": "Today at Apple Jordan Creek"
+    "MK1F4LL/A": "Tomorrow at Apple Jordan Creek",
+    "MK1E4LL/A": "Tomorrow at Apple Jordan Creek"
    },
-   "quote": "Today at Apple Jordan Creek",
+   "quote": "Tomorrow at Apple Jordan Creek",
    "phone": "515-440 9900",
    "lat": 41.570044,
    "lon": -93.803773,
@@ -169,9 +141,37 @@
      "time": "10:00 AM-9:00 PM"
     }
    ]
+  },
+  "Leawood": {
+   "miles": 10.47,
+   "status": "unavailable",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
+   },
+   "quotes": {
+    "MK1F4LL/A": "Currently unavailable at Apple Leawood",
+    "MK1E4LL/A": "Currently unavailable at Apple Leawood"
+   },
+   "quote": "Currently unavailable at Apple Leawood",
+   "phone": "913-234 9800",
+   "lat": 38.91131,
+   "lon": -94.6378,
+   "address": "4529 West 119th Street",
+   "city": "Leawood",
+   "hours": [
+    {
+     "days": "Mon-Sat:",
+     "time": "10:00 AM-8:00 PM"
+    },
+    {
+     "days": "Sun:",
+     "time": "11:00 AM-6:00 PM"
+    }
+   ]
   }
  },
- "last_check": "2026-12-06T14:51:08.438939-06:00",
+ "last_check": "2026-12-06T20:06:04.286295-06:00",
  "history": [
   {
    "t": "2026-12-04T11:13:31-06:00",
@@ -1347,16 +1347,6 @@
    "city": "Kansas City",
    "state": "MO"
   },
-  "Leawood": {
-   "miles": 10.47,
-   "status": "available",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
-   },
-   "city": "Leawood",
-   "state": "KS"
-  },
   "Village Pointe": {
    "miles": 171.88,
    "status": "available",
@@ -1381,7 +1371,7 @@
    "miles": 212.92,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Tulsa",
@@ -1391,7 +1381,7 @@
    "miles": 234.82,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Saint Louis",
@@ -1426,6 +1416,16 @@
    },
    "city": "Naperville",
    "state": "IL"
+  },
+  "Leawood": {
+   "miles": 10.47,
+   "status": "unavailable",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
+   },
+   "city": "Leawood",
+   "state": "KS"
   },
   "Penn Square": {
    "miles": 285.34,
