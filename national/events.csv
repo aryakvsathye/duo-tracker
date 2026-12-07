@@ -8061,3 +8061,16 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-06 13:00,University Village,R072,Seattle,WA,Seattle,2,3.9,unavailable,MK1F4LL/A
 2026-12-06 13:00,CambridgeSide,R021,Cambridge,MA,Boston,1,1.2,available,MK1F4LL/A
 2026-12-06 13:01,South Hills Village,R147,Pittsburgh,PA,Pittsburgh,2,14.1,available,MK1F4LL/A
+2026-12-06 19:08,Easton Town Center,R009,Columbus,OH,Columbus,2,2.7,unavailable,MK1F4LL/A
+2026-12-06 19:08,South Hills Village,R147,Pittsburgh,PA,Pittsburgh,2,14.1,unavailable,MK1F4LL/A
+2026-12-06 19:08,Michigan Avenue,R035,Chicago,IL,Chicago,1,0.5,unavailable,MK1F4LL/A
+2026-12-06 19:08,University Park Mall,R360,Mishawaka,IN,,0,74.7,unavailable,MK1E4LL/A
+2026-12-06 19:08,Fritz Farm,R288,Lexington,KY,,0,62.5,unavailable,MK1E4LL/A
+2026-12-06 19:08,Cumberland Mall,R591,Atlanta,GA,Atlanta,1,6.5,available,MK1E4LL/A
+2026-12-06 19:08,Mall of Georgia,R259,Buford,GA,Atlanta,1,26.3,available,MK1F4LL/A
+2026-12-06 19:08,Mall of Georgia,R259,Buford,GA,Atlanta,1,26.3,available,MK1E4LL/A
+2026-12-06 19:08,West Town Mall,R203,Knoxville,TN,,0,144.5,unavailable,MK1F4LL/A
+2026-12-06 19:08,Green Hills,R123,Nashville,TN,Nashville,2,1.8,available,MK1E4LL/A
+2026-12-06 19:08,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,unavailable,MK1E4LL/A
+2026-12-06 19:08,Perimeter,R184,Atlanta,GA,Atlanta,1,5.3,unavailable,MK1E4LL/A
+2026-12-06 19:08,The Gardens Mall,R127,Palm Beach Gardens,FL,,0,75.1,unavailable,MK1F4LL/A
