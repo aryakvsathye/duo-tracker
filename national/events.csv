@@ -8197,3 +8197,9 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-07 17:28,Topanga,R189,Canoga Park,CA,Los Angeles,1,14.1,available,MK1F4LL/A
 2026-12-07 17:28,Northridge,R023,Northridge,CA,Los Angeles,1,14.9,available,MK1F4LL/A
 2026-12-07 17:28,Hillsdale,R231,San Mateo,CA,San Francisco,1,18.4,available,MK1E4LL/A
+2026-12-07 17:28,Jordan Creek,R109,West Des Moines,IA,Des Moines,3,0.6,unavailable,MK1F4LL/A
+2026-12-07 17:29,The Woodlands,R126,The Woodlands,TX,Houston,1,28.7,available,MK1F4LL/A
+2026-12-07 17:29,Willowbrook Mall,R321,Houston,TX,Houston,1,15.2,unavailable,MK1F4LL/A
+2026-12-07 17:29,Willowbrook Mall,R321,Houston,TX,Houston,1,15.2,available,MK1E4LL/A
+2026-12-07 17:29,Houston Galleria,R058,Houston,TX,Houston,1,0.7,unavailable,MK1F4LL/A
+2026-12-07 17:29,La Cantera,R131,San Antonio,TX,San Antonio,2,8.4,available,MK1F4LL/A
