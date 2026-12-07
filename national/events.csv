@@ -8074,3 +8074,10 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-06 19:08,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,unavailable,MK1E4LL/A
 2026-12-06 19:08,Perimeter,R184,Atlanta,GA,Atlanta,1,5.3,unavailable,MK1E4LL/A
 2026-12-06 19:08,The Gardens Mall,R127,Palm Beach Gardens,FL,,0,75.1,unavailable,MK1F4LL/A
+2026-12-06 19:08,Altamonte,R291,Altamonte Springs,FL,Orlando,2,16.0,unavailable,MK1F4LL/A
+2026-12-06 19:08,University Town Center,R615,Sarasota,FL,Tampa,2,40.9,unavailable,MK1E4LL/A
+2026-12-06 19:08,Annapolis,R142,Annapolis,MD,Washington,1,26.1,unavailable,MK1E4LL/A
+2026-12-06 19:08,Montgomery Mall,R084,Bethesda,MD,Washington,1,10.5,unavailable,MK1F4LL/A
+2026-12-06 19:08,Tysons Corner,R010,McLean,VA,Washington,1,10.9,unavailable,MK1F4LL/A
+2026-12-06 19:08,Birkdale Village,R796,Huntersville,NC,Charlotte,2,19.5,available,MK1E4LL/A
+2026-12-06 19:08,Crabtree Valley Mall,R116,Raleigh,NC,Raleigh,2,1.5,available,MK1F4LL/A
