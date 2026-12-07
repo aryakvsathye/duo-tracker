@@ -8230,3 +8230,10 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-07 17:30,Miami Worldcenter,R752,Miami,FL,Miami,1,1.1,available,MK1F4LL/A
 2026-12-07 17:30,Wellington Green,R024,Wellington,FL,,0,60.9,unavailable,MK1F4LL/A
 2026-12-07 17:30,Waterside Shops,R169,Naples,FL,,0,104.7,available,MK1E4LL/A
+2026-12-07 17:30,Brandon,R289,Brandon,FL,Tampa,2,13.0,available,MK1F4LL/A
+2026-12-07 17:30,University Town Center,R615,Sarasota,FL,Tampa,2,40.9,available,MK1F4LL/A
+2026-12-07 17:30,University Town Center,R615,Sarasota,FL,Tampa,2,40.9,unavailable,MK1E4LL/A
+2026-12-07 17:30,St. Johns Town Center,R111,Jacksonville,FL,,0,124.5,available,MK1F4LL/A
+2026-12-07 17:30,Park City,R304,Lancaster,PA,Baltimore,2,48.5,unavailable,MK1F4LL/A
+2026-12-07 17:30,SouthPark,R083,Charlotte,NC,Charlotte,2,2.5,unavailable,MK1E4LL/A
+2026-12-07 17:30,Lynnhaven Mall,R614,Virginia Beach,VA,,0,103.6,available,MK1F4LL/A
