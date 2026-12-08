@@ -5,11 +5,11 @@
    "MK1E4LL/A": "available"
   },
   "Leawood": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Village Pointe": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Jordan Creek": {
@@ -33,25 +33,25 @@
    "MK1E4LL/A": "unavailable"
   },
   "The Promenade at Chenal": {
-   "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "unavailable"
+   "MK1F4LL/A": "available",
+   "MK1E4LL/A": "available"
   },
   "Saddle Creek": {
-   "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "unavailable"
+   "MK1F4LL/A": "available",
+   "MK1E4LL/A": "available"
   },
   "Hilldale": {
    "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Main Place": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   }
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 7,
  "last_heartbeat": "2026-12-07",
  "nearby": {
   "Country Club Plaza": {
@@ -63,7 +63,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
-    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
+    "MK1E4LL/A": "Today at Apple Country Club Plaza"
    },
    "quote": "Currently unavailable at Apple Country Club Plaza",
    "phone": "816-448 9200",
@@ -86,14 +86,14 @@
    "miles": 10.47,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Tomorrow at Apple Leawood",
-    "MK1E4LL/A": "Tomorrow at Apple Leawood"
+    "MK1F4LL/A": "Currently unavailable at Apple Leawood",
+    "MK1E4LL/A": "Today at Apple Leawood"
    },
-   "quote": "Tomorrow at Apple Leawood",
+   "quote": "Currently unavailable at Apple Leawood",
    "phone": "913-234 9800",
    "lat": 38.91131,
    "lon": -94.6378,
@@ -114,14 +114,14 @@
    "miles": 171.88,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Tomorrow at Apple Village Pointe",
-    "MK1E4LL/A": "Tomorrow at Apple Village Pointe"
+    "MK1F4LL/A": "Currently unavailable at Apple Village Pointe",
+    "MK1E4LL/A": "Today at Apple Village Pointe"
    },
-   "quote": "Tomorrow at Apple Village Pointe",
+   "quote": "Currently unavailable at Apple Village Pointe",
    "phone": "402-970 4477",
    "lat": 41.261188,
    "lon": -96.183078,
@@ -147,7 +147,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Jordan Creek",
-    "MK1E4LL/A": "Tomorrow at Apple Jordan Creek"
+    "MK1E4LL/A": "Today at Apple Jordan Creek"
    },
    "quote": "Currently unavailable at Apple Jordan Creek",
    "phone": "515-440 9900",
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-07T18:52:13.577945-06:00",
+ "last_check": "2026-12-08T16:30:08.770381-06:00",
  "history": [
   {
    "t": "2026-12-04T17:56:19-06:00",
@@ -1350,7 +1350,7 @@
    "miles": 10.47,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Leawood",
@@ -1360,7 +1360,7 @@
    "miles": 171.88,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Omaha",
@@ -1406,6 +1406,26 @@
    "city": "Saint Louis",
    "state": "MO"
   },
+  "The Promenade at Chenal": {
+   "miles": 320.42,
+   "status": "available",
+   "parts": {
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "available"
+   },
+   "city": "Little Rock",
+   "state": "AR"
+  },
+  "Saddle Creek": {
+   "miles": 385.15,
+   "status": "available",
+   "parts": {
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "available"
+   },
+   "city": "Germantown",
+   "state": "TN"
+  },
   "Hilldale": {
    "miles": 394.05,
    "status": "available",
@@ -1420,7 +1440,7 @@
    "miles": 397.06,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Naperville",
@@ -1435,26 +1455,6 @@
    },
    "city": "Oklahoma City",
    "state": "OK"
-  },
-  "The Promenade at Chenal": {
-   "miles": 320.42,
-   "status": "unavailable",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
-   },
-   "city": "Little Rock",
-   "state": "AR"
-  },
-  "Saddle Creek": {
-   "miles": 385.15,
-   "status": "unavailable",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
-   },
-   "city": "Germantown",
-   "state": "TN"
   }
  },
  "token_expires": "2026-11-26",
@@ -1467,12 +1467,12 @@
   "MK1E4LL/A": "Star White"
  },
  "wave": {
-  "since": "2026-12-05T16:15:16.390462-06:00",
+  "since": "2026-12-08T16:30:08.770391-06:00",
   "stores": [
-   "Country Club Plaza",
-   "West County"
+   "The Promenade at Chenal",
+   "Saddle Creek"
   ],
-  "until": "2026-12-05T16:45:00-06:00"
+  "until": "2026-12-08T17:00:00-06:00"
  },
  "wave_alerted_at": "2026-11-25T12:16:25.491283-06:00"
 }
