@@ -8353,3 +8353,10 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-08 23:13,Tacoma Mall,R339,Tacoma,WA,Seattle,2,29.2,unavailable,MK1F4LL/A
 2026-12-08 23:13,Washington Square,R090,Tigard,OR,Portland,2,3.4,unavailable,MK1F4LL/A
 2026-12-08 23:13,Bridgeport Village,R134,Tigard,OR,Portland,2,7.0,unavailable,MK1F4LL/A
+2026-12-08 23:13,Boylston Street,R149,Boston,MA,Boston,1,0.4,unavailable,MK1F4LL/A
+2026-12-08 23:13,CambridgeSide,R021,Cambridge,MA,Boston,1,1.2,unavailable,MK1F4LL/A
+2026-12-08 23:13,MarketStreet,R011,Lynnfield,MA,Boston,1,11.6,unavailable,MK1F4LL/A
+2026-12-08 23:13,Fritz Farm,R288,Lexington,KY,,0,62.5,unavailable,MK1F4LL/A
+2026-12-08 23:13,CoolSprings Galleria,R513,Franklin,TN,Nashville,2,8.9,available,MK1E4LL/A
+2026-12-08 23:14,Avalon,R080,Alpharetta,GA,Atlanta,1,16.1,available,MK1E4LL/A
+2026-12-08 23:14,Mall of Georgia,R259,Buford,GA,Atlanta,1,26.3,unavailable,MK1F4LL/A
