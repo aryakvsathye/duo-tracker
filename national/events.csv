@@ -8338,3 +8338,18 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-08 14:51,Cielo Vista Mall,R492,El Paso,TX,,0,230.6,available,MK1F4LL/A
 2026-12-08 14:51,Cielo Vista Mall,R492,El Paso,TX,,0,230.6,available,MK1E4LL/A
 2026-12-08 14:51,The Promenade Shops at Briargate,R338,Colorado Springs,CO,,0,53.6,available,MK1E4LL/A
+2026-12-08 23:13,Tower Theatre,R720,Los Angeles,CA,Los Angeles,1,9.2,unavailable,MK1F4LL/A
+2026-12-08 23:13,Topanga,R189,Canoga Park,CA,Los Angeles,1,14.1,unavailable,MK1E4LL/A
+2026-12-08 23:13,Stonestown,R033,San Francisco,CA,San Francisco,1,5.8,available,MK1E4LL/A
+2026-12-08 23:13,Bay Street,R057,Emeryville,CA,San Francisco,1,7.0,available,MK1E4LL/A
+2026-12-08 23:13,Burlingame,R029,Burlingame,CA,San Francisco,1,15.1,available,MK1E4LL/A
+2026-12-08 23:13,Stanford Shopping Center,R099,Palo Alto,CA,San Francisco,1,27.4,available,MK1E4LL/A
+2026-12-08 23:13,Palo Alto,R002,Palo Alto,CA,San Francisco,1,27.4,available,MK1E4LL/A
+2026-12-08 23:13,Country Club Plaza,R097,Kansas City,MO,Kansas City,2,10.1,unavailable,MK1E4LL/A
+2026-12-08 23:13,Downtown Nashville,R133,Nashville,TN,Nashville,2,6.0,unavailable,MK1E4LL/A
+2026-12-08 23:13,The Promenade at Chenal,R286,Little Rock,AR,Little Rock,3,3.3,unavailable,MK1F4LL/A
+2026-12-08 23:13,Hilldale,R229,Madison,WI,Madison,3,0.6,unavailable,MK1E4LL/A
+2026-12-08 23:13,Alderwood,R100,Lynnwood,WA,Seattle,2,15.0,unavailable,MK1F4LL/A
+2026-12-08 23:13,Tacoma Mall,R339,Tacoma,WA,Seattle,2,29.2,unavailable,MK1F4LL/A
+2026-12-08 23:13,Washington Square,R090,Tigard,OR,Portland,2,3.4,unavailable,MK1F4LL/A
+2026-12-08 23:13,Bridgeport Village,R134,Tigard,OR,Portland,2,7.0,unavailable,MK1F4LL/A
