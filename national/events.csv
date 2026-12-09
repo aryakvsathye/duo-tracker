@@ -8373,3 +8373,4 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-08 23:14,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,unavailable,MK1E4LL/A
 2026-12-08 23:14,Montgomery Mall,R084,Bethesda,MD,Washington,1,10.5,unavailable,MK1F4LL/A
 2026-12-08 23:15,Boca Raton,R074,Boca Raton,FL,Miami,1,41.6,available,MK1F4LL/A
+2026-12-08 23:15,Friendly Center,R293,Greensboro,NC,,0,65.4,unavailable,MK1F4LL/A
