@@ -8388,3 +8388,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-09 13:00,Hilldale,R229,Madison,WI,Madison,3,0.6,available,MK1E4LL/A
 2026-12-09 13:00,Jordan Creek,R109,West Des Moines,IA,Des Moines,3,0.6,unavailable,MK1E4LL/A
 2026-12-09 13:01,Shadyside,R096,Pittsburgh,PA,Pittsburgh,2,9.0,available,MK1E4LL/A
+2026-12-09 13:01,Woodland,R132,Grand Rapids,MI,,0,124.9,unavailable,MK1F4LL/A
+2026-12-09 13:01,Eastwood Towne Center,R616,Lansing,MI,,0,69.5,unavailable,MK1F4LL/A
+2026-12-09 13:01,Eastwood Towne Center,R616,Lansing,MI,,0,69.5,unavailable,MK1E4LL/A
+2026-12-09 13:01,Walden Galleria,R016,Buffalo,NY,Buffalo,3,0.6,unavailable,MK1E4LL/A
