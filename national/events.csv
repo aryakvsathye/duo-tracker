@@ -8366,3 +8366,10 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-08 23:14,Eastwood Towne Center,R616,Lansing,MI,,0,69.5,available,MK1F4LL/A
 2026-12-08 23:14,Eastwood Towne Center,R616,Lansing,MI,,0,69.5,available,MK1E4LL/A
 2026-12-08 23:14,Woodland,R132,Grand Rapids,MI,,0,124.9,available,MK1F4LL/A
+2026-12-08 23:14,Fifth Avenue,R095,New York,NY,New York,1,0.7,unavailable,MK1F4LL/A
+2026-12-08 23:14,West 14th Street,R250,New York,NY,New York,1,2.1,unavailable,MK1F4LL/A
+2026-12-08 23:14,World Trade Center,R654,New York,NY,New York,1,4.1,unavailable,MK1F4LL/A
+2026-12-08 23:14,Downtown Brooklyn,R715,Brooklyn,NY,New York,1,5.7,unavailable,MK1F4LL/A
+2026-12-08 23:14,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,unavailable,MK1E4LL/A
+2026-12-08 23:14,Montgomery Mall,R084,Bethesda,MD,Washington,1,10.5,unavailable,MK1F4LL/A
+2026-12-08 23:15,Boca Raton,R074,Boca Raton,FL,Miami,1,41.6,available,MK1F4LL/A
