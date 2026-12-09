@@ -49,10 +49,10 @@
    "MK1E4LL/A": "available"
   }
  },
- "checks": 1,
+ "checks": 0,
  "errors": 0,
- "events": 6,
- "last_heartbeat": "2026-12-08",
+ "events": 0,
+ "last_heartbeat": "2026-12-09",
  "nearby": {
   "Leawood": {
    "miles": 10.47,
@@ -171,125 +171,8 @@
    ]
   }
  },
- "last_check": "2026-12-09T16:20:51.958329-06:00",
+ "last_check": "2026-12-09T16:28:51.673134-06:00",
  "history": [
-  {
-   "t": "2026-12-05T16:15:55-06:00",
-   "ok": true,
-   "ms": 426,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-05T16:16:15-06:00",
-   "ok": true,
-   "ms": 404,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-05T16:16:35-06:00",
-   "ok": true,
-   "ms": 510,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-05T16:16:55-06:00",
-   "ok": true,
-   "ms": 390,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-05T16:17:15-06:00",
-   "ok": true,
-   "ms": 447,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-05T16:17:35-06:00",
-   "ok": true,
-   "ms": 343,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-05T16:17:55-06:00",
-   "ok": true,
-   "ms": 399,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-05T16:18:15-06:00",
-   "ok": true,
-   "ms": 532,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-05T16:18:35-06:00",
-   "ok": true,
-   "ms": 777,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
   {
    "t": "2026-12-05T16:18:55-06:00",
    "ok": true,
@@ -1328,6 +1211,105 @@
    "code": 200,
    "green": [
     "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-09T16:20:51-06:00",
+   "ok": true,
+   "ms": 914,
+   "code": 200,
+   "green": [
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-09T16:21:51-06:00",
+   "ok": true,
+   "ms": 441,
+   "code": 200,
+   "green": [
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-09T16:22:51-06:00",
+   "ok": true,
+   "ms": 548,
+   "code": 200,
+   "green": [
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-09T16:23:51-06:00",
+   "ok": true,
+   "ms": 569,
+   "code": 200,
+   "green": [
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-09T16:24:51-06:00",
+   "ok": true,
+   "ms": 574,
+   "code": 200,
+   "green": [
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-09T16:25:51-06:00",
+   "ok": true,
+   "ms": 664,
+   "code": 200,
+   "green": [
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-09T16:26:51-06:00",
+   "ok": true,
+   "ms": 523,
+   "code": 200,
+   "green": [
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-09T16:27:51-06:00",
+   "ok": true,
+   "ms": 559,
+   "code": 200,
+   "green": [
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-09T16:28:51-06:00",
+   "ok": true,
+   "ms": 634,
+   "code": 200,
+   "green": [
     "Leawood",
     "Village Pointe"
    ],
