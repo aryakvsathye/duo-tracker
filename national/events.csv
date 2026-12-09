@@ -8416,3 +8416,6 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-09 13:03,Fashion Island,R015,Newport Beach,CA,,0,72.0,available,MK1E4LL/A
 2026-12-09 13:03,Mission Viejo,R069,Mission Viejo,CA,,0,62.2,unavailable,MK1E4LL/A
 2026-12-09 13:03,Irvine Spectrum Center,R146,Irvine,CA,,0,69.7,unavailable,MK1E4LL/A
+2026-12-09 13:03,Arden Fair,R070,Sacramento,CA,Sacramento,2,1.2,unavailable,MK1F4LL/A
+2026-12-09 13:03,Montgomery Village,R044,Santa Rosa,CA,,0,68.2,unavailable,MK1F4LL/A
+2026-12-09 13:04,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,unavailable,MK1E4LL/A
