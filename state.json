@@ -49,7 +49,7 @@
    "MK1E4LL/A": "available"
   }
  },
- "checks": 0,
+ "checks": 1,
  "errors": 0,
  "events": 3,
  "last_heartbeat": "2026-12-08",
@@ -173,19 +173,6 @@
  },
  "last_check": "2026-12-09T01:03:45.775443-06:00",
  "history": [
-  {
-   "t": "2026-12-05T16:15:35-06:00",
-   "ok": true,
-   "ms": 536,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
   {
    "t": "2026-12-05T16:15:55-06:00",
    "ok": true,
@@ -1333,6 +1320,18 @@
     "Village Pointe"
    ],
    "burst": true
+  },
+  {
+   "t": "2026-12-09T01:03:45-06:00",
+   "ok": true,
+   "ms": 666,
+   "code": 200,
+   "green": [
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
   }
  ],
  "field": {
