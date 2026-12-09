@@ -8360,3 +8360,9 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-08 23:13,CoolSprings Galleria,R513,Franklin,TN,Nashville,2,8.9,available,MK1E4LL/A
 2026-12-08 23:14,Avalon,R080,Alpharetta,GA,Atlanta,1,16.1,available,MK1E4LL/A
 2026-12-08 23:14,Mall of Georgia,R259,Buford,GA,Atlanta,1,26.3,unavailable,MK1F4LL/A
+2026-12-08 23:14,Old Orchard,R089,Skokie,IL,Chicago,1,12.9,unavailable,MK1F4LL/A
+2026-12-08 23:14,Lincoln Park,R284,Chicago,IL,Chicago,1,1.7,unavailable,MK1F4LL/A
+2026-12-08 23:14,Michigan Avenue,R035,Chicago,IL,Chicago,1,0.5,unavailable,MK1F4LL/A
+2026-12-08 23:14,Eastwood Towne Center,R616,Lansing,MI,,0,69.5,available,MK1F4LL/A
+2026-12-08 23:14,Eastwood Towne Center,R616,Lansing,MI,,0,69.5,available,MK1E4LL/A
+2026-12-08 23:14,Woodland,R132,Grand Rapids,MI,,0,124.9,available,MK1F4LL/A
