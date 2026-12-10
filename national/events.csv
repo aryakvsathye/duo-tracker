@@ -8426,3 +8426,6 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-10 02:13,Miami Worldcenter,R752,Miami,FL,Miami,1,1.1,unavailable,MK1F4LL/A
 2026-12-10 02:14,Derby Street,R137,Hingham,MA,Boston,1,14.7,unavailable,MK1F4LL/A
 2026-12-10 02:14,Crabtree Valley Mall,R116,Raleigh,NC,Raleigh,2,1.5,unavailable,MK1F4LL/A
+2026-12-10 02:15,The Promenade Shops at Briargate,R338,Colorado Springs,CO,,0,53.6,available,MK1E4LL/A
+2026-12-10 02:15,Chandler Fashion Center,R026,Chandler,AZ,Phoenix,1,16.1,available,MK1E4LL/A
+2026-12-10 02:15,Aspen Grove,R030,Littleton,CO,Denver,2,10.7,unavailable,MK1E4LL/A
