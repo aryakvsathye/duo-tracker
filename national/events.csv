@@ -8468,3 +8468,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-11 11:07,Saddle Creek,R020,Germantown,TN,Memphis,3,0.6,available,MK1E4LL/A
 2026-12-11 11:08,West County,R062,Saint Louis,MO,St. Louis,2,6.8,available,MK1E4LL/A
 2026-12-11 11:08,Brickell City Centre,R623,Miami,FL,Miami,1,0.2,unavailable,MK1F4LL/A
+2026-12-11 11:08,Lynnhaven Mall,R614,Virginia Beach,VA,,0,103.6,available,MK1E4LL/A
+2026-12-11 11:08,South Shore,R110,Braintree,MA,Boston,1,9.2,unavailable,MK1F4LL/A
