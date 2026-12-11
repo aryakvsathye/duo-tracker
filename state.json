@@ -2,7 +2,7 @@
  "stock": {
   "Country Club Plaza": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Leawood": {
    "MK1F4LL/A": "unavailable",
@@ -14,7 +14,7 @@
   },
   "Jordan Creek": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Woodland Hills": {
    "MK1F4LL/A": "unavailable",
@@ -22,7 +22,7 @@
   },
   "West County": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Saint Louis Galleria": {
    "MK1F4LL/A": "unavailable",
@@ -30,7 +30,7 @@
   },
   "Penn Square": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "The Promenade at Chenal": {
    "MK1F4LL/A": "unavailable",
@@ -38,7 +38,7 @@
   },
   "Saddle Creek": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Hilldale": {
    "MK1F4LL/A": "unavailable",
@@ -51,9 +51,37 @@
  },
  "checks": 1,
  "errors": 0,
- "events": 0,
+ "events": 5,
  "last_heartbeat": "2026-12-09",
  "nearby": {
+  "Country Club Plaza": {
+   "miles": 10.11,
+   "status": "available",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "available"
+   },
+   "quotes": {
+    "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
+    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
+   },
+   "quote": "Currently unavailable at Apple Country Club Plaza",
+   "phone": "816-448 9200",
+   "lat": 39.0413,
+   "lon": -94.590172,
+   "address": "227 Nichols Road",
+   "city": "Kansas City",
+   "hours": [
+    {
+     "days": "Mon-Sat:",
+     "time": "10:00 AM-7:00 PM"
+    },
+    {
+     "days": "Sun:",
+     "time": "12:00 PM-6:00 PM"
+    }
+   ]
+  },
   "Leawood": {
    "miles": 10.47,
    "status": "available",
@@ -63,7 +91,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Leawood",
-    "MK1E4LL/A": "Today at Apple Leawood"
+    "MK1E4LL/A": "Tomorrow at Apple Leawood"
    },
    "quote": "Currently unavailable at Apple Leawood",
    "phone": "913-234 9800",
@@ -91,7 +119,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Village Pointe",
-    "MK1E4LL/A": "Today at Apple Village Pointe"
+    "MK1E4LL/A": "Tomorrow at Apple Village Pointe"
    },
    "quote": "Currently unavailable at Apple Village Pointe",
    "phone": "402-970 4477",
@@ -110,44 +138,16 @@
     }
    ]
   },
-  "Country Club Plaza": {
-   "miles": 10.11,
-   "status": "unavailable",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
-   },
-   "quotes": {
-    "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
-    "MK1E4LL/A": "Currently unavailable at Apple Country Club Plaza"
-   },
-   "quote": "Currently unavailable at Apple Country Club Plaza",
-   "phone": "816-448 9200",
-   "lat": 39.0413,
-   "lon": -94.590172,
-   "address": "227 Nichols Road",
-   "city": "Kansas City",
-   "hours": [
-    {
-     "days": "Mon-Sat:",
-     "time": "10:00 AM-7:00 PM"
-    },
-    {
-     "days": "Sun:",
-     "time": "12:00 PM-6:00 PM"
-    }
-   ]
-  },
   "Jordan Creek": {
    "miles": 183.62,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Jordan Creek",
-    "MK1E4LL/A": "Currently unavailable at Apple Jordan Creek"
+    "MK1E4LL/A": "Tomorrow at Apple Jordan Creek"
    },
    "quote": "Currently unavailable at Apple Jordan Creek",
    "phone": "515-440 9900",
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-10T04:34:17.035677-06:00",
+ "last_check": "2026-12-10T21:49:40.566077-06:00",
  "history": [
   {
    "t": "2026-12-05T16:19:15-06:00",
@@ -1315,6 +1315,16 @@
   }
  ],
  "field": {
+  "Country Club Plaza": {
+   "miles": 10.11,
+   "status": "available",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "available"
+   },
+   "city": "Kansas City",
+   "state": "MO"
+  },
   "Leawood": {
    "miles": 10.47,
    "status": "available",
@@ -1335,6 +1345,16 @@
    "city": "Omaha",
    "state": "NE"
   },
+  "Jordan Creek": {
+   "miles": 183.62,
+   "status": "available",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "available"
+   },
+   "city": "West Des Moines",
+   "state": "IA"
+  },
   "Woodland Hills": {
    "miles": 212.92,
    "status": "available",
@@ -1344,16 +1364,6 @@
    },
    "city": "Tulsa",
    "state": "OK"
-  },
-  "West County": {
-   "miles": 234.82,
-   "status": "available",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
-   },
-   "city": "Saint Louis",
-   "state": "MO"
   },
   "Saint Louis Galleria": {
    "miles": 239.77,
@@ -1365,6 +1375,16 @@
    "city": "Saint Louis",
    "state": "MO"
   },
+  "Penn Square": {
+   "miles": 285.34,
+   "status": "available",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "available"
+   },
+   "city": "Oklahoma City",
+   "state": "OK"
+  },
   "The Promenade at Chenal": {
    "miles": 320.42,
    "status": "available",
@@ -1374,16 +1394,6 @@
    },
    "city": "Little Rock",
    "state": "AR"
-  },
-  "Saddle Creek": {
-   "miles": 385.15,
-   "status": "available",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
-   },
-   "city": "Germantown",
-   "state": "TN"
   },
   "Hilldale": {
    "miles": 394.05,
@@ -1405,35 +1415,25 @@
    "city": "Naperville",
    "state": "IL"
   },
-  "Country Club Plaza": {
-   "miles": 10.11,
+  "West County": {
+   "miles": 234.82,
    "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "unavailable"
    },
-   "city": "Kansas City",
+   "city": "Saint Louis",
    "state": "MO"
   },
-  "Jordan Creek": {
-   "miles": 183.62,
+  "Saddle Creek": {
+   "miles": 385.15,
    "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "unavailable"
    },
-   "city": "West Des Moines",
-   "state": "IA"
-  },
-  "Penn Square": {
-   "miles": 285.34,
-   "status": "unavailable",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
-   },
-   "city": "Oklahoma City",
-   "state": "OK"
+   "city": "Germantown",
+   "state": "TN"
   }
  },
  "token_expires": "2026-11-26",
@@ -1446,12 +1446,13 @@
   "MK1E4LL/A": "Star White"
  },
  "wave": {
-  "since": "2026-12-08T16:30:08.770391-06:00",
+  "since": "2026-12-10T21:49:40.566085-06:00",
   "stores": [
-   "The Promenade at Chenal",
-   "Saddle Creek"
+   "Country Club Plaza",
+   "Jordan Creek",
+   "Penn Square"
   ],
-  "until": "2026-12-08T17:00:00-06:00"
+  "until": "2026-12-10T22:19:00-06:00"
  },
  "wave_alerted_at": "2026-11-25T12:16:25.491283-06:00"
 }
