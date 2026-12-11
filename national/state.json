@@ -1162,14 +1162,17 @@
    "metro": "Washington",
    "tier": 1,
    "miles": 2.4,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-10 19:37"
+   },
+   "since": "2026-12-10 19:37"
   },
   "R129": {
    "name": "Pentagon City",
@@ -1369,14 +1372,17 @@
    "metro": "Washington",
    "tier": 1,
    "miles": 26.1,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-10 19:37"
+   },
+   "since": "2026-12-10 19:37"
   },
   "R162": {
    "name": "Walnut Street",
@@ -1639,14 +1645,17 @@
    "metro": "Atlanta",
    "tier": 1,
    "miles": 0.1,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-10 19:37"
+   },
+   "since": "2026-12-10 19:37"
   },
   "R184": {
    "name": "Perimeter",
@@ -1699,14 +1708,17 @@
    "metro": "Atlanta",
    "tier": 1,
    "miles": 16.1,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-10 19:37"
+   },
+   "since": "2026-12-10 19:37"
   },
   "R259": {
    "name": "Mall of Georgia",
@@ -1756,14 +1768,17 @@
    "metro": "",
    "tier": 0,
    "miles": 89.9,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-10 19:37"
+   },
+   "since": "2026-12-10 19:37"
   },
   "R225": {
    "name": "The Summit",
@@ -1795,14 +1810,17 @@
    "metro": "",
    "tier": 0,
    "miles": 144.5,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "East South Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-10 19:37"
+   },
+   "since": "2026-12-10 19:37"
   },
   "R266": {
    "name": "Bridge Street",
@@ -1831,17 +1849,14 @@
    "metro": "Nashville",
    "tier": 2,
    "miles": 8.9,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Chicago",
    "region": "East South Central",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-08 23:13"
-   },
-   "since": "2026-12-08 23:13"
+   "since_by_part": {}
   },
   "R123": {
    "name": "Green Hills",
@@ -1982,13 +1997,12 @@
    "miles": 13.6,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-05 20:30",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -2109,13 +2123,12 @@
    "miles": 109.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-04 01:02",
     "MK1E4LL/A": "2026-12-04 01:02"
    },
    "since": "2026-12-04 01:02"
@@ -4811,8 +4824,8 @@
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-10T19:37:23.749926-06:00",
- "metros_ok": 10,
+ "last_sweep": "2026-12-10T19:37:53.706720-06:00",
+ "metros_ok": 17,
  "metros": [
   {
    "metro": "New York",
@@ -5144,8 +5157,8 @@
   "Houston": "2026-12-10T02:15:31.552366-06:00",
   "Washington": "2026-12-10T02:14:38.269174-06:00",
   "Philadelphia": "2026-12-10T19:36:48.635417-06:00",
-  "Atlanta": "2026-12-10T02:13:47.628832-06:00",
-  "Miami": "2026-12-10T02:13:51.246668-06:00",
+  "Atlanta": "2026-12-10T19:37:37.773223-06:00",
+  "Miami": "2026-12-10T19:37:41.642598-06:00",
   "Phoenix": "2026-12-10T02:15:15.404220-06:00",
   "Boston": "2026-12-10T02:14:11.430323-06:00",
   "San Francisco": "2026-12-10T02:16:39.213042-06:00",
@@ -5153,11 +5166,11 @@
   "Seattle": "2026-12-10T19:36:48.687087-06:00",
   "Minneapolis": "2026-12-10T19:37:01.526951-06:00",
   "San Diego": "2026-12-10T02:15:41.961533-06:00",
-  "Tampa": "2026-12-10T02:13:55.270471-06:00",
+  "Tampa": "2026-12-10T19:37:45.749572-06:00",
   "Denver": "2026-12-10T02:15:18.993425-06:00",
-  "Baltimore": "2026-12-10T02:13:58.716296-06:00",
+  "Baltimore": "2026-12-10T19:37:49.676877-06:00",
   "St. Louis": "2026-12-10T19:36:48.712774-06:00",
-  "Orlando": "2026-12-10T02:14:06.121508-06:00",
+  "Orlando": "2026-12-10T19:37:53.706591-06:00",
   "Charlotte": "2026-12-10T02:14:15.034509-06:00",
   "San Antonio": "2026-12-10T02:15:35.073396-06:00",
   "Portland": "2026-12-10T02:15:45.707079-06:00",
@@ -5167,8 +5180,8 @@
   "Las Vegas": "2026-12-10T02:15:24.525331-06:00",
   "Cincinnati": "2026-12-10T19:37:23.749798-06:00",
   "Kansas City": "2026-12-10T19:36:49.163343-06:00",
-  "Columbus": "2026-12-10T02:13:38.339125-06:00",
-  "Indianapolis": "2026-12-10T02:13:44.177014-06:00",
+  "Columbus": "2026-12-10T19:37:29.687724-06:00",
+  "Indianapolis": "2026-12-10T19:37:33.899322-06:00",
   "Cleveland": "2026-12-10T19:37:07.943884-06:00",
   "Nashville": "2026-12-10T02:14:42.533257-06:00",
   "Raleigh": "2026-12-10T02:14:22.305459-06:00",
@@ -5196,8 +5209,8 @@
   "Houston": "2026-12-10T02:15:31.552381-06:00",
   "Washington": "2026-12-10T02:14:38.269190-06:00",
   "Philadelphia": "2026-12-09T13:01:40.361072-06:00",
-  "Atlanta": "2026-12-10T02:13:47.628849-06:00",
-  "Miami": "2026-12-10T02:13:51.246684-06:00",
+  "Atlanta": "2026-12-10T19:37:37.773241-06:00",
+  "Miami": "2026-12-10T19:37:41.642617-06:00",
   "Phoenix": "2026-12-10T02:15:15.404234-06:00",
   "Boston": "2026-12-10T02:14:11.430364-06:00",
   "San Francisco": "2026-12-09T13:04:08.157058-06:00",
@@ -5205,11 +5218,11 @@
   "Seattle": "2026-12-09T13:01:59.970097-06:00",
   "Minneapolis": "2026-12-10T19:37:01.526969-06:00",
   "San Diego": "2026-12-10T02:15:41.961547-06:00",
-  "Tampa": "2026-12-10T02:13:55.270488-06:00",
+  "Tampa": "2026-12-10T19:37:45.749594-06:00",
   "Denver": "2026-12-10T02:15:18.993443-06:00",
-  "Baltimore": "2026-12-10T02:13:58.716313-06:00",
+  "Baltimore": "2026-12-10T19:37:49.676895-06:00",
   "St. Louis": "2026-12-09T13:00:50.777780-06:00",
-  "Orlando": "2026-12-10T02:14:06.121524-06:00",
+  "Orlando": "2026-12-10T19:37:53.706611-06:00",
   "Charlotte": "2026-12-10T02:14:15.034525-06:00",
   "San Antonio": "2026-12-10T02:15:35.073413-06:00",
   "Portland": "2026-12-10T02:15:45.707093-06:00",
@@ -5219,8 +5232,8 @@
   "Las Vegas": "2026-12-10T02:15:24.525372-06:00",
   "Cincinnati": "2026-12-10T19:37:23.749816-06:00",
   "Kansas City": "2026-12-10T19:36:49.163362-06:00",
-  "Columbus": "2026-12-10T02:13:38.339138-06:00",
-  "Indianapolis": "2026-12-10T02:13:44.177032-06:00",
+  "Columbus": "2026-12-10T19:37:29.687743-06:00",
+  "Indianapolis": "2026-12-10T19:37:33.899342-06:00",
   "Cleveland": "2026-12-10T19:37:07.943902-06:00",
   "Nashville": "2026-12-10T02:14:42.533275-06:00",
   "Raleigh": "2026-12-10T02:14:22.305475-06:00",
@@ -5242,7 +5255,7 @@
  },
  "hot": [
   "East North Central",
-  "West North Central"
+  "South Atlantic"
  ],
  "cycle_seconds": 150,
  "pace": 3.5,
