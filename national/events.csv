@@ -8458,3 +8458,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-10 19:38,Aspen Grove,R030,Littleton,CO,Denver,2,10.7,available,MK1E4LL/A
 2026-12-10 19:38,City Creek Center,R125,Salt Lake City,UT,Salt Lake City,3,0.9,available,MK1E4LL/A
 2026-12-10 19:39,Valley Plaza,R550,Bakersfield,CA,,0,223.3,unavailable,MK1F4LL/A
+2026-12-10 19:39,Mission Viejo,R069,Mission Viejo,CA,,0,62.2,available,MK1E4LL/A
+2026-12-10 19:39,University Village,R072,Seattle,WA,Seattle,2,3.9,available,MK1E4LL/A
+2026-12-10 19:39,Shayden Summit,R186,Reno,NV,,0,448.2,available,MK1E4LL/A
+2026-12-10 19:39,Roseville,R298,Roseville,CA,Sacramento,2,14.6,unavailable,MK1F4LL/A
