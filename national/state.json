@@ -5149,7 +5149,7 @@
    "state": "NY"
   }
  ],
- "retries": 5,
+ "retries": 1,
  "products": {
   "MK1F4LL/A": "iPhone Duo 256GB Night Sky",
   "MK1E4LL/A": "iPhone Duo 256GB Star White"
@@ -5159,17 +5159,19 @@
   "MK1E4LL/A": "Star White"
  },
  "metro_skip": {
-  "Philadelphia": 1,
-  "Pittsburgh": 1,
-  "Seattle": 1,
-  "St. Louis": 1,
-  "Sacramento": 1,
-  "Honolulu": 1,
-  "Los Angeles": 1,
-  "San Francisco": 1,
-  "Buffalo": 1
+  "Denver": 1
  },
- "skipped": [],
+ "skipped": [
+  "Buffalo",
+  "Honolulu",
+  "Los Angeles",
+  "Philadelphia",
+  "Pittsburgh",
+  "Sacramento",
+  "San Francisco",
+  "Seattle",
+  "St. Louis"
+ ],
  "checked_at": {
   "New York": "2026-12-10T19:39:47.066343-06:00",
   "Los Angeles": "2026-12-10T19:39:42.434254-06:00",
@@ -5188,7 +5190,7 @@
   "Minneapolis": "2026-12-10T19:40:18.976557-06:00",
   "San Diego": "2026-12-10T19:39:34.770733-06:00",
   "Tampa": "2026-12-10T19:37:45.749572-06:00",
-  "Denver": "2026-12-10T19:39:07.286566-06:00",
+  "Denver": "2026-12-10T19:41:20.310574-06:00",
   "Baltimore": "2026-12-10T19:37:49.676877-06:00",
   "St. Louis": "2026-12-10T19:40:01.078108-06:00",
   "Orlando": "2026-12-10T19:37:53.706591-06:00",
@@ -5305,5 +5307,5 @@
   "2026-12-10T02:16-06:00"
  ],
  "last_weekly": "2026-W49",
- "last_error": "2026-12-10T02:16-06:00: Sacramento: HTTP 541; Honolulu: HTTP 541; Los Angeles: HTTP 541; San Francisco: HTTP 541; Buffalo: HTTP 541"
+ "last_error": "2026-12-10T19:41-06:00: Denver: HTTP 541"
 }
