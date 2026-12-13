@@ -37,7 +37,7 @@
    "MK1E4LL/A": "available"
   },
   "Saddle Creek": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Hilldale": {
@@ -51,7 +51,7 @@
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 1,
  "last_heartbeat": "2026-12-11",
  "nearby": {
   "Country Club Plaza": {
@@ -63,7 +63,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
-    "MK1E4LL/A": "Today at Apple Country Club Plaza"
+    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
    },
    "quote": "Currently unavailable at Apple Country Club Plaza",
    "phone": "816-448 9200",
@@ -91,7 +91,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Leawood",
-    "MK1E4LL/A": "Today at Apple Leawood"
+    "MK1E4LL/A": "Tomorrow at Apple Leawood"
    },
    "quote": "Currently unavailable at Apple Leawood",
    "phone": "913-234 9800",
@@ -119,7 +119,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Village Pointe",
-    "MK1E4LL/A": "Today at Apple Village Pointe"
+    "MK1E4LL/A": "Tomorrow at Apple Village Pointe"
    },
    "quote": "Currently unavailable at Apple Village Pointe",
    "phone": "402-970 4477",
@@ -147,7 +147,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Jordan Creek",
-    "MK1E4LL/A": "Today at Apple Jordan Creek"
+    "MK1E4LL/A": "Tomorrow at Apple Jordan Creek"
    },
    "quote": "Currently unavailable at Apple Jordan Creek",
    "phone": "515-440 9900",
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-11T14:23:14.371693-06:00",
+ "last_check": "2026-12-12T20:18:58.025817-06:00",
  "history": [
   {
    "t": "2026-12-08T16:30:47-06:00",
@@ -1418,7 +1418,7 @@
    "miles": 385.15,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Germantown",
