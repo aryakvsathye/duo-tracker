@@ -38,20 +38,20 @@
   },
   "Saddle Creek": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Hilldale": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Main Place": {
-   "MK1F4LL/A": "unavailable",
+   "MK1F4LL/A": "available",
    "MK1E4LL/A": "available"
   }
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 3,
  "last_heartbeat": "2026-12-15",
  "nearby": {
   "Country Club Plaza": {
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-15T16:16:34.889950-06:00",
+ "last_check": "2026-12-16T13:42:53.524582-06:00",
  "history": [
   {
    "t": "2026-12-10T21:56:00-06:00",
@@ -1393,21 +1393,21 @@
    "city": "Little Rock",
    "state": "AR"
   },
-  "Hilldale": {
-   "miles": 394.05,
+  "Saddle Creek": {
+   "miles": 385.15,
    "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
-   "city": "Madison",
-   "state": "WI"
+   "city": "Germantown",
+   "state": "TN"
   },
   "Main Place": {
    "miles": 397.06,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "city": "Naperville",
@@ -1423,15 +1423,15 @@
    "city": "Leawood",
    "state": "KS"
   },
-  "Saddle Creek": {
-   "miles": 385.15,
+  "Hilldale": {
+   "miles": 394.05,
    "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "unavailable"
    },
-   "city": "Germantown",
-   "state": "TN"
+   "city": "Madison",
+   "state": "WI"
   }
  },
  "token_expires": "2026-11-26",
@@ -1444,12 +1444,12 @@
   "MK1E4LL/A": "Star White"
  },
  "wave": {
-  "since": "2026-12-15T16:08:14.940394-06:00",
+  "since": "2026-12-16T13:42:53.524592-06:00",
   "stores": [
-   "West County",
-   "Penn Square"
+   "Saddle Creek",
+   "Main Place"
   ],
-  "until": "2026-12-15T16:38:00-06:00"
+  "until": "2026-12-16T14:12:00-06:00"
  },
  "wave_alerted_at": "2026-11-25T12:16:25.491283-06:00"
 }
