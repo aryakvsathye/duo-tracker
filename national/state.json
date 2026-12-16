@@ -5105,7 +5105,7 @@
    "state": "NY"
   }
  ],
- "retries": 0,
+ "retries": 5,
  "products": {
   "MK1F4LL/A": "iPhone Duo 256GB Night Sky",
   "MK1E4LL/A": "iPhone Duo 256GB Star White"
@@ -5114,11 +5114,12 @@
   "MK1F4LL/A": "Night Sky",
   "MK1E4LL/A": "Star White"
  },
- "metro_skip": {},
- "skipped": [
-  "Houston",
-  "Indianapolis"
- ],
+ "metro_skip": {
+  "Columbus": 1,
+  "Albuquerque": 1,
+  "Salt Lake City": 1
+ },
+ "skipped": [],
  "checked_at": {
   "New York": "2026-12-16T12:24:12.343494-06:00",
   "Los Angeles": "2026-12-16T12:23:10.193324-06:00",
@@ -5162,8 +5163,8 @@
   "Little Rock": "2026-12-16T12:23:30.883559-06:00",
   "Memphis": "2026-12-16T12:22:15.163509-06:00",
   "Madison": "2026-12-16T12:23:56.516398-06:00",
-  "Albuquerque": "2026-12-16T12:20:57.654155-06:00",
-  "Salt Lake City": "2026-12-16T12:21:01.107590-06:00",
+  "Albuquerque": "2026-12-16T12:25:12.527324-06:00",
+  "Salt Lake City": "2026-12-16T12:25:25.872018-06:00",
   "Louisville": "2026-12-16T12:21:34.228877-06:00",
   "Birmingham": "2026-12-16T12:21:42.478866-06:00",
   "Richmond": "2026-12-16T12:22:57.739107-06:00",
@@ -5253,5 +5254,6 @@
   "2026-12-12T18:42-06:00",
   "2026-12-14T15:55-06:00"
  ],
- "last_weekly": "2026-W50"
+ "last_weekly": "2026-W50",
+ "last_error": "2026-12-16T12:25-06:00: Columbus: HTTP 541; Albuquerque: HTTP 541; Salt Lake City: HTTP 541"
 }
