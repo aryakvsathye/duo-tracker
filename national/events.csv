@@ -8531,3 +8531,18 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-16 01:34,Green Hills,R123,Nashville,TN,Nashville,2,1.8,unavailable,MK1E4LL/A
 2026-12-16 01:34,Mall of America,R007,Bloomington,MN,Minneapolis,2,1.2,available,MK1F4LL/A
 2026-12-16 01:34,Woodfield,R018,Schaumburg,IL,Chicago,1,23.8,available,MK1F4LL/A
+2026-12-16 01:35,West Town Mall,R203,Knoxville,TN,,0,144.5,available,MK1F4LL/A
+2026-12-16 01:35,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,available,MK1F4LL/A
+2026-12-16 01:35,Avalon,R080,Alpharetta,GA,Atlanta,1,16.1,available,MK1F4LL/A
+2026-12-16 01:35,Cumberland Mall,R591,Atlanta,GA,Atlanta,1,6.5,unavailable,MK1E4LL/A
+2026-12-16 01:35,Renaissance at Colony Park,R324,Ridgeland,MS,,0,184.0,unavailable,MK1E4LL/A
+2026-12-16 01:35,UTC,R082,San Diego,CA,San Diego,2,7.9,available,MK1F4LL/A
+2026-12-16 01:35,Promenade Temecula,R345,Temecula,CA,,0,51.9,available,MK1F4LL/A
+2026-12-16 01:35,Fashion Island,R015,Newport Beach,CA,,0,72.0,available,MK1F4LL/A
+2026-12-16 01:35,Fashion Island,R015,Newport Beach,CA,,0,72.0,unavailable,MK1E4LL/A
+2026-12-16 01:35,Carlsbad,R294,Carlsbad,CA,San Diego,2,21.8,unavailable,MK1E4LL/A
+2026-12-16 01:35,Tacoma Mall,R339,Tacoma,WA,Seattle,2,29.2,available,MK1F4LL/A
+2026-12-16 01:35,Bellevue Square,R003,Bellevue,WA,Seattle,2,2.5,available,MK1F4LL/A
+2026-12-16 01:35,Shayden Summit,R186,Reno,NV,,0,448.2,unavailable,MK1E4LL/A
+2026-12-16 01:35,Broadway Plaza,R014,Walnut Creek,CA,San Francisco,1,20.4,available,MK1F4LL/A
+2026-12-16 01:35,Vintage Faire,R322,Modesto,CA,,0,67.2,available,MK1F4LL/A
