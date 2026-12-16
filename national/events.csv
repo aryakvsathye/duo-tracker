@@ -8578,3 +8578,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-16 12:21,Fritz Farm,R288,Lexington,KY,,0,62.5,unavailable,MK1E4LL/A
 2026-12-16 12:21,The Greene,R518,Beavercreek,OH,Cincinnati,2,36.9,unavailable,MK1E4LL/A
 2026-12-16 12:21,CoolSprings Galleria,R513,Franklin,TN,Nashville,2,8.9,unavailable,MK1E4LL/A
+2026-12-16 12:21,Easton Town Center,R009,Columbus,OH,Columbus,2,2.7,available,MK1F4LL/A
+2026-12-16 12:21,Easton Town Center,R009,Columbus,OH,Columbus,2,2.7,available,MK1E4LL/A
+2026-12-16 12:21,Bridge Street,R266,Huntsville,AL,,0,87.9,unavailable,MK1E4LL/A
+2026-12-16 12:21,Perimeter,R184,Atlanta,GA,Atlanta,1,5.3,unavailable,MK1E4LL/A
