@@ -623,12 +623,13 @@
    "miles": 23.8,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "East North Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-16 01:34",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -896,12 +897,13 @@
    "miles": 1.2,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West South Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-16 01:34",
     "MK1E4LL/A": "2026-12-10 19:36"
    },
    "since": "2026-12-10 19:36"
@@ -1868,17 +1870,14 @@
    "metro": "Nashville",
    "tier": 2,
    "miles": 1.8,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Chicago",
    "region": "East South Central",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-06 19:08"
-   },
-   "since": "2026-12-06 19:08"
+   "since_by_part": {}
   },
   "R623": {
    "name": "Brickell City Centre",
@@ -3362,12 +3361,13 @@
    "miles": 1.2,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-16 01:34",
     "MK1E4LL/A": "2026-12-03 03:41"
    },
    "since": "2026-12-03 03:41"
@@ -4085,12 +4085,13 @@
    "miles": 6.8,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-16 01:34",
     "MK1E4LL/A": "2026-12-11 11:08"
    },
    "since": "2026-12-11 11:08"
@@ -4125,17 +4126,14 @@
    "metro": "Kansas City",
    "tier": 2,
    "miles": 10.5,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-07 17:27"
-   },
-   "since": "2026-12-07 17:27"
+   "since_by_part": {}
   },
   "R066": {
    "name": "The Fashion Mall at Keystone",
@@ -4209,17 +4207,14 @@
    "metro": "Nashville",
    "tier": 2,
    "miles": 6.0,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Chicago",
    "region": "East South Central",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-10 19:38"
-   },
-   "since": "2026-12-10 19:38"
+   "since_by_part": {}
   },
   "R083": {
    "name": "SouthPark",
@@ -4822,8 +4817,8 @@
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-16T01:34:29.750362-06:00",
- "metros_ok": 6,
+ "last_sweep": "2026-12-16T01:34:55.552032-06:00",
+ "metros_ok": 13,
  "metros": [
   {
    "metro": "New York",
@@ -5156,17 +5151,17 @@
   "Philadelphia": "2026-12-16T01:34:15.944656-06:00",
   "Atlanta": "2026-12-15T09:54:24.759096-06:00",
   "Miami": "2026-12-15T09:53:46.834005-06:00",
-  "Phoenix": "2026-12-15T09:52:48.821529-06:00",
+  "Phoenix": "2026-12-16T01:34:34.991060-06:00",
   "Boston": "2026-12-15T09:54:43.099765-06:00",
   "San Francisco": "2026-12-15T09:54:35.652816-06:00",
   "Detroit": "2026-12-15T09:54:55.515378-06:00",
   "Seattle": "2026-12-15T09:54:39.577373-06:00",
-  "Minneapolis": "2026-12-15T09:53:12.735116-06:00",
+  "Minneapolis": "2026-12-16T01:34:55.551812-06:00",
   "San Diego": "2026-12-15T09:53:24.691560-06:00",
   "Tampa": "2026-12-15T09:53:54.638083-06:00",
-  "Denver": "2026-12-15T09:52:52.821491-06:00",
+  "Denver": "2026-12-16T01:34:38.421334-06:00",
   "Baltimore": "2026-12-15T09:53:58.686653-06:00",
-  "St. Louis": "2026-12-15T09:52:56.728311-06:00",
+  "St. Louis": "2026-12-16T01:34:41.831242-06:00",
   "Orlando": "2026-12-15T09:54:02.859816-06:00",
   "Charlotte": "2026-12-15T09:54:06.924958-06:00",
   "San Antonio": "2026-12-15T09:55:41.763861-06:00",
@@ -5176,7 +5171,7 @@
   "Austin": "2026-12-15T09:55:55.857348-06:00",
   "Las Vegas": "2026-12-15T09:54:43.183679-06:00",
   "Cincinnati": "2026-12-15T09:54:59.472830-06:00",
-  "Kansas City": "2026-12-15T09:53:00.640246-06:00",
+  "Kansas City": "2026-12-16T01:34:45.387873-06:00",
   "Columbus": "2026-12-15T09:55:03.409124-06:00",
   "Indianapolis": "2026-12-15T09:55:17.508559-06:00",
   "Cleveland": "2026-12-15T09:54:43.585347-06:00",
@@ -5184,8 +5179,8 @@
   "Raleigh": "2026-12-15T09:54:12.869135-06:00",
   "Oklahoma City": "2026-12-15T09:54:43.121024-06:00",
   "Tulsa": "2026-12-15T09:54:43.142170-06:00",
-  "Omaha": "2026-12-15T09:53:04.587258-06:00",
-  "Des Moines": "2026-12-15T09:53:08.759449-06:00",
+  "Omaha": "2026-12-16T01:34:48.704411-06:00",
+  "Des Moines": "2026-12-16T01:34:52.092606-06:00",
   "Little Rock": "2026-12-15T09:54:43.162536-06:00",
   "Memphis": "2026-12-15T09:53:42.905247-06:00",
   "Madison": "2026-12-15T09:54:47.573101-06:00",
@@ -5208,17 +5203,17 @@
   "Philadelphia": "2026-12-16T01:34:15.944671-06:00",
   "Atlanta": "2026-12-15T09:54:24.759116-06:00",
   "Miami": "2026-12-15T09:53:46.834026-06:00",
-  "Phoenix": "2026-12-15T09:52:48.821549-06:00",
+  "Phoenix": "2026-12-16T01:34:34.991076-06:00",
   "Boston": "2026-12-14T15:51:29.511344-06:00",
   "San Francisco": "2026-12-15T09:54:35.652836-06:00",
   "Detroit": "2026-12-15T09:54:55.515399-06:00",
   "Seattle": "2026-12-15T09:54:39.577397-06:00",
-  "Minneapolis": "2026-12-15T09:53:12.735137-06:00",
+  "Minneapolis": "2026-12-16T01:34:55.551828-06:00",
   "San Diego": "2026-12-15T09:53:24.691580-06:00",
   "Tampa": "2026-12-15T09:53:54.638103-06:00",
-  "Denver": "2026-12-15T09:52:52.821513-06:00",
+  "Denver": "2026-12-16T01:34:38.421351-06:00",
   "Baltimore": "2026-12-15T09:53:58.686677-06:00",
-  "St. Louis": "2026-12-15T09:52:56.728331-06:00",
+  "St. Louis": "2026-12-16T01:34:41.831257-06:00",
   "Orlando": "2026-12-15T09:54:02.859836-06:00",
   "Charlotte": "2026-12-15T09:54:06.924982-06:00",
   "San Antonio": "2026-12-15T09:55:41.763884-06:00",
@@ -5228,7 +5223,7 @@
   "Austin": "2026-12-15T09:55:55.857369-06:00",
   "Las Vegas": "2026-12-14T15:51:43.548091-06:00",
   "Cincinnati": "2026-12-15T09:54:59.472852-06:00",
-  "Kansas City": "2026-12-15T09:53:00.640267-06:00",
+  "Kansas City": "2026-12-16T01:34:45.387888-06:00",
   "Columbus": "2026-12-15T09:55:03.409143-06:00",
   "Indianapolis": "2026-12-15T09:52:17.071591-06:00",
   "Cleveland": "2026-12-15T09:54:43.585368-06:00",
@@ -5236,8 +5231,8 @@
   "Raleigh": "2026-12-15T09:54:12.869155-06:00",
   "Oklahoma City": "2026-12-14T15:51:32.928713-06:00",
   "Tulsa": "2026-12-14T15:51:36.374971-06:00",
-  "Omaha": "2026-12-15T09:53:04.587279-06:00",
-  "Des Moines": "2026-12-15T09:53:08.759469-06:00",
+  "Omaha": "2026-12-16T01:34:48.704428-06:00",
+  "Des Moines": "2026-12-16T01:34:52.092622-06:00",
   "Little Rock": "2026-12-14T15:51:39.862810-06:00",
   "Memphis": "2026-12-15T09:53:42.905268-06:00",
   "Madison": "2026-12-15T09:54:47.573124-06:00",
