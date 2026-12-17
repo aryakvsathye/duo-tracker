@@ -18,7 +18,7 @@
   },
   "Woodland Hills": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "West County": {
    "MK1F4LL/A": "available",
@@ -34,10 +34,10 @@
   },
   "The Promenade at Chenal": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Saddle Creek": {
-   "MK1F4LL/A": "unavailable",
+   "MK1F4LL/A": "available",
    "MK1E4LL/A": "unavailable"
   },
   "Hilldale": {
@@ -51,7 +51,7 @@
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 3,
  "last_heartbeat": "2026-12-17",
  "nearby": {
   "Country Club Plaza": {
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-17T08:36:17.819068-06:00",
+ "last_check": "2026-12-17T13:14:18.240355-06:00",
  "history": [
   {
    "t": "2026-12-13T10:17:18-06:00",
@@ -1297,16 +1297,6 @@
    "city": "West Des Moines",
    "state": "IA"
   },
-  "Woodland Hills": {
-   "miles": 212.92,
-   "status": "available",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
-   },
-   "city": "Tulsa",
-   "state": "OK"
-  },
   "West County": {
    "miles": 234.82,
    "status": "available",
@@ -1337,15 +1327,15 @@
    "city": "Oklahoma City",
    "state": "OK"
   },
-  "The Promenade at Chenal": {
-   "miles": 320.42,
+  "Saddle Creek": {
+   "miles": 385.15,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "unavailable"
    },
-   "city": "Little Rock",
-   "state": "AR"
+   "city": "Germantown",
+   "state": "TN"
   },
   "Main Place": {
    "miles": 397.06,
@@ -1367,15 +1357,25 @@
    "city": "Leawood",
    "state": "KS"
   },
-  "Saddle Creek": {
-   "miles": 385.15,
+  "Woodland Hills": {
+   "miles": 212.92,
    "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "unavailable"
    },
-   "city": "Germantown",
-   "state": "TN"
+   "city": "Tulsa",
+   "state": "OK"
+  },
+  "The Promenade at Chenal": {
+   "miles": 320.42,
+   "status": "unavailable",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "unavailable"
+   },
+   "city": "Little Rock",
+   "state": "AR"
   },
   "Hilldale": {
    "miles": 394.05,
