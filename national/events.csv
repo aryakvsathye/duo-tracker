@@ -8594,3 +8594,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-16 18:26,Penn Square,R130,Oklahoma City,OK,Oklahoma City,3,1.2,unavailable,MK1E4LL/A
 2026-12-16 18:26,Park Meadows,R228,Lone Tree,CO,Denver,2,12.2,unavailable,MK1E4LL/A
 2026-12-16 18:26,Saddle Creek,R020,Germantown,TN,Memphis,3,0.6,unavailable,MK1E4LL/A
+2026-12-16 18:26,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,unavailable,MK1E4LL/A
+2026-12-16 18:26,Avalon,R080,Alpharetta,GA,Atlanta,1,16.1,unavailable,MK1E4LL/A
+2026-12-16 18:26,Renaissance at Colony Park,R324,Ridgeland,MS,,0,184.0,available,MK1F4LL/A
+2026-12-16 18:26,Pioneer Place,R077,Portland,OR,Portland,2,4.5,available,MK1F4LL/A
+2026-12-16 18:26,Bridgeport Village,R134,Tigard,OR,Portland,2,7.0,available,MK1F4LL/A
