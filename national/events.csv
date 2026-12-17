@@ -8604,3 +8604,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-16 18:27,Dadeland,R312,Miami,FL,Miami,1,9.3,available,MK1E4LL/A
 2026-12-16 18:27,Columbia,R168,Columbia,MD,Baltimore,2,17.7,unavailable,MK1E4LL/A
 2026-12-16 18:27,Friendly Center,R293,Greensboro,NC,,0,65.4,unavailable,MK1E4LL/A
+2026-12-16 18:27,Ala Moana,R073,Honolulu,HI,Honolulu,3,0.4,unavailable,MK1E4LL/A
+2026-12-16 18:27,Shadyside,R096,Pittsburgh,PA,Pittsburgh,2,9.0,unavailable,MK1E4LL/A
+2026-12-16 18:27,Crocker Park,R192,Westlake,OH,Cleveland,2,22.4,unavailable,MK1E4LL/A
+2026-12-16 18:27,Tower Theatre,R720,Los Angeles,CA,Los Angeles,1,9.2,available,MK1F4LL/A
+2026-12-16 18:27,Palo Alto,R002,Palo Alto,CA,San Francisco,1,27.4,available,MK1F4LL/A
