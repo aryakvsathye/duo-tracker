@@ -5089,7 +5089,7 @@
    "state": "NY"
   }
  ],
- "retries": 5,
+ "retries": 3,
  "products": {
   "MK1F4LL/A": "iPhone Duo 256GB Night Sky",
   "MK1E4LL/A": "iPhone Duo 256GB Star White"
@@ -5099,16 +5099,15 @@
   "MK1E4LL/A": "Star White"
  },
  "metro_skip": {
-  "San Diego": 1,
-  "Portland": 1,
-  "Sacramento": 1,
-  "Miami": 1,
-  "Tampa": 1
+  "Pittsburgh": 1,
+  "Indianapolis": 1
  },
  "skipped": [
-  "Albuquerque",
-  "Columbus",
-  "Salt Lake City"
+  "Miami",
+  "Portland",
+  "Sacramento",
+  "San Diego",
+  "Tampa"
  ],
  "checked_at": {
   "New York": "2026-12-17T00:26:04.296549-06:00",
@@ -5119,23 +5118,23 @@
   "Washington": "2026-12-17T00:24:43.286487-06:00",
   "Philadelphia": "2026-12-17T00:26:12.782147-06:00",
   "Atlanta": "2026-12-17T00:24:47.302917-06:00",
-  "Miami": "2026-12-16T18:29:48.459155-06:00",
+  "Miami": "2026-12-17T00:27:05.541133-06:00",
   "Phoenix": "2026-12-17T00:23:32.072235-06:00",
   "Boston": "2026-12-17T00:25:11.003165-06:00",
   "San Francisco": "2026-12-17T00:25:03.042929-06:00",
   "Detroit": "2026-12-17T00:25:56.282557-06:00",
   "Seattle": "2026-12-17T00:25:07.041587-06:00",
   "Minneapolis": "2026-12-17T00:23:57.726929-06:00",
-  "San Diego": "2026-12-16T18:29:07.782314-06:00",
-  "Tampa": "2026-12-16T18:30:01.849039-06:00",
+  "San Diego": "2026-12-17T00:27:05.540985-06:00",
+  "Tampa": "2026-12-17T00:27:05.541176-06:00",
   "Denver": "2026-12-17T00:23:36.073482-06:00",
   "Baltimore": "2026-12-17T00:24:21.662977-06:00",
   "St. Louis": "2026-12-17T00:23:40.024528-06:00",
   "Orlando": "2026-12-17T00:24:25.714593-06:00",
   "Charlotte": "2026-12-17T00:24:29.717428-06:00",
   "San Antonio": "2026-12-17T00:25:36.498039-06:00",
-  "Portland": "2026-12-16T18:29:21.453842-06:00",
-  "Sacramento": "2026-12-16T18:29:34.959511-06:00",
+  "Portland": "2026-12-17T00:27:05.541045-06:00",
+  "Sacramento": "2026-12-17T00:27:05.541089-06:00",
   "Pittsburgh": "2026-12-17T00:26:28.346585-06:00",
   "Austin": "2026-12-17T00:25:40.527509-06:00",
   "Las Vegas": "2026-12-17T00:24:17.526416-06:00",
@@ -5242,5 +5241,5 @@
   "2026-12-16T18:30-06:00"
  ],
  "last_weekly": "2026-W50",
- "last_error": "2026-12-16T18:30-06:00: San Diego: HTTP 541; Portland: HTTP 541; Sacramento: HTTP 541; Miami: HTTP 541; Tampa: HTTP 541"
+ "last_error": "2026-12-17T00:27-06:00: Pittsburgh: HTTP 541; Indianapolis: HTTP 541"
 }
