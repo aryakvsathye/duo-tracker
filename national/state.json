@@ -4744,7 +4744,7 @@
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-17T19:46:46.584710-06:00",
+ "last_sweep": "2026-12-17T19:46:51.810100-06:00",
  "metros_ok": 45,
  "metros": [
   {
@@ -5048,7 +5048,7 @@
    "state": "NY"
   }
  ],
- "retries": 5,
+ "retries": 2,
  "products": {
   "MK1F4LL/A": "iPhone Duo 256GB Night Sky",
   "MK1E4LL/A": "iPhone Duo 256GB Star White"
@@ -5058,17 +5058,15 @@
   "MK1E4LL/A": "Star White"
  },
  "metro_skip": {
-  "Austin": 1,
-  "Cleveland": 1,
-  "Nashville": 1,
-  "Madison": 1,
-  "Memphis": 1
+  "Seattle": 1,
+  "San Diego": 1
  },
  "skipped": [
-  "Birmingham",
-  "Louisville",
-  "Portland",
-  "Sacramento"
+  "Austin",
+  "Cleveland",
+  "Madison",
+  "Memphis",
+  "Nashville"
  ],
  "checked_at": {
   "New York": "2026-12-17T19:46:08.058300-06:00",
@@ -5084,9 +5082,9 @@
   "Boston": "2026-12-17T19:45:37.047080-06:00",
   "San Francisco": "2026-12-17T19:46:46.584585-06:00",
   "Detroit": "2026-12-17T19:46:27.685848-06:00",
-  "Seattle": "2026-12-17T19:44:59.508905-06:00",
+  "Seattle": "2026-12-17T19:47:05.543484-06:00",
   "Minneapolis": "2026-12-17T19:44:25.654295-06:00",
-  "San Diego": "2026-12-17T19:45:03.597673-06:00",
+  "San Diego": "2026-12-17T19:47:19.254460-06:00",
   "Tampa": "2026-12-17T19:44:04.116693-06:00",
   "Denver": "2026-12-17T19:43:50.029737-06:00",
   "Baltimore": "2026-12-17T19:44:29.746726-06:00",
@@ -5102,7 +5100,7 @@
   "Cincinnati": "2026-12-17T19:46:31.511764-06:00",
   "Kansas City": "2026-12-17T19:44:13.015314-06:00",
   "Columbus": "2026-12-17T19:46:35.316205-06:00",
-  "Indianapolis": "2026-12-17T19:43:25.954712-06:00",
+  "Indianapolis": "2026-12-17T19:46:51.809984-06:00",
   "Cleveland": "2026-12-17T19:46:07.386437-06:00",
   "Nashville": "2026-12-17T19:46:07.403862-06:00",
   "Raleigh": "2026-12-17T19:44:41.766104-06:00",
@@ -5154,7 +5152,7 @@
   "Cincinnati": "2026-12-17T19:46:31.511784-06:00",
   "Kansas City": "2026-12-17T19:44:13.015338-06:00",
   "Columbus": "2026-12-17T19:46:35.316225-06:00",
-  "Indianapolis": "2026-12-17T19:43:25.954734-06:00",
+  "Indianapolis": "2026-12-17T19:46:51.810004-06:00",
   "Cleveland": "2026-12-17T16:32:30.979963-06:00",
   "Nashville": "2026-12-17T16:32:34.326148-06:00",
   "Raleigh": "2026-12-17T19:44:41.766127-06:00",
@@ -5205,5 +5203,5 @@
   "2026-12-17T16:36-06:00"
  ],
  "last_weekly": "2026-W50",
- "last_error": "2026-12-17T16:36-06:00: Austin: HTTP 541; Cleveland: HTTP 541; Nashville: HTTP 541; Madison: HTTP 541; Memphis: HTTP 541"
+ "last_error": "2026-12-17T19:47-06:00: Seattle: HTTP 541; San Diego: HTTP 541"
 }
