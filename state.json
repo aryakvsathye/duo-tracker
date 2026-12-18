@@ -49,10 +49,10 @@
    "MK1E4LL/A": "available"
   }
  },
- "checks": 27,
+ "checks": 0,
  "errors": 0,
- "events": 5,
- "last_heartbeat": "2026-12-17",
+ "events": 0,
+ "last_heartbeat": "2026-12-18",
  "nearby": {
   "Country Club Plaza": {
    "miles": 10.11,
@@ -63,7 +63,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
-    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
+    "MK1E4LL/A": "Today at Apple Country Club Plaza"
    },
    "quote": "Currently unavailable at Apple Country Club Plaza",
    "phone": "816-448 9200",
@@ -91,7 +91,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Village Pointe",
-    "MK1E4LL/A": "Tomorrow at Apple Village Pointe"
+    "MK1E4LL/A": "Today at Apple Village Pointe"
    },
    "quote": "Currently unavailable at Apple Village Pointe",
    "phone": "402-970 4477",
@@ -119,7 +119,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Jordan Creek",
-    "MK1E4LL/A": "Tomorrow at Apple Jordan Creek"
+    "MK1E4LL/A": "Today at Apple Jordan Creek"
    },
    "quote": "Currently unavailable at Apple Jordan Creek",
    "phone": "515-440 9900",
@@ -171,116 +171,8 @@
    ]
   }
  },
- "last_check": "2026-12-17T20:03:39.020337-06:00",
+ "last_check": "2026-12-18T08:41:37.966735-06:00",
  "history": [
-  {
-   "t": "2026-12-15T16:11:34-06:00",
-   "ok": true,
-   "ms": 9051,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-15T16:11:54-06:00",
-   "ok": true,
-   "ms": 6745,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-15T16:12:14-06:00",
-   "ok": true,
-   "ms": 575,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-15T16:12:34-06:00",
-   "ok": true,
-   "ms": 417,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-15T16:12:54-06:00",
-   "ok": true,
-   "ms": 424,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-15T16:13:14-06:00",
-   "ok": true,
-   "ms": 455,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-15T16:13:34-06:00",
-   "ok": true,
-   "ms": 492,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-15T16:13:54-06:00",
-   "ok": true,
-   "ms": 480,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
-  {
-   "t": "2026-12-15T16:14:14-06:00",
-   "ok": true,
-   "ms": 329,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Village Pointe"
-   ],
-   "burst": true
-  },
   {
    "t": "2026-12-15T16:14:34-06:00",
    "ok": true,
@@ -1231,6 +1123,114 @@
    "t": "2026-12-17T20:03:38-06:00",
    "ok": true,
    "ms": 307,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-18T08:33:37-06:00",
+   "ok": true,
+   "ms": 332,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-18T08:34:37-06:00",
+   "ok": true,
+   "ms": 379,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-18T08:35:37-06:00",
+   "ok": true,
+   "ms": 505,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-18T08:36:37-06:00",
+   "ok": true,
+   "ms": 437,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-18T08:37:37-06:00",
+   "ok": true,
+   "ms": 393,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-18T08:38:37-06:00",
+   "ok": true,
+   "ms": 452,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-18T08:39:37-06:00",
+   "ok": true,
+   "ms": 345,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-18T08:40:37-06:00",
+   "ok": true,
+   "ms": 449,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-18T08:41:37-06:00",
+   "ok": true,
+   "ms": 343,
    "code": 200,
    "green": [
     "Country Club Plaza",
