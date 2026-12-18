@@ -8641,3 +8641,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-17 19:43,Twenty Ninth Street,R172,Boulder,CO,Denver,2,25.6,available,MK1E4LL/A
 2026-12-17 19:43,Summerlin,R650,Las Vegas,NV,Las Vegas,2,9.4,available,MK1E4LL/A
 2026-12-17 19:43,Glendale Galleria,R001,Glendale,CA,Los Angeles,1,10.8,unavailable,MK1F4LL/A
+2026-12-17 19:44,Glendale Galleria,R001,Glendale,CA,Los Angeles,1,10.8,available,MK1F4LL/A
+2026-12-17 19:44,Washington Square,R090,Tigard,OR,Portland,2,3.4,unavailable,MK1F4LL/A
