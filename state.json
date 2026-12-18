@@ -2,7 +2,7 @@
  "stock": {
   "Country Club Plaza": {
    "MK1F4LL/A": "unavailable",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Leawood": {
    "MK1F4LL/A": "unavailable",
@@ -51,9 +51,37 @@
  },
  "checks": 18,
  "errors": 0,
- "events": 4,
+ "events": 5,
  "last_heartbeat": "2026-12-17",
  "nearby": {
+  "Country Club Plaza": {
+   "miles": 10.11,
+   "status": "available",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "available"
+   },
+   "quotes": {
+    "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
+    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
+   },
+   "quote": "Currently unavailable at Apple Country Club Plaza",
+   "phone": "816-448 9200",
+   "lat": 39.0413,
+   "lon": -94.590172,
+   "address": "227 Nichols Road",
+   "city": "Kansas City",
+   "hours": [
+    {
+     "days": "Mon-Sat:",
+     "time": "10:00 AM-7:00 PM"
+    },
+    {
+     "days": "Sun:",
+     "time": "12:00 PM-6:00 PM"
+    }
+   ]
+  },
   "Village Pointe": {
    "miles": 171.88,
    "status": "available",
@@ -63,7 +91,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Village Pointe",
-    "MK1E4LL/A": "Today at Apple Village Pointe"
+    "MK1E4LL/A": "Tomorrow at Apple Village Pointe"
    },
    "quote": "Currently unavailable at Apple Village Pointe",
    "phone": "402-970 4477",
@@ -91,7 +119,7 @@
    },
    "quotes": {
     "MK1F4LL/A": "Currently unavailable at Apple Jordan Creek",
-    "MK1E4LL/A": "Today at Apple Jordan Creek"
+    "MK1E4LL/A": "Tomorrow at Apple Jordan Creek"
    },
    "quote": "Currently unavailable at Apple Jordan Creek",
    "phone": "515-440 9900",
@@ -111,34 +139,6 @@
     {
      "days": "Fri-Sat:",
      "time": "10:00 AM-9:00 PM"
-    }
-   ]
-  },
-  "Country Club Plaza": {
-   "miles": 10.11,
-   "status": "unavailable",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
-   },
-   "quotes": {
-    "MK1F4LL/A": "Currently unavailable at Apple Country Club Plaza",
-    "MK1E4LL/A": "Currently unavailable at Apple Country Club Plaza"
-   },
-   "quote": "Currently unavailable at Apple Country Club Plaza",
-   "phone": "816-448 9200",
-   "lat": 39.0413,
-   "lon": -94.590172,
-   "address": "227 Nichols Road",
-   "city": "Kansas City",
-   "hours": [
-    {
-     "days": "Mon-Sat:",
-     "time": "10:00 AM-7:00 PM"
-    },
-    {
-     "days": "Sun:",
-     "time": "12:00 PM-6:00 PM"
     }
    ]
   },
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-17T17:01:21.230056-06:00",
+ "last_check": "2026-12-17T19:55:39.324202-06:00",
  "history": [
   {
    "t": "2026-12-15T16:08:34-06:00",
@@ -1241,6 +1241,16 @@
   }
  ],
  "field": {
+  "Country Club Plaza": {
+   "miles": 10.11,
+   "status": "available",
+   "parts": {
+    "MK1F4LL/A": "unavailable",
+    "MK1E4LL/A": "available"
+   },
+   "city": "Kansas City",
+   "state": "MO"
+  },
   "Village Pointe": {
    "miles": 171.88,
    "status": "available",
@@ -1310,16 +1320,6 @@
    },
    "city": "Naperville",
    "state": "IL"
-  },
-  "Country Club Plaza": {
-   "miles": 10.11,
-   "status": "unavailable",
-   "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
-   },
-   "city": "Kansas City",
-   "state": "MO"
   },
   "Leawood": {
    "miles": 10.47,
