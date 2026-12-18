@@ -8653,3 +8653,15 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-18 01:17,First Colony Mall,R205,Sugar Land,TX,Houston,1,14.5,unavailable,MK1E4LL/A
 2026-12-18 01:18,Palo Alto,R002,Palo Alto,CA,San Francisco,1,27.4,unavailable,MK1E4LL/A
 2026-12-18 08:01,4th Street,R414,Berkeley,CA,San Francisco,1,8.0,available,MK1E4LL/A
+2026-12-18 12:47,Chandler Fashion Center,R026,Chandler,AZ,Phoenix,1,16.1,unavailable,MK1F4LL/A
+2026-12-18 12:47,ABQ Uptown,R177,Albuquerque,NM,Albuquerque,3,0.7,available,MK1F4LL/A
+2026-12-18 12:47,Fashion Place,R461,Murray,UT,Salt Lake City,3,8.3,available,MK1F4LL/A
+2026-12-18 12:47,Station Park,R599,Farmington,UT,Salt Lake City,3,15.7,available,MK1F4LL/A
+2026-12-18 12:47,Village Pointe,R190,Omaha,NE,Omaha,3,0.3,available,MK1F4LL/A
+2026-12-18 12:47,Country Club Plaza,R097,Kansas City,MO,Kansas City,2,10.1,available,MK1F4LL/A
+2026-12-18 12:47,Country Club Plaza,R097,Kansas City,MO,Kansas City,2,10.1,unavailable,MK1E4LL/A
+2026-12-18 12:47,Leawood,R283,Leawood,KS,Kansas City,2,10.5,available,MK1F4LL/A
+2026-12-18 12:47,The Fashion Mall at Keystone,R066,Indianapolis,IN,Indianapolis,2,1.1,available,MK1F4LL/A
+2026-12-18 12:47,Oxmoor,R264,Louisville,KY,Louisville,3,1.8,available,MK1F4LL/A
+2026-12-18 12:47,Green Hills,R123,Nashville,TN,Nashville,2,1.8,available,MK1F4LL/A
+2026-12-18 12:47,Hilldale,R229,Madison,WI,Madison,3,0.6,available,MK1F4LL/A
