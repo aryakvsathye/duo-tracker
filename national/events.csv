@@ -8743,3 +8743,26 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-18 16:31,SoHo,R032,New York,NY,New York,1,3.0,available,MK1F4LL/A
 2026-12-18 16:31,Walnut Street,R162,Philadelphia,PA,Philadelphia,1,0.5,available,MK1F4LL/A
 2026-12-18 16:31,Cherry Hill,R206,Cherry Hill,NJ,Philadelphia,1,8.0,available,MK1F4LL/A
+2026-12-18 16:31,Syracuse,R107,Syracuse,NY,,0,131.6,available,MK1F4LL/A
+2026-12-18 16:31,Washington Square,R090,Tigard,OR,Portland,2,3.4,available,MK1F4LL/A
+2026-12-18 16:31,Southcenter,R106,Tukwila,WA,Seattle,2,10.7,available,MK1F4LL/A
+2026-12-18 16:31,Bellevue Square,R003,Bellevue,WA,Seattle,2,2.5,available,MK1F4LL/A
+2026-12-18 16:31,University Village,R072,Seattle,WA,Seattle,2,3.9,available,MK1F4LL/A
+2026-12-18 16:31,Alderwood,R100,Lynnwood,WA,Seattle,2,15.0,available,MK1F4LL/A
+2026-12-18 16:31,Boise Towne Square,R303,Boise,ID,,0,299.0,available,MK1F4LL/A
+2026-12-18 16:31,Boise Towne Square,R303,Boise,ID,,0,299.0,unavailable,MK1E4LL/A
+2026-12-18 16:31,Shayden Summit,R186,Reno,NV,,0,448.2,available,MK1F4LL/A
+2026-12-18 16:31,Roseville,R298,Roseville,CA,Sacramento,2,14.6,available,MK1F4LL/A
+2026-12-18 16:31,Arden Fair,R070,Sacramento,CA,Sacramento,2,1.2,available,MK1F4LL/A
+2026-12-18 16:31,Montgomery Village,R044,Santa Rosa,CA,,0,68.2,available,MK1F4LL/A
+2026-12-18 16:31,4th Street,R414,Berkeley,CA,San Francisco,1,8.0,available,MK1F4LL/A
+2026-12-18 16:31,Bay Street,R057,Emeryville,CA,San Francisco,1,7.0,available,MK1F4LL/A
+2026-12-18 16:31,Union Square,R075,San Francisco,CA,San Francisco,1,0.2,available,MK1F4LL/A
+2026-12-18 16:31,Chestnut Street,R217,San Francisco,CA,San Francisco,1,1.8,available,MK1F4LL/A
+2026-12-18 16:31,Stonestown,R033,San Francisco,CA,San Francisco,1,5.8,available,MK1F4LL/A
+2026-12-18 16:31,Beverly Center,R124,Los Angeles,CA,Los Angeles,1,2.5,available,MK1F4LL/A
+2026-12-18 16:31,Sherman Oaks,R148,Sherman Oaks,CA,Los Angeles,1,7.0,available,MK1F4LL/A
+2026-12-18 16:31,Manhattan Village,R122,Manhattan Beach,CA,Los Angeles,1,11.0,available,MK1F4LL/A
+2026-12-18 16:31,Topanga,R189,Canoga Park,CA,Los Angeles,1,14.1,available,MK1F4LL/A
+2026-12-18 16:31,Burlingame,R029,Burlingame,CA,San Francisco,1,15.1,available,MK1F4LL/A
+2026-12-18 16:31,Stanford Shopping Center,R099,Palo Alto,CA,San Francisco,1,27.4,available,MK1F4LL/A

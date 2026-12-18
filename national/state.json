@@ -289,12 +289,13 @@
    "miles": 2.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-04 01:03"
    },
    "since": "2026-12-04 01:03"
@@ -352,12 +353,13 @@
    "miles": 7.0,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-03 03:41"
    },
    "since": "2026-12-03 03:41"
@@ -437,12 +439,13 @@
    "miles": 11.0,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-03 03:41"
    },
    "since": "2026-12-03 03:41"
@@ -458,12 +461,13 @@
    "miles": 14.1,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-11 11:09"
    },
    "since": "2026-12-11 11:09"
@@ -2664,14 +2668,17 @@
    "metro": "San Francisco",
    "tier": 1,
    "miles": 0.2,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31"
+   },
+   "since": "2026-12-18 16:31"
   },
   "R217": {
    "name": "Chestnut Street",
@@ -2682,14 +2689,17 @@
    "metro": "San Francisco",
    "tier": 1,
    "miles": 1.8,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31"
+   },
+   "since": "2026-12-18 16:31"
   },
   "R033": {
    "name": "Stonestown",
@@ -2700,14 +2710,17 @@
    "metro": "San Francisco",
    "tier": 1,
    "miles": 5.8,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31"
+   },
+   "since": "2026-12-18 16:31"
   },
   "R057": {
    "name": "Bay Street",
@@ -2720,12 +2733,13 @@
    "miles": 7.0,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-08 23:13"
    },
    "since": "2026-12-08 23:13"
@@ -2739,14 +2753,17 @@
    "metro": "San Francisco",
    "tier": 1,
    "miles": 8.0,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31"
+   },
+   "since": "2026-12-18 16:31"
   },
   "R071": {
    "name": "Corte Madera",
@@ -2779,14 +2796,17 @@
    "metro": "San Francisco",
    "tier": 1,
    "miles": 15.1,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31"
+   },
+   "since": "2026-12-18 16:31"
   },
   "R231": {
    "name": "Hillsdale",
@@ -2858,14 +2878,17 @@
    "metro": "San Francisco",
    "tier": 1,
    "miles": 27.4,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31"
+   },
+   "since": "2026-12-18 16:31"
   },
   "R002": {
    "name": "Palo Alto",
@@ -3131,12 +3154,13 @@
    "miles": 2.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -3152,12 +3176,13 @@
    "miles": 3.9,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-10 19:39"
    },
    "since": "2026-12-10 19:39"
@@ -3173,12 +3198,13 @@
    "miles": 10.7,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-05 15:21"
    },
    "since": "2026-12-05 15:21"
@@ -3194,12 +3220,13 @@
    "miles": 15.0,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-05 15:21"
    },
    "since": "2026-12-05 15:21"
@@ -3259,12 +3286,13 @@
    "miles": 3.4,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-06 04:51"
    },
    "since": "2026-12-06 04:51"
@@ -3323,15 +3351,15 @@
    "miles": 299.0,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Denver",
    "region": "Mountain",
    "since_by_part": {
-    "MK1E4LL/A": "2026-12-03 03:40"
+    "MK1F4LL/A": "2026-12-18 16:31"
    },
-   "since": "2026-12-03 03:40"
+   "since": "2026-12-18 16:31"
   },
   "R186": {
    "name": "Shayden Summit",
@@ -3342,14 +3370,17 @@
    "metro": "",
    "tier": 0,
    "miles": 448.2,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/Los_Angeles",
    "region": "Mountain",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31"
+   },
+   "since": "2026-12-18 16:31"
   },
   "R298": {
    "name": "Roseville",
@@ -3362,12 +3393,13 @@
    "miles": 14.6,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-05 20:31"
    },
    "since": "2026-12-05 20:31"
@@ -4377,12 +4409,13 @@
    "miles": 1.2,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -4419,12 +4452,13 @@
    "miles": 68.2,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -4828,19 +4862,20 @@
    "miles": 131.6,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 16:31",
     "MK1E4LL/A": "2026-12-05 15:19"
    },
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-18T16:31:10.045324-06:00",
- "metros_ok": 30,
+ "last_sweep": "2026-12-18T16:31:35.283197-06:00",
+ "metros_ok": 37,
  "metros": [
   {
    "metro": "New York",
@@ -5165,7 +5200,7 @@
  ],
  "checked_at": {
   "New York": "2026-12-18T16:31:06.462363-06:00",
-  "Los Angeles": "2026-12-18T12:50:17.404017-06:00",
+  "Los Angeles": "2026-12-18T16:31:31.880031-06:00",
   "Chicago": "2026-12-18T16:29:50.803947-06:00",
   "Dallas": "2026-12-18T16:30:52.765197-06:00",
   "Houston": "2026-12-18T16:30:56.306633-06:00",
@@ -5175,7 +5210,7 @@
   "Miami": "2026-12-18T12:50:58.663534-06:00",
   "Phoenix": "2026-12-18T12:50:25.270390-06:00",
   "Boston": "2026-12-18T16:30:27.247413-06:00",
-  "San Francisco": "2026-12-18T12:50:21.263709-06:00",
+  "San Francisco": "2026-12-18T16:31:35.282948-06:00",
   "Detroit": "2026-12-18T16:29:54.267115-06:00",
   "Seattle": "2026-12-18T12:50:24.781067-06:00",
   "Minneapolis": "2026-12-18T16:30:45.749134-06:00",
@@ -5187,9 +5222,9 @@
   "Orlando": "2026-12-18T12:51:20.429093-06:00",
   "Charlotte": "2026-12-18T12:51:34.757397-06:00",
   "San Antonio": "2026-12-18T16:30:59.753401-06:00",
-  "Portland": "2026-12-18T12:50:03.930026-06:00",
-  "Sacramento": "2026-12-18T12:50:09.520344-06:00",
-  "Pittsburgh": "2026-12-18T12:49:55.951213-06:00",
+  "Portland": "2026-12-18T16:31:21.767281-06:00",
+  "Sacramento": "2026-12-18T16:31:25.221273-06:00",
+  "Pittsburgh": "2026-12-18T16:31:14.868051-06:00",
   "Austin": "2026-12-18T16:31:03.081866-06:00",
   "Las Vegas": "2026-12-18T12:50:34.826687-06:00",
   "Cincinnati": "2026-12-18T16:29:57.731095-06:00",
@@ -5211,13 +5246,13 @@
   "Louisville": "2026-12-18T16:29:38.676976-06:00",
   "Birmingham": "2026-12-18T16:30:09.774270-06:00",
   "Richmond": "2026-12-18T16:29:28.286318-06:00",
-  "Honolulu": "2026-12-18T12:50:13.340696-06:00",
+  "Honolulu": "2026-12-18T16:31:28.451267-06:00",
   "Tucson": "2026-12-18T12:50:24.846786-06:00",
-  "Buffalo": "2026-12-18T12:49:59.955536-06:00"
+  "Buffalo": "2026-12-18T16:31:18.316091-06:00"
  },
  "ok_at": {
   "New York": "2026-12-18T16:31:06.462383-06:00",
-  "Los Angeles": "2026-12-18T12:50:17.404040-06:00",
+  "Los Angeles": "2026-12-18T16:31:31.880050-06:00",
   "Chicago": "2026-12-18T16:29:50.803966-06:00",
   "Dallas": "2026-12-18T16:30:52.765217-06:00",
   "Houston": "2026-12-18T16:30:56.306652-06:00",
@@ -5227,7 +5262,7 @@
   "Miami": "2026-12-18T12:50:58.663556-06:00",
   "Phoenix": "2026-12-18T12:50:25.270413-06:00",
   "Boston": "2026-12-18T16:30:27.247432-06:00",
-  "San Francisco": "2026-12-18T12:50:21.263732-06:00",
+  "San Francisco": "2026-12-18T16:31:35.282967-06:00",
   "Detroit": "2026-12-18T16:29:54.267135-06:00",
   "Seattle": "2026-12-18T08:02:02.558725-06:00",
   "Minneapolis": "2026-12-18T16:30:45.749153-06:00",
@@ -5239,9 +5274,9 @@
   "Orlando": "2026-12-18T12:47:56.252725-06:00",
   "Charlotte": "2026-12-18T12:48:00.277863-06:00",
   "San Antonio": "2026-12-18T16:30:59.753419-06:00",
-  "Portland": "2026-12-18T12:50:03.930048-06:00",
-  "Sacramento": "2026-12-18T12:50:09.520368-06:00",
-  "Pittsburgh": "2026-12-18T12:49:55.951236-06:00",
+  "Portland": "2026-12-18T16:31:21.767300-06:00",
+  "Sacramento": "2026-12-18T16:31:25.221290-06:00",
+  "Pittsburgh": "2026-12-18T16:31:14.868070-06:00",
   "Austin": "2026-12-18T16:31:03.081887-06:00",
   "Las Vegas": "2026-12-18T12:50:34.826708-06:00",
   "Cincinnati": "2026-12-18T16:29:57.731114-06:00",
@@ -5263,13 +5298,13 @@
   "Louisville": "2026-12-18T16:29:38.676994-06:00",
   "Birmingham": "2026-12-18T16:30:09.774291-06:00",
   "Richmond": "2026-12-18T16:29:28.286338-06:00",
-  "Honolulu": "2026-12-18T12:50:13.340717-06:00",
+  "Honolulu": "2026-12-18T16:31:28.451286-06:00",
   "Tucson": "2026-12-18T08:00:35.215191-06:00",
-  "Buffalo": "2026-12-18T12:49:59.955560-06:00"
+  "Buffalo": "2026-12-18T16:31:18.316104-06:00"
  },
  "hot": [
   "Middle Atlantic",
-  "West North Central"
+  "Pacific"
  ],
  "cycle_seconds": 150,
  "pace": 3.0,
