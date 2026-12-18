@@ -158,13 +158,12 @@
    "miles": 4.1,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-16 01:34",
     "MK1E4LL/A": "2026-12-07 17:29"
    },
    "since": "2026-12-07 17:29"
@@ -1403,14 +1402,17 @@
    "metro": "Philadelphia",
    "tier": 1,
    "miles": 7.1,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:49"
+   },
+   "since": "2026-12-18 12:49"
   },
   "R206": {
    "name": "Cherry Hill",
@@ -1444,12 +1446,13 @@
    "miles": 13.1,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:49",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -1463,14 +1466,17 @@
    "metro": "Philadelphia",
    "tier": 1,
    "miles": 14.5,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:49"
+   },
+   "since": "2026-12-18 12:49"
   },
   "R065": {
    "name": "King of Prussia",
@@ -1481,14 +1487,17 @@
    "metro": "Philadelphia",
    "tier": 1,
    "miles": 14.7,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:49"
+   },
+   "since": "2026-12-18 12:49"
   },
   "R102": {
    "name": "Christiana Mall",
@@ -1519,12 +1528,13 @@
    "miles": 34.9,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:49",
     "MK1E4LL/A": "2026-12-04 16:56"
    },
    "since": "2026-12-04 16:56"
@@ -1540,12 +1550,13 @@
    "miles": 49.3,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:49",
     "MK1E4LL/A": "2026-12-04 01:01"
    },
    "since": "2026-12-04 01:01"
@@ -1583,12 +1594,13 @@
    "miles": 52.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:49",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -1604,12 +1616,13 @@
    "miles": 60.3,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:49",
     "MK1E4LL/A": "2026-12-04 09:51"
    },
    "since": "2026-12-04 09:51"
@@ -3079,13 +3092,12 @@
    "miles": 2.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-16 01:35",
     "MK1E4LL/A": "2026-12-03 03:40"
    },
    "since": "2026-12-03 03:40"
@@ -4742,12 +4754,13 @@
    "miles": 67.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:49",
     "MK1E4LL/A": "2026-12-08 14:50"
    },
    "since": "2026-12-08 14:50"
@@ -4774,8 +4787,8 @@
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-18T12:49:30.566634-06:00",
- "metros_ok": 33,
+ "last_sweep": "2026-12-18T12:50:03.930292-06:00",
+ "metros_ok": 41,
  "metros": [
   {
    "metro": "New York",
@@ -5096,13 +5109,13 @@
  },
  "skipped": [],
  "checked_at": {
-  "New York": "2026-12-18T08:02:54.700959-06:00",
+  "New York": "2026-12-18T12:49:47.958432-06:00",
   "Los Angeles": "2026-12-18T08:03:36.871191-06:00",
   "Chicago": "2026-12-18T12:48:47.422355-06:00",
   "Dallas": "2026-12-18T12:49:30.566523-06:00",
-  "Houston": "2026-12-18T08:02:29.557552-06:00",
+  "Houston": "2026-12-18T12:49:35.990137-06:00",
   "Washington": "2026-12-18T12:48:13.971345-06:00",
-  "Philadelphia": "2026-12-18T08:02:58.049755-06:00",
+  "Philadelphia": "2026-12-18T12:49:51.884476-06:00",
   "Atlanta": "2026-12-18T12:48:18.048185-06:00",
   "Miami": "2026-12-18T12:47:42.576309-06:00",
   "Phoenix": "2026-12-18T12:47:08.740908-06:00",
@@ -5118,11 +5131,11 @@
   "St. Louis": "2026-12-18T12:47:20.922309-06:00",
   "Orlando": "2026-12-18T12:47:56.252703-06:00",
   "Charlotte": "2026-12-18T12:48:00.277840-06:00",
-  "San Antonio": "2026-12-18T08:02:32.975367-06:00",
-  "Portland": "2026-12-18T08:03:25.192668-06:00",
+  "San Antonio": "2026-12-18T12:49:39.926803-06:00",
+  "Portland": "2026-12-18T12:50:03.930026-06:00",
   "Sacramento": "2026-12-18T08:03:28.561320-06:00",
-  "Pittsburgh": "2026-12-18T08:03:01.411149-06:00",
-  "Austin": "2026-12-18T08:02:36.334429-06:00",
+  "Pittsburgh": "2026-12-18T12:49:55.951213-06:00",
+  "Austin": "2026-12-18T12:49:43.919403-06:00",
   "Las Vegas": "2026-12-18T12:47:16.827938-06:00",
   "Cincinnati": "2026-12-18T12:48:55.337945-06:00",
   "Kansas City": "2026-12-18T12:47:24.886640-06:00",
@@ -5145,16 +5158,16 @@
   "Richmond": "2026-12-18T12:48:08.290155-06:00",
   "Honolulu": "2026-12-18T08:03:33.222725-06:00",
   "Tucson": "2026-12-18T08:04:33.266178-06:00",
-  "Buffalo": "2026-12-18T08:03:04.782623-06:00"
+  "Buffalo": "2026-12-18T12:49:59.955536-06:00"
  },
  "ok_at": {
-  "New York": "2026-12-18T08:02:54.700980-06:00",
+  "New York": "2026-12-18T12:49:47.958452-06:00",
   "Los Angeles": "2026-12-18T08:03:36.871213-06:00",
   "Chicago": "2026-12-18T12:48:47.422375-06:00",
   "Dallas": "2026-12-18T12:49:30.566545-06:00",
-  "Houston": "2026-12-18T08:02:29.557574-06:00",
+  "Houston": "2026-12-18T12:49:35.990160-06:00",
   "Washington": "2026-12-18T12:48:13.971367-06:00",
-  "Philadelphia": "2026-12-18T08:02:58.049778-06:00",
+  "Philadelphia": "2026-12-18T12:49:51.884499-06:00",
   "Atlanta": "2026-12-18T12:48:18.048204-06:00",
   "Miami": "2026-12-18T12:47:42.576332-06:00",
   "Phoenix": "2026-12-18T12:47:08.740929-06:00",
@@ -5170,11 +5183,11 @@
   "St. Louis": "2026-12-18T12:47:20.922329-06:00",
   "Orlando": "2026-12-18T12:47:56.252725-06:00",
   "Charlotte": "2026-12-18T12:48:00.277863-06:00",
-  "San Antonio": "2026-12-18T08:02:32.975389-06:00",
-  "Portland": "2026-12-18T08:03:25.192691-06:00",
+  "San Antonio": "2026-12-18T12:49:39.926826-06:00",
+  "Portland": "2026-12-18T12:50:03.930048-06:00",
   "Sacramento": "2026-12-18T08:03:28.561342-06:00",
-  "Pittsburgh": "2026-12-18T08:03:01.411171-06:00",
-  "Austin": "2026-12-18T08:02:36.334451-06:00",
+  "Pittsburgh": "2026-12-18T12:49:55.951236-06:00",
+  "Austin": "2026-12-18T12:49:43.919417-06:00",
   "Las Vegas": "2026-12-18T12:47:16.827951-06:00",
   "Cincinnati": "2026-12-18T12:48:55.337965-06:00",
   "Kansas City": "2026-12-18T12:47:24.886661-06:00",
@@ -5197,11 +5210,11 @@
   "Richmond": "2026-12-18T12:48:08.290177-06:00",
   "Honolulu": "2026-12-18T08:03:33.222746-06:00",
   "Tucson": "2026-12-18T08:00:35.215191-06:00",
-  "Buffalo": "2026-12-18T08:03:04.782644-06:00"
+  "Buffalo": "2026-12-18T12:49:59.955560-06:00"
  },
  "hot": [
-  "New England",
-  "West South Central"
+  "Middle Atlantic",
+  "New England"
  ],
  "cycle_seconds": 150,
  "pace": 3.5,
