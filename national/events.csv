@@ -8722,3 +8722,6 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-18 16:29,Crocker Park,R192,Westlake,OH,Cleveland,2,22.4,available,MK1F4LL/A
 2026-12-18 16:29,Shadyside,R096,Pittsburgh,PA,Pittsburgh,2,9.0,available,MK1F4LL/A
 2026-12-18 16:29,Twelve Oaks,R041,Novi,MI,Detroit,2,15.6,available,MK1F4LL/A
+2026-12-18 16:29,Oakbrook,R056,Oak Brook,IL,Chicago,1,17.4,available,MK1F4LL/A
+2026-12-18 16:29,Lincoln Park,R284,Chicago,IL,Chicago,1,1.7,available,MK1F4LL/A
+2026-12-18 16:29,Orland Square Mall,R237,Orland Park,IL,Chicago,1,22.4,available,MK1F4LL/A
