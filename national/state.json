@@ -1197,12 +1197,13 @@
    "miles": 4.2,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:47",
     "MK1E4LL/A": "2026-12-04 09:51"
    },
    "since": "2026-12-04 09:51"
@@ -1261,12 +1262,13 @@
    "miles": 10.9,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:47",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -1364,15 +1366,15 @@
    "miles": 26.1,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1F4LL/A": "available",
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1E4LL/A": "2026-12-10 19:37"
+    "MK1F4LL/A": "2026-12-18 12:47"
    },
-   "since": "2026-12-10 19:37"
+   "since": "2026-12-18 12:47"
   },
   "R162": {
    "name": "Walnut Street",
@@ -1717,14 +1719,17 @@
    "metro": "",
    "tier": 0,
    "miles": 133.9,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:48"
+   },
+   "since": "2026-12-18 12:48"
   },
   "R355": {
    "name": "Haywood Mall",
@@ -3986,12 +3991,13 @@
    "miles": 48.5,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "Middle Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:47",
     "MK1E4LL/A": "2026-12-03 03:41"
    },
    "since": "2026-12-03 03:41"
@@ -4237,12 +4243,13 @@
    "miles": 14.0,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-18 12:48",
     "MK1E4LL/A": "2026-12-03 03:39"
    },
    "since": "2026-12-03 03:39"
@@ -4277,17 +4284,14 @@
    "metro": "",
    "tier": 0,
    "miles": 172.2,
-   "status": "available",
+   "status": "unavailable",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {
-    "MK1E4LL/A": "2026-12-03 03:39"
-   },
-   "since": "2026-12-03 03:39"
+   "since_by_part": {}
   },
   "R070": {
    "name": "Arden Fair",
@@ -4754,8 +4758,8 @@
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-18T12:47:46.538374-06:00",
- "metros_ok": 10,
+ "last_sweep": "2026-12-18T12:48:08.290265-06:00",
+ "metros_ok": 15,
  "metros": [
   {
    "metro": "New York",
@@ -5094,10 +5098,10 @@
   "San Diego": "2026-12-18T08:04:46.865696-06:00",
   "Tampa": "2026-12-18T12:47:46.538124-06:00",
   "Denver": "2026-12-18T12:47:12.846866-06:00",
-  "Baltimore": "2026-12-18T08:01:12.846631-06:00",
+  "Baltimore": "2026-12-18T12:47:52.332717-06:00",
   "St. Louis": "2026-12-18T12:47:20.922309-06:00",
-  "Orlando": "2026-12-18T08:01:16.220166-06:00",
-  "Charlotte": "2026-12-18T08:01:21.408508-06:00",
+  "Orlando": "2026-12-18T12:47:56.252703-06:00",
+  "Charlotte": "2026-12-18T12:48:00.277840-06:00",
   "San Antonio": "2026-12-18T08:02:32.975367-06:00",
   "Portland": "2026-12-18T08:03:25.192668-06:00",
   "Sacramento": "2026-12-18T08:03:28.561320-06:00",
@@ -5110,7 +5114,7 @@
   "Indianapolis": "2026-12-18T08:03:21.770398-06:00",
   "Cleveland": "2026-12-18T08:02:39.677818-06:00",
   "Nashville": "2026-12-18T08:02:44.557273-06:00",
-  "Raleigh": "2026-12-18T08:01:24.990834-06:00",
+  "Raleigh": "2026-12-18T12:48:04.304651-06:00",
   "Oklahoma City": "2026-12-18T08:02:16.092241-06:00",
   "Tulsa": "2026-12-18T08:02:19.489881-06:00",
   "Omaha": "2026-12-18T12:47:30.527067-06:00",
@@ -5122,7 +5126,7 @@
   "Salt Lake City": "2026-12-18T08:04:06.834474-06:00",
   "Louisville": "2026-12-18T08:01:42.115378-06:00",
   "Birmingham": "2026-12-18T08:01:48.874464-06:00",
-  "Richmond": "2026-12-18T08:01:55.753766-06:00",
+  "Richmond": "2026-12-18T12:48:08.290155-06:00",
   "Honolulu": "2026-12-18T08:03:33.222725-06:00",
   "Tucson": "2026-12-18T08:04:33.266178-06:00",
   "Buffalo": "2026-12-18T08:03:04.782623-06:00"
@@ -5146,10 +5150,10 @@
   "San Diego": "2026-12-18T08:02:05.953699-06:00",
   "Tampa": "2026-12-18T12:47:46.538147-06:00",
   "Denver": "2026-12-18T12:47:12.846900-06:00",
-  "Baltimore": "2026-12-18T08:01:12.846652-06:00",
+  "Baltimore": "2026-12-18T12:47:52.332737-06:00",
   "St. Louis": "2026-12-18T12:47:20.922329-06:00",
-  "Orlando": "2026-12-18T08:01:16.220189-06:00",
-  "Charlotte": "2026-12-18T08:01:21.408531-06:00",
+  "Orlando": "2026-12-18T12:47:56.252725-06:00",
+  "Charlotte": "2026-12-18T12:48:00.277863-06:00",
   "San Antonio": "2026-12-18T08:02:32.975389-06:00",
   "Portland": "2026-12-18T08:03:25.192691-06:00",
   "Sacramento": "2026-12-18T08:03:28.561342-06:00",
@@ -5162,7 +5166,7 @@
   "Indianapolis": "2026-12-18T08:03:21.770421-06:00",
   "Cleveland": "2026-12-18T08:02:39.677841-06:00",
   "Nashville": "2026-12-18T08:02:44.557311-06:00",
-  "Raleigh": "2026-12-18T08:01:24.990857-06:00",
+  "Raleigh": "2026-12-18T12:48:04.304673-06:00",
   "Oklahoma City": "2026-12-18T08:02:16.092284-06:00",
   "Tulsa": "2026-12-18T08:02:19.489903-06:00",
   "Omaha": "2026-12-18T12:47:30.527088-06:00",
@@ -5174,14 +5178,14 @@
   "Salt Lake City": "2026-12-18T08:00:31.823607-06:00",
   "Louisville": "2026-12-18T08:01:42.115401-06:00",
   "Birmingham": "2026-12-18T08:01:48.874486-06:00",
-  "Richmond": "2026-12-18T08:01:55.753788-06:00",
+  "Richmond": "2026-12-18T12:48:08.290177-06:00",
   "Honolulu": "2026-12-18T08:03:33.222746-06:00",
   "Tucson": "2026-12-18T08:00:35.215191-06:00",
   "Buffalo": "2026-12-18T08:03:04.782644-06:00"
  },
  "hot": [
-  "Mountain",
-  "West North Central"
+  "South Atlantic",
+  "Mountain"
  ],
  "cycle_seconds": 150,
  "pace": 3.5,

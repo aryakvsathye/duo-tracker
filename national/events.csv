@@ -8672,3 +8672,11 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-18 12:47,Lincoln Road,R115,Miami Beach,FL,Miami,1,3.6,available,MK1F4LL/A
 2026-12-18 12:47,University Town Center,R615,Sarasota,FL,Tampa,2,40.9,available,MK1F4LL/A
 2026-12-18 12:47,St. Johns Town Center,R111,Jacksonville,FL,,0,124.5,available,MK1F4LL/A
+2026-12-18 12:47,Annapolis,R142,Annapolis,MD,Washington,1,26.1,available,MK1F4LL/A
+2026-12-18 12:47,Annapolis,R142,Annapolis,MD,Washington,1,26.1,unavailable,MK1E4LL/A
+2026-12-18 12:47,Clarendon,R036,Arlington,VA,Washington,1,4.2,available,MK1F4LL/A
+2026-12-18 12:47,Tysons Corner,R010,McLean,VA,Washington,1,10.9,available,MK1F4LL/A
+2026-12-18 12:47,Park City,R304,Lancaster,PA,Baltimore,2,48.5,available,MK1F4LL/A
+2026-12-18 12:48,Southpoint,R049,Durham,NC,Raleigh,2,14.0,available,MK1F4LL/A
+2026-12-18 12:48,Augusta,R364,Augusta,GA,,0,133.9,available,MK1F4LL/A
+2026-12-18 12:48,Charleston,R318,Charleston,SC,,0,172.2,unavailable,MK1E4LL/A
