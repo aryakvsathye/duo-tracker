@@ -10,7 +10,7 @@
   },
   "Village Pointe": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Jordan Creek": {
    "MK1F4LL/A": "available",
@@ -18,7 +18,7 @@
   },
   "Woodland Hills": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "West County": {
    "MK1F4LL/A": "available",
@@ -30,15 +30,15 @@
   },
   "Penn Square": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "The Promenade at Chenal": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Saddle Creek": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Hilldale": {
    "MK1F4LL/A": "available",
@@ -51,7 +51,7 @@
  },
  "checks": 9,
  "errors": 0,
- "events": 1,
+ "events": 6,
  "last_heartbeat": "2026-12-19",
  "nearby": {
   "Country Club Plaza": {
@@ -115,11 +115,11 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "quotes": {
     "MK1F4LL/A": "Today at Apple Village Pointe",
-    "MK1E4LL/A": "Today at Apple Village Pointe"
+    "MK1E4LL/A": "Currently unavailable at Apple Village Pointe"
    },
    "quote": "Today at Apple Village Pointe",
    "phone": "402-970 4477",
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-19T14:43:02.960479-06:00",
+ "last_check": "2026-12-19T17:29:43.566721-06:00",
  "history": [
   {
    "t": "2026-12-18T13:20:34-06:00",
@@ -1316,7 +1316,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "city": "Omaha",
    "state": "NE"
@@ -1336,7 +1336,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "city": "Tulsa",
    "state": "OK"
@@ -1366,7 +1366,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "city": "Oklahoma City",
    "state": "OK"
@@ -1376,7 +1376,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "city": "Little Rock",
    "state": "AR"
@@ -1386,7 +1386,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "city": "Germantown",
    "state": "TN"
@@ -1422,12 +1422,14 @@
   "MK1E4LL/A": "Star White"
  },
  "wave": {
-  "since": "2026-12-19T11:43:31.895310-06:00",
+  "since": "2026-12-19T17:29:43.566730-06:00",
   "stores": [
-   "Leawood",
-   "Hilldale"
+   "Woodland Hills",
+   "Penn Square",
+   "The Promenade at Chenal",
+   "Saddle Creek"
   ],
-  "until": "2026-12-19T12:13:00-06:00"
+  "until": "2026-12-19T17:59:00-06:00"
  },
  "wave_alerted_at": "2026-11-25T12:16:25.491283-06:00"
 }
