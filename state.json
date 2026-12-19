@@ -2,7 +2,7 @@
  "stock": {
   "Country Club Plaza": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Leawood": {
    "MK1F4LL/A": "available",
@@ -51,7 +51,7 @@
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 1,
  "last_heartbeat": "2026-12-19",
  "nearby": {
   "Country Club Plaza": {
@@ -59,11 +59,11 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "quotes": {
     "MK1F4LL/A": "Today at Apple Country Club Plaza",
-    "MK1E4LL/A": "Currently unavailable at Apple Country Club Plaza"
+    "MK1E4LL/A": "Today at Apple Country Club Plaza"
    },
    "quote": "Today at Apple Country Club Plaza",
    "phone": "816-448 9200",
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-19T11:52:12.338249-06:00",
+ "last_check": "2026-12-19T14:35:03.085832-06:00",
  "history": [
   {
    "t": "2026-12-18T13:17:34-06:00",
@@ -1266,7 +1266,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "city": "Kansas City",
    "state": "MO"
