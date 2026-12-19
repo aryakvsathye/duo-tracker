@@ -8793,3 +8793,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-18 19:38,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,available,MK1F4LL/A
 2026-12-18 19:38,Downtown Nashville,R133,Nashville,TN,Nashville,2,6.0,available,MK1F4LL/A
 2026-12-18 19:38,The Promenade at Chenal,R286,Little Rock,AR,Little Rock,3,3.3,available,MK1F4LL/A
+2026-12-18 19:38,Boylston Street,R149,Boston,MA,Boston,1,0.4,available,MK1F4LL/A
+2026-12-18 19:38,CambridgeSide,R021,Cambridge,MA,Boston,1,1.2,available,MK1F4LL/A
+2026-12-18 19:38,University Park Village,R316,Fort Worth,TX,Dallas,1,34.5,unavailable,MK1E4LL/A
+2026-12-18 19:38,Miami Worldcenter,R752,Miami,FL,Miami,1,1.1,available,MK1F4LL/A
+2026-12-18 19:38,The Galleria,R214,Fort Lauderdale,FL,Miami,1,26.0,available,MK1F4LL/A
