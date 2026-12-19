@@ -8820,3 +8820,6 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-19 01:01,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,available,MK1F4LL/A
 2026-12-19 01:01,Hillsdale,R231,San Mateo,CA,San Francisco,1,18.4,available,MK1F4LL/A
 2026-12-19 01:01,Mission Viejo,R069,Mission Viejo,CA,,0,62.2,unavailable,MK1E4LL/A
+2026-12-19 01:01,FlatIron Crossing,R182,Broomfield,CO,Denver,2,17.1,available,MK1F4LL/A
+2026-12-19 01:01,Fashion Show,R064,Las Vegas,NV,Las Vegas,2,0.6,available,MK1F4LL/A
+2026-12-19 01:01,Fashion Show,R064,Las Vegas,NV,Las Vegas,2,0.6,unavailable,MK1E4LL/A
