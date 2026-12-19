@@ -8799,3 +8799,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-18 19:38,Miami Worldcenter,R752,Miami,FL,Miami,1,1.1,available,MK1F4LL/A
 2026-12-18 19:38,The Galleria,R214,Fort Lauderdale,FL,Miami,1,26.0,available,MK1F4LL/A
 2026-12-18 19:39,Carnegie Library,R516,Washington,DC,Washington,1,0.5,available,MK1F4LL/A
+2026-12-18 19:39,Highland Village,R437,Houston,TX,Houston,1,1.4,available,MK1F4LL/A
+2026-12-18 19:39,First Colony Mall,R205,Sugar Land,TX,Houston,1,14.5,available,MK1E4LL/A
+2026-12-18 19:39,Bellevue Square,R003,Bellevue,WA,Seattle,2,2.5,unavailable,MK1E4LL/A
+2026-12-18 19:39,River Park Square,R420,Spokane,WA,,0,225.2,available,MK1F4LL/A
