@@ -8880,3 +8880,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-19 14:32,Charleston,R318,Charleston,SC,,0,172.2,available,MK1E4LL/A
 2026-12-19 14:32,Short Pump Town Center,R078,Richmond,VA,Richmond,3,1.1,available,MK1E4LL/A
 2026-12-19 14:32,Deer Park,R258,Deer Park,IL,Chicago,1,28.8,available,MK1E4LL/A
+2026-12-19 17:26,Village Pointe,R190,Omaha,NE,Omaha,3,0.3,unavailable,MK1E4LL/A
+2026-12-19 17:26,Vintage Faire,R322,Modesto,CA,,0,67.2,available,MK1E4LL/A
+2026-12-19 17:26,Bay Street,R057,Emeryville,CA,San Francisco,1,7.0,available,MK1E4LL/A
+2026-12-19 17:26,Corte Madera,R071,Corte Madera,CA,San Francisco,1,11.1,unavailable,MK1E4LL/A
+2026-12-19 17:26,Stonestown,R033,San Francisco,CA,San Francisco,1,5.8,available,MK1E4LL/A
