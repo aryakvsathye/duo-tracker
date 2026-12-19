@@ -1746,12 +1746,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-18 16:29"
+    "MK1F4LL/A": "2026-12-18 16:29",
+    "MK1E4LL/A": "2026-12-19 17:27"
    },
    "since": "2026-12-18 16:29"
   },
@@ -1767,12 +1768,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-16 01:35"
+    "MK1F4LL/A": "2026-12-16 01:35",
+    "MK1E4LL/A": "2026-12-19 17:27"
    },
    "since": "2026-12-16 01:35"
   },
@@ -1785,14 +1787,17 @@
    "metro": "Atlanta",
    "tier": 1,
    "miles": 26.3,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-19 17:27"
+   },
+   "since": "2026-12-19 17:27"
   },
   "R364": {
    "name": "Augusta",
@@ -3624,12 +3629,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-19 14:31"
+    "MK1F4LL/A": "2026-12-19 14:31",
+    "MK1E4LL/A": "2026-12-19 17:27"
    },
    "since": "2026-12-19 14:31"
   },
@@ -3642,14 +3648,17 @@
    "metro": "San Diego",
    "tier": 2,
    "miles": 7.9,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
     "MK1F4LL/A": "unavailable",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1E4LL/A": "2026-12-19 17:27"
+   },
+   "since": "2026-12-19 17:27"
   },
   "R294": {
    "name": "Carlsbad",
@@ -3684,12 +3693,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-16 01:35"
+    "MK1F4LL/A": "2026-12-16 01:35",
+    "MK1E4LL/A": "2026-12-19 17:27"
    },
    "since": "2026-12-16 01:35"
   },
@@ -3705,12 +3715,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-18 16:31"
+    "MK1F4LL/A": "2026-12-18 16:31",
+    "MK1E4LL/A": "2026-12-19 17:27"
    },
    "since": "2026-12-18 16:31"
   },
@@ -3726,12 +3737,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Los_Angeles",
    "region": "Pacific",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-19 14:31"
+    "MK1F4LL/A": "2026-12-19 14:31",
+    "MK1E4LL/A": "2026-12-19 17:27"
    },
    "since": "2026-12-19 14:31"
   },
@@ -3940,12 +3952,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "South Atlantic",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-18 16:32"
+    "MK1F4LL/A": "2026-12-18 16:32",
+    "MK1E4LL/A": "2026-12-19 17:27"
    },
    "since": "2026-12-18 16:32"
   },
@@ -4332,12 +4345,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "East South Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-17 12:39"
+    "MK1F4LL/A": "2026-12-17 12:39",
+    "MK1E4LL/A": "2026-12-19 17:27"
    },
    "since": "2026-12-17 12:39"
   },
@@ -4375,12 +4389,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "East South Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-18 19:38"
+    "MK1F4LL/A": "2026-12-18 19:38",
+    "MK1E4LL/A": "2026-12-19 17:27"
    },
    "since": "2026-12-18 19:38"
   },
@@ -5011,8 +5026,8 @@
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-19T17:26:58.700311-06:00",
- "metros_ok": 5,
+ "last_sweep": "2026-12-19T17:27:23.651496-06:00",
+ "metros_ok": 11,
  "metros": [
   {
    "metro": "New York",
@@ -5351,17 +5366,17 @@
   "Boston": "2026-12-19T14:32:03.355946-06:00",
   "San Francisco": "2026-12-19T17:26:58.700197-06:00",
   "Detroit": "2026-12-19T14:32:57.135472-06:00",
-  "Seattle": "2026-12-19T14:31:07.724910-06:00",
+  "Seattle": "2026-12-19T17:27:04.226222-06:00",
   "Minneapolis": "2026-12-19T14:32:43.729253-06:00",
-  "San Diego": "2026-12-19T14:31:12.605790-06:00",
+  "San Diego": "2026-12-19T17:27:08.096294-06:00",
   "Tampa": "2026-12-19T14:34:18.524432-06:00",
   "Denver": "2026-12-19T14:31:19.566058-06:00",
-  "Baltimore": "2026-12-19T14:32:14.059292-06:00",
+  "Baltimore": "2026-12-19T17:27:19.771704-06:00",
   "St. Louis": "2026-12-19T14:33:51.677345-06:00",
-  "Orlando": "2026-12-19T14:32:17.585029-06:00",
+  "Orlando": "2026-12-19T17:27:23.651273-06:00",
   "Charlotte": "2026-12-19T14:32:21.084965-06:00",
   "San Antonio": "2026-12-19T14:33:17.213411-06:00",
-  "Portland": "2026-12-19T14:31:38.629112-06:00",
+  "Portland": "2026-12-19T17:27:11.985117-06:00",
   "Sacramento": "2026-12-19T17:26:46.681414-06:00",
   "Pittsburgh": "2026-12-19T14:31:52.727976-06:00",
   "Austin": "2026-12-19T14:33:20.685463-06:00",
@@ -5383,7 +5398,7 @@
   "Albuquerque": "2026-12-19T14:31:26.572498-06:00",
   "Salt Lake City": "2026-12-19T14:31:30.028311-06:00",
   "Louisville": "2026-12-19T14:32:57.666321-06:00",
-  "Birmingham": "2026-12-19T14:30:53.811991-06:00",
+  "Birmingham": "2026-12-19T17:27:15.818561-06:00",
   "Richmond": "2026-12-19T14:32:28.207441-06:00",
   "Honolulu": "2026-12-19T17:26:50.590985-06:00",
   "Tucson": "2026-12-19T14:31:35.090456-06:00",
@@ -5403,17 +5418,17 @@
   "Boston": "2026-12-19T14:32:03.355964-06:00",
   "San Francisco": "2026-12-19T17:26:58.700217-06:00",
   "Detroit": "2026-12-19T11:36:30.962181-06:00",
-  "Seattle": "2026-12-19T14:31:07.724928-06:00",
+  "Seattle": "2026-12-19T17:27:04.226240-06:00",
   "Minneapolis": "2026-12-19T14:32:43.729271-06:00",
-  "San Diego": "2026-12-19T14:31:12.605807-06:00",
+  "San Diego": "2026-12-19T17:27:08.096312-06:00",
   "Tampa": "2026-12-19T14:32:06.895348-06:00",
   "Denver": "2026-12-19T14:31:19.566076-06:00",
-  "Baltimore": "2026-12-19T14:32:14.059309-06:00",
+  "Baltimore": "2026-12-19T17:27:19.771722-06:00",
   "St. Louis": "2026-12-19T14:30:32.462603-06:00",
-  "Orlando": "2026-12-19T14:32:17.585049-06:00",
+  "Orlando": "2026-12-19T17:27:23.651290-06:00",
   "Charlotte": "2026-12-19T14:32:21.084983-06:00",
   "San Antonio": "2026-12-19T14:33:17.213429-06:00",
-  "Portland": "2026-12-19T14:31:38.629131-06:00",
+  "Portland": "2026-12-19T17:27:11.985135-06:00",
   "Sacramento": "2026-12-19T17:26:46.681430-06:00",
   "Pittsburgh": "2026-12-19T14:31:52.727993-06:00",
   "Austin": "2026-12-19T14:33:20.685484-06:00",
@@ -5435,14 +5450,15 @@
   "Albuquerque": "2026-12-19T14:31:26.572516-06:00",
   "Salt Lake City": "2026-12-19T14:31:30.028328-06:00",
   "Louisville": "2026-12-19T14:32:57.666344-06:00",
-  "Birmingham": "2026-12-19T14:30:53.812009-06:00",
+  "Birmingham": "2026-12-19T17:27:15.818579-06:00",
   "Richmond": "2026-12-19T14:32:28.207459-06:00",
   "Honolulu": "2026-12-19T17:26:50.591003-06:00",
   "Tucson": "2026-12-19T14:31:35.090475-06:00",
   "Buffalo": "2026-12-19T14:31:56.362031-06:00"
  },
  "hot": [
-  "Pacific"
+  "Pacific",
+  "South Atlantic"
  ],
  "cycle_seconds": 150,
  "pace": 3.5,

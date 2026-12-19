@@ -8885,3 +8885,14 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-19 17:26,Bay Street,R057,Emeryville,CA,San Francisco,1,7.0,available,MK1E4LL/A
 2026-12-19 17:26,Corte Madera,R071,Corte Madera,CA,San Francisco,1,11.1,unavailable,MK1E4LL/A
 2026-12-19 17:26,Stonestown,R033,San Francisco,CA,San Francisco,1,5.8,available,MK1E4LL/A
+2026-12-19 17:27,Fashion Valley,R040,San Diego,CA,San Diego,2,1.3,available,MK1E4LL/A
+2026-12-19 17:27,UTC,R082,San Diego,CA,San Diego,2,7.9,available,MK1E4LL/A
+2026-12-19 17:27,Promenade Temecula,R345,Temecula,CA,,0,51.9,available,MK1E4LL/A
+2026-12-19 17:27,Mission Viejo,R069,Mission Viejo,CA,,0,62.2,available,MK1E4LL/A
+2026-12-19 17:27,Irvine Spectrum Center,R146,Irvine,CA,,0,69.7,available,MK1E4LL/A
+2026-12-19 17:27,Cumberland Mall,R591,Atlanta,GA,Atlanta,1,6.5,available,MK1E4LL/A
+2026-12-19 17:27,Avalon,R080,Alpharetta,GA,Atlanta,1,16.1,available,MK1E4LL/A
+2026-12-19 17:27,Mall of Georgia,R259,Buford,GA,Atlanta,1,26.3,available,MK1E4LL/A
+2026-12-19 17:27,Downtown Nashville,R133,Nashville,TN,Nashville,2,6.0,available,MK1E4LL/A
+2026-12-19 17:27,Saddle Creek,R020,Germantown,TN,Memphis,3,0.6,available,MK1E4LL/A
+2026-12-19 17:27,Altamonte,R291,Altamonte Springs,FL,Orlando,2,16.0,available,MK1E4LL/A
