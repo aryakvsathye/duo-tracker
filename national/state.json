@@ -772,12 +772,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "East North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-18 12:47"
+    "MK1F4LL/A": "2026-12-18 12:47",
+    "MK1E4LL/A": "2026-12-19 11:35"
    },
    "since": "2026-12-18 12:47"
   },
@@ -3001,14 +3002,17 @@
    "metro": "Detroit",
    "tier": 2,
    "miles": 16.7,
-   "status": "unavailable",
+   "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "unavailable"
    },
    "tz": "America/New_York",
    "region": "East North Central",
-   "since_by_part": {}
+   "since_by_part": {
+    "MK1F4LL/A": "2026-12-19 11:36"
+   },
+   "since": "2026-12-19 11:36"
   },
   "R230": {
    "name": "Briarwood",
@@ -3107,12 +3111,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "East North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-18 12:48"
+    "MK1F4LL/A": "2026-12-18 12:48",
+    "MK1E4LL/A": "2026-12-19 11:36"
    },
    "since": "2026-12-18 12:48"
   },
@@ -3150,12 +3155,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/New_York",
    "region": "East North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-18 12:48"
+    "MK1F4LL/A": "2026-12-18 12:48",
+    "MK1E4LL/A": "2026-12-19 11:36"
    },
    "since": "2026-12-18 12:48"
   },
@@ -3474,12 +3480,13 @@
    "miles": 5.2,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "unavailable",
+    "MK1F4LL/A": "available",
     "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
    "since_by_part": {
+    "MK1F4LL/A": "2026-12-19 11:35",
     "MK1E4LL/A": "2026-12-03 03:41"
    },
    "since": "2026-12-03 03:41"
@@ -4236,12 +4243,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "tz": "America/Chicago",
    "region": "West North Central",
    "since_by_part": {
-    "MK1F4LL/A": "2026-12-18 12:47"
+    "MK1F4LL/A": "2026-12-18 12:47",
+    "MK1E4LL/A": "2026-12-19 11:35"
    },
    "since": "2026-12-18 12:47"
   },
@@ -4947,8 +4955,8 @@
    "since": "2026-12-05 15:19"
   }
  },
- "last_sweep": "2026-12-19T07:10:38.818992-06:00",
- "metros_ok": 50,
+ "last_sweep": "2026-12-19T11:36:08.483163-06:00",
+ "metros_ok": 6,
  "metros": [
   {
    "metro": "New York",
@@ -5281,13 +5289,13 @@
   "San Francisco": "2026-12-19T07:08:39.728226-06:00",
   "Detroit": "2026-12-19T07:09:29.955254-06:00",
   "Seattle": "2026-12-19T07:08:43.140421-06:00",
-  "Minneapolis": "2026-12-19T07:07:43.052355-06:00",
+  "Minneapolis": "2026-12-19T11:35:54.820004-06:00",
   "San Diego": "2026-12-19T07:08:46.703197-06:00",
-  "Tampa": "2026-12-19T07:07:39.643896-06:00",
+  "Tampa": "2026-12-19T11:35:58.215136-06:00",
   "Denver": "2026-12-19T07:09:07.200198-06:00",
-  "Baltimore": "2026-12-19T07:07:46.495374-06:00",
+  "Baltimore": "2026-12-19T11:36:01.585907-06:00",
   "St. Louis": "2026-12-19T07:10:17.138985-06:00",
-  "Orlando": "2026-12-19T07:07:50.049019-06:00",
+  "Orlando": "2026-12-19T11:36:08.483035-06:00",
   "Charlotte": "2026-12-19T07:07:53.527522-06:00",
   "San Antonio": "2026-12-19T07:08:15.781088-06:00",
   "Portland": "2026-12-19T07:10:13.715687-06:00",
@@ -5299,11 +5307,11 @@
   "Kansas City": "2026-12-19T07:10:20.490956-06:00",
   "Columbus": "2026-12-19T07:09:36.965588-06:00",
   "Indianapolis": "2026-12-19T07:09:59.124233-06:00",
-  "Cleveland": "2026-12-19T07:09:17.714928-06:00",
+  "Cleveland": "2026-12-19T11:36:04.946394-06:00",
   "Nashville": "2026-12-19T07:10:06.872029-06:00",
   "Raleigh": "2026-12-19T07:08:00.729093-06:00",
   "Oklahoma City": "2026-12-19T07:10:38.818880-06:00",
-  "Tulsa": "2026-12-19T07:07:36.210009-06:00",
+  "Tulsa": "2026-12-19T11:35:51.361696-06:00",
   "Omaha": "2026-12-19T07:10:30.676054-06:00",
   "Des Moines": "2026-12-19T07:10:52.172468-06:00",
   "Little Rock": "2026-12-19T07:07:56.982505-06:00",
@@ -5333,13 +5341,13 @@
   "San Francisco": "2026-12-19T07:08:39.728244-06:00",
   "Detroit": "2026-12-19T07:09:29.955271-06:00",
   "Seattle": "2026-12-19T07:08:43.140438-06:00",
-  "Minneapolis": "2026-12-19T07:07:43.052373-06:00",
+  "Minneapolis": "2026-12-19T11:35:54.820026-06:00",
   "San Diego": "2026-12-19T07:08:46.703214-06:00",
-  "Tampa": "2026-12-19T07:07:39.643912-06:00",
+  "Tampa": "2026-12-19T11:35:58.215155-06:00",
   "Denver": "2026-12-19T07:09:07.200216-06:00",
-  "Baltimore": "2026-12-19T07:07:46.495392-06:00",
+  "Baltimore": "2026-12-19T11:36:01.585929-06:00",
   "St. Louis": "2026-12-19T07:10:17.139004-06:00",
-  "Orlando": "2026-12-19T07:07:50.049037-06:00",
+  "Orlando": "2026-12-19T11:36:08.483057-06:00",
   "Charlotte": "2026-12-19T07:07:53.527540-06:00",
   "San Antonio": "2026-12-19T07:08:15.781106-06:00",
   "Portland": "2026-12-19T07:10:13.715704-06:00",
@@ -5351,11 +5359,11 @@
   "Kansas City": "2026-12-19T07:10:20.490970-06:00",
   "Columbus": "2026-12-19T07:09:36.965607-06:00",
   "Indianapolis": "2026-12-19T07:09:59.124250-06:00",
-  "Cleveland": "2026-12-19T07:09:17.714946-06:00",
+  "Cleveland": "2026-12-19T11:36:04.946415-06:00",
   "Nashville": "2026-12-19T07:10:06.872047-06:00",
   "Raleigh": "2026-12-19T07:08:00.729112-06:00",
   "Oklahoma City": "2026-12-19T07:10:38.818897-06:00",
-  "Tulsa": "2026-12-19T07:07:36.210026-06:00",
+  "Tulsa": "2026-12-19T11:35:51.361715-06:00",
   "Omaha": "2026-12-19T07:10:30.676079-06:00",
   "Des Moines": "2026-12-19T07:07:29.222447-06:00",
   "Little Rock": "2026-12-19T07:07:56.982523-06:00",
@@ -5371,7 +5379,8 @@
   "Buffalo": "2026-12-19T07:09:55.680707-06:00"
  },
  "hot": [
-  "Mountain"
+  "East North Central",
+  "West North Central"
  ],
  "cycle_seconds": 150,
  "pace": 3.0,
