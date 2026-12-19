@@ -8846,3 +8846,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-19 11:38,Sagemore,R088,Marlton,NJ,Philadelphia,1,14.5,available,MK1E4LL/A
 2026-12-19 11:38,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,available,MK1F4LL/A
 2026-12-19 11:38,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,available,MK1E4LL/A
+2026-12-19 14:30,Knox Street,R042,Dallas,TX,Dallas,1,3.0,available,MK1E4LL/A
+2026-12-19 14:30,North Star,R290,San Antonio,TX,San Antonio,2,1.2,available,MK1E4LL/A
+2026-12-19 14:30,Country Club Plaza,R097,Kansas City,MO,Kansas City,2,10.1,available,MK1E4LL/A
+2026-12-19 14:30,Crocker Park,R192,Westlake,OH,Cleveland,2,22.4,available,MK1E4LL/A
