@@ -8944,3 +8944,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-20 12:50,Perimeter,R184,Atlanta,GA,Atlanta,1,5.3,available,MK1E4LL/A
 2026-12-20 12:50,CoolSprings Galleria,R513,Franklin,TN,Nashville,2,8.9,available,MK1E4LL/A
 2026-12-20 12:51,Cielo Vista Mall,R492,El Paso,TX,,0,230.6,available,MK1E4LL/A
+2026-12-20 16:01,Topanga,R189,Canoga Park,CA,Los Angeles,1,14.1,available,MK1E4LL/A
+2026-12-20 16:02,Boise Towne Square,R303,Boise,ID,,0,299.0,unavailable,MK1E4LL/A
