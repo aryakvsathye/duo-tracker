@@ -8978,3 +8978,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-21 17:31,Southlake Town Square,R151,Southlake,TX,Dallas,1,20.4,available,MK1F4LL/A
 2026-12-21 17:31,University Park Village,R316,Fort Worth,TX,Dallas,1,34.5,available,MK1E4LL/A
 2026-12-21 17:31,La Cantera,R131,San Antonio,TX,San Antonio,2,8.4,available,MK1F4LL/A
+2026-12-21 17:32,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,available,MK1F4LL/A
+2026-12-21 17:32,Green Hills,R123,Nashville,TN,Nashville,2,1.8,available,MK1E4LL/A
+2026-12-21 17:32,Birkdale Village,R796,Huntersville,NC,Charlotte,2,19.5,available,MK1F4LL/A
+2026-12-21 17:32,Augusta,R364,Augusta,GA,,0,133.9,unavailable,MK1F4LL/A
+2026-12-21 17:32,Augusta,R364,Augusta,GA,,0,133.9,available,MK1E4LL/A
