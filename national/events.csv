@@ -8961,3 +8961,15 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-21 11:01,The Greene,R518,Beavercreek,OH,Cincinnati,2,36.9,available,MK1E4LL/A
 2026-12-21 11:01,Twelve Oaks,R041,Novi,MI,Detroit,2,15.6,available,MK1F4LL/A
 2026-12-21 11:01,Chestnut Hill,R076,Chestnut Hill,MA,Boston,1,5.5,available,MK1F4LL/A
+2026-12-21 17:31,Eastview,R140,Victor,NY,,0,67.5,available,MK1E4LL/A
+2026-12-21 17:31,Fifth Avenue,R095,New York,NY,New York,1,0.7,available,MK1F4LL/A
+2026-12-21 17:31,Grand Central,R415,New York,NY,New York,1,1.1,available,MK1F4LL/A
+2026-12-21 17:31,World Trade Center,R654,New York,NY,New York,1,4.1,available,MK1F4LL/A
+2026-12-21 17:31,Queens Center,R612,Elmhurst,NY,New York,1,6.5,available,MK1F4LL/A
+2026-12-21 17:31,Chandler Fashion Center,R026,Chandler,AZ,Phoenix,1,16.1,available,MK1F4LL/A
+2026-12-21 17:31,Park Meadows,R228,Lone Tree,CO,Denver,2,12.2,unavailable,MK1F4LL/A
+2026-12-21 17:31,The Promenade Shops at Briargate,R338,Colorado Springs,CO,,0,53.6,unavailable,MK1F4LL/A
+2026-12-21 17:31,Village Pointe,R190,Omaha,NE,Omaha,3,0.3,available,MK1E4LL/A
+2026-12-21 17:31,Promenade Temecula,R345,Temecula,CA,,0,51.9,available,MK1F4LL/A
+2026-12-21 17:31,Promenade Temecula,R345,Temecula,CA,,0,51.9,available,MK1E4LL/A
+2026-12-21 17:31,Brea Mall,R156,Brea,CA,,0,89.9,available,MK1F4LL/A
