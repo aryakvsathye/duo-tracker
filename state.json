@@ -10,7 +10,7 @@
   },
   "Village Pointe": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Jordan Creek": {
    "MK1F4LL/A": "available",
@@ -51,7 +51,7 @@
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 1,
  "last_heartbeat": "2026-12-21",
  "nearby": {
   "Country Club Plaza": {
@@ -62,10 +62,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Country Club Plaza",
-    "MK1E4LL/A": "Today at Apple Country Club Plaza"
+    "MK1F4LL/A": "Tomorrow at Apple Country Club Plaza",
+    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
    },
-   "quote": "Today at Apple Country Club Plaza",
+   "quote": "Tomorrow at Apple Country Club Plaza",
    "phone": "816-448 9200",
    "lat": 39.0413,
    "lon": -94.590172,
@@ -115,11 +115,11 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "quotes": {
     "MK1F4LL/A": "Today at Apple Village Pointe",
-    "MK1E4LL/A": "Currently unavailable at Apple Village Pointe"
+    "MK1E4LL/A": "Today at Apple Village Pointe"
    },
    "quote": "Today at Apple Village Pointe",
    "phone": "402-970 4477",
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-21T11:10:45.084889-06:00",
+ "last_check": "2026-12-21T17:31:11.654043-06:00",
  "history": [
   {
    "t": "2026-12-19T14:35:02-06:00",
@@ -1370,7 +1370,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "city": "Omaha",
    "state": "NE"
