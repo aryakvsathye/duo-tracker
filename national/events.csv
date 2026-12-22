@@ -8999,3 +8999,6 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-21 22:09,Aventura,R087,Aventura,FL,Miami,1,13.6,available,MK1F4LL/A
 2026-12-21 22:09,Waterside Shops,R169,Naples,FL,,0,104.7,available,MK1E4LL/A
 2026-12-21 22:10,Millenia,R053,Orlando,FL,Orlando,2,3.5,available,MK1F4LL/A
+2026-12-21 22:10,Ala Moana,R073,Honolulu,HI,Honolulu,3,0.4,available,MK1E4LL/A
+2026-12-21 22:10,Stanford Shopping Center,R099,Palo Alto,CA,San Francisco,1,27.4,available,MK1E4LL/A
+2026-12-21 22:10,Los Cerritos,R300,Cerritos,CA,,0,93.1,unavailable,MK1F4LL/A
