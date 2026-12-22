@@ -6,7 +6,7 @@
   },
   "Leawood": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Village Pointe": {
    "MK1F4LL/A": "available",
@@ -51,7 +51,7 @@
  },
  "checks": 9,
  "errors": 0,
- "events": 1,
+ "events": 2,
  "last_heartbeat": "2026-12-21",
  "nearby": {
   "Country Club Plaza": {
@@ -62,10 +62,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Tomorrow at Apple Country Club Plaza",
-    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
+    "MK1F4LL/A": "Today at Apple Country Club Plaza",
+    "MK1E4LL/A": "Today at Apple Country Club Plaza"
    },
-   "quote": "Tomorrow at Apple Country Club Plaza",
+   "quote": "Today at Apple Country Club Plaza",
    "phone": "816-448 9200",
    "lat": 39.0413,
    "lon": -94.590172,
@@ -87,11 +87,11 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "quotes": {
     "MK1F4LL/A": "Today at Apple Leawood",
-    "MK1E4LL/A": "Currently unavailable at Apple Leawood"
+    "MK1E4LL/A": "Today at Apple Leawood"
    },
    "quote": "Today at Apple Leawood",
    "phone": "913-234 9800",
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-21T17:39:11.349743-06:00",
+ "last_check": "2026-12-22T05:31:48.194827-06:00",
  "history": [
   {
    "t": "2026-12-19T17:29:42-06:00",
@@ -1360,7 +1360,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "city": "Leawood",
    "state": "KS"
