@@ -9002,3 +9002,6 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-21 22:10,Ala Moana,R073,Honolulu,HI,Honolulu,3,0.4,available,MK1E4LL/A
 2026-12-21 22:10,Stanford Shopping Center,R099,Palo Alto,CA,San Francisco,1,27.4,available,MK1E4LL/A
 2026-12-21 22:10,Los Cerritos,R300,Cerritos,CA,,0,93.1,unavailable,MK1F4LL/A
+2026-12-21 22:11,King of Prussia,R065,King of Prussia,PA,Philadelphia,1,14.7,available,MK1E4LL/A
+2026-12-21 22:11,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,unavailable,MK1F4LL/A
+2026-12-21 22:11,Bridgewater,R104,Bridgewater,NJ,,0,52.5,available,MK1E4LL/A
