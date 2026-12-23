@@ -29,7 +29,7 @@
    "MK1E4LL/A": "available"
   },
   "Penn Square": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "The Promenade at Chenal": {
@@ -51,7 +51,7 @@
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 1,
  "last_heartbeat": "2026-12-23",
  "nearby": {
   "Country Club Plaza": {
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-23T11:44:07.595074-06:00",
+ "last_check": "2026-12-23T16:11:19.428187-06:00",
  "history": [
   {
    "t": "2026-12-20T08:45:41-06:00",
@@ -1419,7 +1419,7 @@
    "miles": 285.34,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Oklahoma City",
