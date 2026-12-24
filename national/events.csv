@@ -9053,3 +9053,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-24 15:37,Avalon,R080,Alpharetta,GA,Atlanta,1,16.1,available,MK1F4LL/A
 2026-12-24 15:37,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,unavailable,MK1F4LL/A
 2026-12-24 15:37,Lenox Square,R006,Atlanta,GA,Atlanta,1,0.1,unavailable,MK1E4LL/A
+2026-12-24 15:38,Chandler Fashion Center,R026,Chandler,AZ,Phoenix,1,16.1,unavailable,MK1E4LL/A
+2026-12-24 15:38,SanTan Village,R267,Gilbert,AZ,Phoenix,1,21.6,unavailable,MK1E4LL/A
+2026-12-24 15:38,Park Meadows,R228,Lone Tree,CO,Denver,2,12.2,available,MK1F4LL/A
+2026-12-24 15:38,Park Meadows,R228,Lone Tree,CO,Denver,2,12.2,unavailable,MK1E4LL/A
+2026-12-24 15:38,The Promenade Shops at Briargate,R338,Colorado Springs,CO,,0,53.6,available,MK1F4LL/A
