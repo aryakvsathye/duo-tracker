@@ -9058,3 +9058,6 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-24 15:38,Park Meadows,R228,Lone Tree,CO,Denver,2,12.2,available,MK1F4LL/A
 2026-12-24 15:38,Park Meadows,R228,Lone Tree,CO,Denver,2,12.2,unavailable,MK1E4LL/A
 2026-12-24 15:38,The Promenade Shops at Briargate,R338,Colorado Springs,CO,,0,53.6,available,MK1F4LL/A
+2026-12-24 15:39,Promenade Temecula,R345,Temecula,CA,,0,51.9,available,MK1F4LL/A
+2026-12-24 15:39,Stoneridge Mall,R101,Pleasanton,CA,San Francisco,1,27.0,unavailable,MK1E4LL/A
+2026-12-24 15:39,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,available,MK1E4LL/A
