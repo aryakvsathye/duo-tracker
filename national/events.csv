@@ -9063,3 +9063,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-24 15:39,Kahala,R210,Honolulu,HI,Honolulu,3,4.0,available,MK1E4LL/A
 2026-12-24 15:39,Topanga,R189,Canoga Park,CA,Los Angeles,1,14.1,unavailable,MK1E4LL/A
 2026-12-24 15:39,Palo Alto,R002,Palo Alto,CA,San Francisco,1,27.4,unavailable,MK1E4LL/A
+2026-12-24 15:39,Annapolis,R142,Annapolis,MD,Washington,1,26.1,unavailable,MK1E4LL/A
+2026-12-24 15:39,Augusta,R364,Augusta,GA,,0,133.9,available,MK1F4LL/A
+2026-12-24 15:39,Wellington Green,R024,Wellington,FL,,0,60.9,unavailable,MK1E4LL/A
+2026-12-24 15:39,Waterside Shops,R169,Naples,FL,,0,104.7,available,MK1F4LL/A
