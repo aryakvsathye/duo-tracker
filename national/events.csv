@@ -9101,3 +9101,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-26 16:35,NorthPark Center,R144,Dallas,TX,Dallas,1,1.0,unavailable,MK1E4LL/A
 2026-12-26 16:35,West County,R062,Saint Louis,MO,St. Louis,2,6.8,unavailable,MK1E4LL/A
 2026-12-26 16:35,Oakbrook,R056,Oak Brook,IL,Chicago,1,17.4,unavailable,MK1E4LL/A
+2026-12-26 16:36,Otay Ranch,R213,Chula Vista,CA,San Diego,2,14.6,unavailable,MK1E4LL/A
+2026-12-26 16:36,Dadeland,R312,Miami,FL,Miami,1,9.3,available,MK1F4LL/A
+2026-12-26 16:36,Waterside Shops,R169,Naples,FL,,0,104.7,unavailable,MK1F4LL/A
+2026-12-26 16:36,St. Johns Town Center,R111,Jacksonville,FL,,0,124.5,unavailable,MK1F4LL/A
