@@ -9105,3 +9105,6 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-26 16:36,Dadeland,R312,Miami,FL,Miami,1,9.3,available,MK1F4LL/A
 2026-12-26 16:36,Waterside Shops,R169,Naples,FL,,0,104.7,unavailable,MK1F4LL/A
 2026-12-26 16:36,St. Johns Town Center,R111,Jacksonville,FL,,0,124.5,unavailable,MK1F4LL/A
+2026-12-26 16:37,Cherry Hill,R206,Cherry Hill,NJ,Philadelphia,1,8.0,unavailable,MK1E4LL/A
+2026-12-26 16:37,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,unavailable,MK1E4LL/A
+2026-12-26 16:37,Lehigh Valley,R281,Whitehall,PA,Philadelphia,1,49.3,unavailable,MK1E4LL/A
