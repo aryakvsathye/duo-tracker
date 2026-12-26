@@ -49,7 +49,7 @@
    "MK1E4LL/A": "available"
   }
  },
- "checks": 9,
+ "checks": 18,
  "errors": 0,
  "events": 2,
  "last_heartbeat": "2026-12-26",
@@ -62,10 +62,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Country Club Plaza",
-    "MK1E4LL/A": "Today at Apple Country Club Plaza"
+    "MK1F4LL/A": "Tomorrow at Apple Country Club Plaza",
+    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
    },
-   "quote": "Today at Apple Country Club Plaza",
+   "quote": "Tomorrow at Apple Country Club Plaza",
    "phone": "816-448 9200",
    "lat": 39.0413,
    "lon": -94.590172,
@@ -171,125 +171,8 @@
    ]
   }
  },
- "last_check": "2026-12-26T16:41:54.093213-06:00",
+ "last_check": "2026-12-26T16:49:53.945782-06:00",
  "history": [
-  {
-   "t": "2026-12-23T16:12:18-06:00",
-   "ok": true,
-   "ms": 570,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-12-23T16:13:18-06:00",
-   "ok": true,
-   "ms": 510,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-12-23T16:14:18-06:00",
-   "ok": true,
-   "ms": 759,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-12-23T16:15:18-06:00",
-   "ok": true,
-   "ms": 447,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-12-23T16:16:18-06:00",
-   "ok": true,
-   "ms": 420,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-12-23T16:17:18-06:00",
-   "ok": true,
-   "ms": 490,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-12-23T16:18:18-06:00",
-   "ok": true,
-   "ms": 360,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-12-23T16:19:18-06:00",
-   "ok": true,
-   "ms": 747,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": false
-  },
-  {
-   "t": "2026-12-23T20:41:40-06:00",
-   "ok": true,
-   "ms": 510,
-   "code": 200,
-   "green": [
-    "Country Club Plaza",
-    "Jordan Creek",
-    "Leawood",
-    "Village Pointe"
-   ],
-   "burst": false
-  },
   {
    "t": "2026-12-23T20:42:40-06:00",
    "ok": true,
@@ -1334,6 +1217,123 @@
    "t": "2026-12-26T13:06:01-06:00",
    "ok": true,
    "ms": 380,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-26T16:41:53-06:00",
+   "ok": true,
+   "ms": 407,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-26T16:42:53-06:00",
+   "ok": true,
+   "ms": 426,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-26T16:43:53-06:00",
+   "ok": true,
+   "ms": 1240,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-26T16:44:53-06:00",
+   "ok": true,
+   "ms": 321,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-26T16:45:53-06:00",
+   "ok": true,
+   "ms": 525,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-26T16:46:53-06:00",
+   "ok": true,
+   "ms": 499,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-26T16:47:53-06:00",
+   "ok": true,
+   "ms": 445,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-26T16:48:53-06:00",
+   "ok": true,
+   "ms": 433,
+   "code": 200,
+   "green": [
+    "Country Club Plaza",
+    "Jordan Creek",
+    "Leawood",
+    "Village Pointe"
+   ],
+   "burst": false
+  },
+  {
+   "t": "2026-12-26T16:49:53-06:00",
+   "ok": true,
+   "ms": 278,
    "code": 200,
    "green": [
     "Country Club Plaza",
