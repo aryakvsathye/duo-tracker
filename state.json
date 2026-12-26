@@ -22,7 +22,7 @@
   },
   "West County": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Saint Louis Galleria": {
    "MK1F4LL/A": "available",
@@ -30,7 +30,7 @@
   },
   "Penn Square": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "The Promenade at Chenal": {
    "MK1F4LL/A": "available",
@@ -51,7 +51,7 @@
  },
  "checks": 9,
  "errors": 0,
- "events": 0,
+ "events": 2,
  "last_heartbeat": "2026-12-26",
  "nearby": {
   "Country Club Plaza": {
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-26T13:06:01.666448-06:00",
+ "last_check": "2026-12-26T16:41:54.093213-06:00",
  "history": [
   {
    "t": "2026-12-23T16:12:18-06:00",
@@ -1400,7 +1400,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "city": "Saint Louis",
    "state": "MO"
@@ -1420,7 +1420,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "city": "Oklahoma City",
    "state": "OK"
