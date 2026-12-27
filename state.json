@@ -38,7 +38,7 @@
   },
   "Saddle Creek": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "available"
+   "MK1E4LL/A": "unavailable"
   },
   "Hilldale": {
    "MK1F4LL/A": "available",
@@ -51,7 +51,7 @@
  },
  "checks": 0,
  "errors": 0,
- "events": 0,
+ "events": 1,
  "last_heartbeat": "2026-12-27",
  "nearby": {
   "Country Club Plaza": {
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-27T09:45:00.909348-06:00",
+ "last_check": "2026-12-27T14:00:25.477206-06:00",
  "history": [
   {
    "t": "2026-12-24T15:41:50-06:00",
@@ -1440,7 +1440,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "available"
+    "MK1E4LL/A": "unavailable"
    },
    "city": "Germantown",
    "state": "TN"
