@@ -9211,3 +9211,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-28 15:32,Lehigh Valley,R281,Whitehall,PA,Philadelphia,1,49.3,available,MK1E4LL/A
 2026-12-28 15:32,Walden Galleria,R016,Buffalo,NY,Buffalo,3,0.6,unavailable,MK1F4LL/A
 2026-12-28 15:32,Syracuse,R107,Syracuse,NY,,0,131.6,unavailable,MK1E4LL/A
+2026-12-28 15:33,Cumberland Mall,R591,Atlanta,GA,Atlanta,1,6.5,unavailable,MK1E4LL/A
+2026-12-28 15:33,The Summit,R225,Birmingham,AL,Birmingham,3,0.6,unavailable,MK1E4LL/A
+2026-12-28 15:33,West Town Mall,R203,Knoxville,TN,,0,144.5,unavailable,MK1E4LL/A
+2026-12-28 15:33,Burlington,R155,Burlington,MA,Boston,1,11.6,available,MK1E4LL/A
