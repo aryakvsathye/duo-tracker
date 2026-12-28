@@ -9207,3 +9207,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-28 15:32,Manhattan Village,R122,Manhattan Beach,CA,Los Angeles,1,11.0,unavailable,MK1E4LL/A
 2026-12-28 15:32,Topanga,R189,Canoga Park,CA,Los Angeles,1,14.1,available,MK1E4LL/A
 2026-12-28 15:32,Burlingame,R029,Burlingame,CA,San Francisco,1,15.1,unavailable,MK1E4LL/A
+2026-12-28 15:32,Fashion Island,R015,Newport Beach,CA,,0,72.0,unavailable,MK1E4LL/A
+2026-12-28 15:32,Lehigh Valley,R281,Whitehall,PA,Philadelphia,1,49.3,available,MK1E4LL/A
+2026-12-28 15:32,Walden Galleria,R016,Buffalo,NY,Buffalo,3,0.6,unavailable,MK1F4LL/A
+2026-12-28 15:32,Syracuse,R107,Syracuse,NY,,0,131.6,unavailable,MK1E4LL/A
