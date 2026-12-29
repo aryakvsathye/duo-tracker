@@ -9248,3 +9248,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-28 22:00,The Gardens Mall,R127,Palm Beach Gardens,FL,,0,75.1,unavailable,MK1F4LL/A
 2026-12-29 06:20,Memorial City,R164,Houston,TX,Houston,1,4.8,unavailable,MK1E4LL/A
 2026-12-29 06:20,Leawood,R283,Leawood,KS,Kansas City,2,10.5,available,MK1F4LL/A
+2026-12-29 06:20,Broadway Plaza,R014,Walnut Creek,CA,San Francisco,1,20.4,unavailable,MK1E4LL/A
+2026-12-29 06:21,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,unavailable,MK1E4LL/A
