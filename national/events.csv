@@ -9380,3 +9380,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-31 03:56,Stanford Shopping Center,R099,Palo Alto,CA,San Francisco,1,27.4,available,MK1F4LL/A
 2026-12-31 03:56,Wellington Green,R024,Wellington,FL,,0,60.9,unavailable,MK1E4LL/A
 2026-12-31 11:39,Augusta,R364,Augusta,GA,,0,133.9,available,MK1F4LL/A
+2026-12-31 11:40,Sagemore,R088,Marlton,NJ,Philadelphia,1,14.5,unavailable,MK1F4LL/A
+2026-12-31 11:40,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,available,MK1E4LL/A
