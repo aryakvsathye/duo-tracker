@@ -9405,3 +9405,9 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-31 16:52,Christiana Mall,R102,Newark,DE,Philadelphia,1,31.8,unavailable,MK1F4LL/A
 2026-12-31 16:52,Shadyside,R096,Pittsburgh,PA,Pittsburgh,2,9.0,unavailable,MK1E4LL/A
 2026-12-31 16:52,The Promenade Shops at Briargate,R338,Colorado Springs,CO,,0,53.6,unavailable,MK1F4LL/A
+2026-12-31 16:52,The Forum Shops,R161,Las Vegas,NV,Las Vegas,2,0.4,available,MK1F4LL/A
+2026-12-31 16:52,The Forum Shops,R161,Las Vegas,NV,Las Vegas,2,0.4,available,MK1E4LL/A
+2026-12-31 16:52,Town Square,R219,Las Vegas,NV,Las Vegas,2,3.6,available,MK1E4LL/A
+2026-12-31 16:53,Annapolis,R142,Annapolis,MD,Washington,1,26.1,unavailable,MK1E4LL/A
+2026-12-31 16:53,Wellington Green,R024,Wellington,FL,,0,60.9,available,MK1E4LL/A
+2026-12-31 16:53,Waterside Shops,R169,Naples,FL,,0,104.7,available,MK1E4LL/A
