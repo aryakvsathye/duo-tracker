@@ -9414,3 +9414,7 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-31 16:53,Birkdale Village,R796,Huntersville,NC,Charlotte,2,19.5,available,MK1E4LL/A
 2026-12-31 16:53,Augusta,R364,Augusta,GA,,0,133.9,unavailable,MK1F4LL/A
 2026-12-31 16:53,Promenade Temecula,R345,Temecula,CA,,0,51.9,available,MK1E4LL/A
+2026-12-31 16:54,Stanford Shopping Center,R099,Palo Alto,CA,San Francisco,1,27.4,available,MK1E4LL/A
+2026-12-31 16:54,Palo Alto,R002,Palo Alto,CA,San Francisco,1,27.4,available,MK1E4LL/A
+2026-12-31 16:54,Franklin Park Mall,R299,Toledo,OH,,0,64.2,available,MK1F4LL/A
+2026-12-31 16:54,Fritz Farm,R288,Lexington,KY,,0,62.5,available,MK1E4LL/A
