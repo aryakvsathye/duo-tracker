@@ -2,7 +2,7 @@
  "stock": {
   "Country Club Plaza": {
    "MK1F4LL/A": "available",
-   "MK1E4LL/A": "unavailable"
+   "MK1E4LL/A": "available"
   },
   "Leawood": {
    "MK1F4LL/A": "unavailable",
@@ -37,7 +37,7 @@
    "MK1E4LL/A": "unavailable"
   },
   "Saddle Creek": {
-   "MK1F4LL/A": "available",
+   "MK1F4LL/A": "unavailable",
    "MK1E4LL/A": "available"
   },
   "Hilldale": {
@@ -51,7 +51,7 @@
  },
  "checks": 9,
  "errors": 0,
- "events": 1,
+ "events": 3,
  "last_heartbeat": "2026-12-30",
  "nearby": {
   "Country Club Plaza": {
@@ -59,13 +59,13 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Country Club Plaza",
-    "MK1E4LL/A": "Currently unavailable at Apple Country Club Plaza"
+    "MK1F4LL/A": "Tomorrow at Apple Country Club Plaza",
+    "MK1E4LL/A": "Tomorrow at Apple Country Club Plaza"
    },
-   "quote": "Today at Apple Country Club Plaza",
+   "quote": "Tomorrow at Apple Country Club Plaza",
    "phone": "816-448 9200",
    "lat": 39.0413,
    "lon": -94.590172,
@@ -90,10 +90,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Village Pointe",
-    "MK1E4LL/A": "Today at Apple Village Pointe"
+    "MK1F4LL/A": "Tomorrow at Apple Village Pointe",
+    "MK1E4LL/A": "Tomorrow at Apple Village Pointe"
    },
-   "quote": "Today at Apple Village Pointe",
+   "quote": "Tomorrow at Apple Village Pointe",
    "phone": "402-970 4477",
    "lat": 41.261188,
    "lon": -96.183078,
@@ -118,10 +118,10 @@
     "MK1E4LL/A": "available"
    },
    "quotes": {
-    "MK1F4LL/A": "Today at Apple Jordan Creek",
-    "MK1E4LL/A": "Today at Apple Jordan Creek"
+    "MK1F4LL/A": "Tomorrow at Apple Jordan Creek",
+    "MK1E4LL/A": "Tomorrow at Apple Jordan Creek"
    },
-   "quote": "Today at Apple Jordan Creek",
+   "quote": "Tomorrow at Apple Jordan Creek",
    "phone": "515-440 9900",
    "lat": 41.570044,
    "lon": -93.803773,
@@ -171,7 +171,7 @@
    ]
   }
  },
- "last_check": "2026-12-30T16:32:35.273788-06:00",
+ "last_check": "2026-12-30T20:55:37.076792-06:00",
  "history": [
   {
    "t": "2026-12-27T14:01:24-06:00",
@@ -1341,7 +1341,7 @@
    "status": "available",
    "parts": {
     "MK1F4LL/A": "available",
-    "MK1E4LL/A": "unavailable"
+    "MK1E4LL/A": "available"
    },
    "city": "Kansas City",
    "state": "MO"
@@ -1420,7 +1420,7 @@
    "miles": 385.15,
    "status": "available",
    "parts": {
-    "MK1F4LL/A": "available",
+    "MK1F4LL/A": "unavailable",
     "MK1E4LL/A": "available"
    },
    "city": "Germantown",
