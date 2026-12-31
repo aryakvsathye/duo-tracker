@@ -9389,3 +9389,14 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-31 11:41,Annapolis,R142,Annapolis,MD,Washington,1,26.1,available,MK1E4LL/A
 2026-12-31 11:41,Friendly Center,R293,Greensboro,NC,,0,65.4,unavailable,MK1E4LL/A
 2026-12-31 11:42,Franklin Park Mall,R299,Toledo,OH,,0,64.2,available,MK1E4LL/A
+2026-12-31 16:51,Houston Galleria,R058,Houston,TX,Houston,1,0.7,available,MK1E4LL/A
+2026-12-31 16:51,Memorial City,R164,Houston,TX,Houston,1,4.8,available,MK1E4LL/A
+2026-12-31 16:51,First Colony Mall,R205,Sugar Land,TX,Houston,1,14.5,unavailable,MK1E4LL/A
+2026-12-31 16:51,Willowbrook Mall,R321,Houston,TX,Houston,1,15.2,unavailable,MK1E4LL/A
+2026-12-31 16:51,Knox Street,R042,Dallas,TX,Dallas,1,3.0,available,MK1E4LL/A
+2026-12-31 16:52,Penn Square,R130,Oklahoma City,OK,Oklahoma City,3,1.2,unavailable,MK1F4LL/A
+2026-12-31 16:52,NorthPark Center,R144,Dallas,TX,Dallas,1,1.0,available,MK1E4LL/A
+2026-12-31 16:52,Leawood,R283,Leawood,KS,Kansas City,2,10.5,available,MK1E4LL/A
+2026-12-31 16:52,The Promenade at Chenal,R286,Little Rock,AR,Little Rock,3,3.3,available,MK1E4LL/A
+2026-12-31 16:52,Country Club Plaza,R097,Kansas City,MO,Kansas City,2,10.1,unavailable,MK1F4LL/A
+2026-12-31 16:52,Saddle Creek,R020,Germantown,TN,Memphis,3,0.6,available,MK1F4LL/A
