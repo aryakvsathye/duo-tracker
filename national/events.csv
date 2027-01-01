@@ -9423,3 +9423,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2026-12-31 21:26,4th Street,R414,Berkeley,CA,San Francisco,1,8.0,available,MK1E4LL/A
 2026-12-31 21:26,Topanga,R189,Canoga Park,CA,Los Angeles,1,14.1,unavailable,MK1F4LL/A
 2026-12-31 21:26,Stanford Shopping Center,R099,Palo Alto,CA,San Francisco,1,27.4,unavailable,MK1F4LL/A
+2027-01-01 05:39,Eton,R081,Woodmere,OH,Cleveland,2,2.4,available,MK1F4LL/A
+2027-01-01 05:39,Shadyside,R096,Pittsburgh,PA,Pittsburgh,2,9.0,available,MK1E4LL/A
