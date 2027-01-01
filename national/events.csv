@@ -9431,3 +9431,8 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2027-01-01 13:04,Columbia,R168,Columbia,MD,Baltimore,2,17.7,available,MK1E4LL/A
 2027-01-01 13:04,Friendly Center,R293,Greensboro,NC,,0,65.4,available,MK1E4LL/A
 2027-01-01 13:04,Lynnhaven Mall,R614,Virginia Beach,VA,,0,103.6,unavailable,MK1F4LL/A
+2027-01-01 13:05,Dadeland,R312,Miami,FL,Miami,1,9.3,unavailable,MK1E4LL/A
+2027-01-01 13:05,The Galleria,R214,Fort Lauderdale,FL,Miami,1,26.0,unavailable,MK1E4LL/A
+2027-01-01 13:05,Eton,R081,Woodmere,OH,Cleveland,2,2.4,unavailable,MK1F4LL/A
+2027-01-01 13:05,Crocker Park,R192,Westlake,OH,Cleveland,2,22.4,unavailable,MK1F4LL/A
+2027-01-01 13:05,Franklin Park Mall,R299,Toledo,OH,,0,64.2,unavailable,MK1F4LL/A
