@@ -9427,3 +9427,4 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2027-01-01 05:39,Shadyside,R096,Pittsburgh,PA,Pittsburgh,2,9.0,available,MK1E4LL/A
 2027-01-01 05:39,Los Cerritos,R300,Cerritos,CA,,0,93.1,available,MK1E4LL/A
 2027-01-01 05:40,Knox Street,R042,Dallas,TX,Dallas,1,3.0,unavailable,MK1F4LL/A
+2027-01-01 05:41,Topanga,R189,Canoga Park,CA,Los Angeles,1,14.1,available,MK1F4LL/A
