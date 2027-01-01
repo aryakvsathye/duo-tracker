@@ -9436,3 +9436,5 @@ time,store,store_id,city,state,metro,tier,miles,status,part
 2027-01-01 13:05,Eton,R081,Woodmere,OH,Cleveland,2,2.4,unavailable,MK1F4LL/A
 2027-01-01 13:05,Crocker Park,R192,Westlake,OH,Cleveland,2,22.4,unavailable,MK1F4LL/A
 2027-01-01 13:05,Franklin Park Mall,R299,Toledo,OH,,0,64.2,unavailable,MK1F4LL/A
+2027-01-01 13:06,Willowbrook Mall,R321,Houston,TX,Houston,1,15.2,available,MK1E4LL/A
+2027-01-01 13:06,First Colony Mall,R205,Sugar Land,TX,Houston,1,14.5,available,MK1E4LL/A
